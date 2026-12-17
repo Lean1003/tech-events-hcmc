@@ -13,7 +13,12 @@
    "source": "Di Động Việt",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://didongviet.vn/dchannel/wp-content/uploads/2026/12/di-dong-viet-mua-sam-1024x535.jpg"
+   "image": "https://didongviet.vn/dchannel/wp-content/uploads/2026/12/di-dong-viet-mua-sam-1024x535.jpg",
+   "orgs": [
+    "Di Động Việt"
+   ],
+   "trust": "high",
+   "trust_why": "listed on Di Động Việt, added and checked by hand, organizer named"
   },
   {
    "id": "trien-lam-van-gogh-claude-monet-limited-version-art-lighting-2026-11-16",
@@ -27,7 +32,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/trien-lam-van-gogh-claude-monet-limited-version-art-lighting-experience/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "a-o-show-lune-production-2026-11-16",
@@ -41,7 +51,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/a-o-show-lune-production/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "trien-lam-ky-niem-20-nam-bigbang-cosmos-tai-tp-hcm-2026-11-21",
@@ -55,7 +70,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/trien-lam-cosmos-bigbang-20th-anniversary-tp-hcm/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "chuoi-su-kien-tan-my-dieu-ky-chao-nam-moi-2027-2026-12-05",
@@ -69,7 +89,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/tan-my-dieu-ky-2026-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "digital-products-stimulus",
@@ -83,7 +108,9 @@
    "source": "Hello Vietnam (HCMC gov)",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://hello.hochiminhcity.gov.vn/opengraph-image.png"
+   "image": "https://hello.hochiminhcity.gov.vn/opengraph-image.png",
+   "trust": "high",
+   "trust_why": "official organizer page, added and checked by hand"
   },
   {
    "id": "van-xuan-awards-2026-trien-lam-cac-nganh-cong-nghiep-van-hoa-2026-12-16",
@@ -97,7 +124,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/van-xuan-awards-2026-trien-lam-cong-nghiep-van-hoa/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "boardgame-night-d10-2026-12-17",
@@ -110,7 +142,15 @@
    "url": "https://www.meetup.com/boardgamenightsaigon/events/317788168/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/5/5/3/f/600_532161823.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/5/5/3/f/600_532161823.jpeg",
+   "orgs": [
+    "Board Game Nights - Ho Chi Minh City"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "english-improvisation-workshop-all-experience-levels-welcome-2026-12-17",
@@ -123,7 +163,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/english-improvisation-workshop-all-experience-levels-welcome/200031281227038",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events2/banners/d46bb00ca09235f3d0792571e852908b118b1506bd477dc866c7459ee5927309-rimg-w1080-h1350-dc181838-gmir?v=1797137258"
+   "image": "https://cdn-az.allevents.in/events2/banners/d46bb00ca09235f3d0792571e852908b118b1506bd477dc866c7459ee5927309-rimg-w1080-h1350-dc181838-gmir?v=1797137258",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "first-time-in-nepal-lan-au-trekking-nepal-nhung-ieu-ban-can--2026-12-17",
@@ -136,7 +181,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/first-time-in-nepal-lẦn-ĐẦu-trekking-nepal-nhỮng-ĐiỀu-bẠn-cẦn-biẾt/200031292046022",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events1/banners/47e982d63f8a1f64514be5f5d6d1328563db02d40b0a7fd247270d9d5408ff9f-rimg-w1200-h629-dc084898-gmir?v=1797267502"
+   "image": "https://cdn-az.allevents.in/events1/banners/47e982d63f8a1f64514be5f5d6d1328563db02d40b0a7fd247270d9d5408ff9f-rimg-w1200-h629-dc084898-gmir?v=1797267502",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "ha-anh-tuan-circus-of-friends-2026-12-17",
@@ -149,7 +199,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/ha-anh-tuan-circus-of-friends/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "len-philp-live-2026-12-17",
@@ -162,7 +217,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/len-philp-live/200031296760334",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events5/banners/5d7d3a85a9f1630ea225d0c5fda461f0cb04f0c451edbdf4d333e9df7cefd187-rimg-w900-h342-dcf8f8f8-gmir?v=1797328114"
+   "image": "https://cdn-az.allevents.in/events5/banners/5d7d3a85a9f1630ea225d0c5fda461f0cb04f0c451edbdf4d333e9df7cefd187-rimg-w900-h342-dcf8f8f8-gmir?v=1797328114",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "mundo-lingo-saigon-thao-dien-d-2-2026-12-17",
@@ -175,7 +235,15 @@
    "url": "https://www.meetup.com/mundo-lingo-saigon/events/317663748/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/8/8/a/e/600_528394990.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/8/8/a/e/600_528394990.jpeg",
+   "orgs": [
+    "Mundo Lingo Saigon"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "pango-summit-2026",
@@ -188,7 +256,12 @@
    "source": "allevents.in",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://cdn-az.allevents.in/events6/banners/0d6c228a479885d98046994a4adcf486679ca164418b0a97d5fba4c7c5ae4b00-rimg-w1200-h630-dc180848-gmir?v=1796888446"
+   "image": "https://cdn-az.allevents.in/events6/banners/0d6c228a479885d98046994a4adcf486679ca164418b0a97d5fba4c7c5ae4b00-rimg-w1200-h630-dc180848-gmir?v=1796888446",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), added and checked by hand"
   },
   {
    "id": "planning-bootcamp-42-lap-ke-hoach-kinh-doanh-2027-2026-12-17",
@@ -201,7 +274,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/planning-bootcamp-42-lập-kế-hoạch-kinh-doanh-2027/200031099002255",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events4/banners/24a75c616cc15f0399b8c6dd1e2f3bd60fe157ee1efb0b1589457dd73c460519-rimg-w960-h540-dc181848-gmir?v=1795368954"
+   "image": "https://cdn-az.allevents.in/events4/banners/24a75c616cc15f0399b8c6dd1e2f3bd60fe157ee1efb0b1589457dd73c460519-rimg-w960-h540-dc181848-gmir?v=1795368954",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "saigon-town-development-circle-2026-12-17",
@@ -214,7 +292,15 @@
    "url": "https://www.meetup.com/coffee-talk-coding-club/events/317604551/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/e/4/6/f/600_537058479.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/e/4/6/f/600_537058479.jpeg",
+   "orgs": [
+    "Coffee Talk Coding Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "soft-opening-2026-12-17",
@@ -227,7 +313,9 @@
    "url": "https://allevents.in/ho-chi-minh-city/soft-opening/200031269623957",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events7/banners/adca6e9533a4b060bf8ae84b128129ddb56bbbdf266e9892a0e52a02daba7695-rimg-w1067-h1601-dc080808-gmir?v=1796977017"
+   "image": "https://cdn-az.allevents.in/events7/banners/adca6e9533a4b060bf8ae84b128129ddb56bbbdf266e9892a0e52a02daba7695-rimg-w1067-h1601-dc080808-gmir?v=1796977017",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "thursday-street-art-club-graffiti-workshops-for-adults-2026-12-17",
@@ -240,7 +328,9 @@
    "url": "https://allevents.in/ho-chi-minh-city/thursday-street-art-club-graffiti-workshops-for-adults/200031292008017",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNDFiMGRhMzkxZTNlNGFmMTk4N2EwNDZhYzVhMTk4Y2YxNTc2M2JiZDZkMDNlOTE5ZmI1NTBmYWEwOGMxMzM4Ny1yaW1nLXcxMjAwLWg2MjgtZGMwODA4MDgtZ21pcj92PTE3OTcyNjcxMzc.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "winter-festival-2026-2026-12-17",
@@ -253,7 +343,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/winter-festival-2026/200031112889411",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events9/banners/79d8cdc6692a456269ae865f72af0cb6fe477f733be3a8c09785ed643fbdd84b-rimg-w960-h420-dc182858-gmir?v=1795487831"
+   "image": "https://cdn-az.allevents.in/events9/banners/79d8cdc6692a456269ae865f72af0cb6fe477f733be3a8c09785ed643fbdd84b-rimg-w960-h420-dc182858-gmir?v=1795487831",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "em-nhac-trung-hoa-cham-cam-xuc-tai-monalux-2026-12-17",
@@ -266,7 +361,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/ĐÊm-nhẠc-trung-hoa-chẠm-cẢm-xÚc-tẠi-monalux/200031264406232",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events4/banners/3c74080dbc23770d04e4479f90abac8e58801e97d36f7fda2ef9faeb64c2581a-rimg-w960-h679-dc582808-gmir?v=1796926590"
+   "image": "https://cdn-az.allevents.in/events4/banners/3c74080dbc23770d04e4479f90abac8e58801e97d36f7fda2ef9faeb64c2581a-rimg-w960-h679-dc582808-gmir?v=1796926590",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "26even-fromdaslum-2026-12-18",
@@ -279,7 +379,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/26even-fromdaslum/200031236057929",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events10/banners/fb2057250868003a58bc2531f662cd2d272748af28df6ff50f45f830635a12bb-rimg-w1200-h444-dcf8f8f8-gmir?v=1796625808"
+   "image": "https://cdn-az.allevents.in/events10/banners/fb2057250868003a58bc2531f662cd2d272748af28df6ff50f45f830635a12bb-rimg-w1200-h444-dcf8f8f8-gmir?v=1796625808",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "boardgame-night-binh-thanh-2026-12-18",
@@ -292,7 +397,15 @@
    "url": "https://www.meetup.com/boardgamenightsaigon/events/317646936/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/5/5/3/7/600_532161815.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/5/5/3/7/600_532161815.jpeg",
+   "orgs": [
+    "Board Game Nights - Ho Chi Minh City"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "book-club-in-saigon-2026-12-18",
@@ -305,7 +418,15 @@
    "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317799831/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/e/e/c/600_536767916.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/e/e/c/600_536767916.jpeg",
+   "orgs": [
+    "UniVini Social Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "friday-english-speaking-social-meetup-2026-12-18",
@@ -318,7 +439,15 @@
    "url": "https://www.meetup.com/meet-locals-english-speaking-social-night-saigon/events/317616767/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/d/8/b/2/600_536995474.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/d/8/b/2/600_536995474.jpeg",
+   "orgs": [
+    "Meet Locals: English Speaking & Social Night (Saigon)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "hip-hop-night-at-cur8-no-cover-2026-12-18",
@@ -332,7 +461,9 @@
    "url": "https://www.eventbrite.co.uk/e/hip-hop-night-at-cur8-no-cover-tickets-2003547693084",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196084552%2F3008819201118%2F1%2Foriginal.20261019-111634?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50a091abe3408f230441aea12e3db164",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "hoang-anh-thao-nhi-quoc-at-minh-trieu-em-nhac-thu-sau-tai-ra-2026-12-18",
@@ -345,7 +476,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/hoàng-anh-thảo-nhi-quốc-Đạt-minh-triều-•-Đêm-nhạc-thứ-sáu-tại-ravie-tickets/80003119408285",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events5/banners/a80f1769a0552d4dd8065d6ed1df9cf60f568971b1631bb2d96e94a47a92ff90-rimg-w1200-h628-dc283828-gmir?v=1796716055"
+   "image": "https://cdn-az.allevents.in/events5/banners/a80f1769a0552d4dd8065d6ed1df9cf60f568971b1631bb2d96e94a47a92ff90-rimg-w1200-h628-dc283828-gmir?v=1796716055",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "ibte-ho-chi-minh-2026-trien-lam-quoc-te-san-pham-o-choi-tre--2026-12-18",
@@ -358,7 +494,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/ibte-hỒ-chÍ-minh-2026-triỂn-lÃm-quỐc-tẾ-sẢn-phẨm-and-ĐỒ-chƠi-trẺ-em/200030296584340",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOWRmMmVmNDkxMWIxYWRhMjE3MWJhZDY1ODVlMmVkNTg5ZmFjZjgzMzhkZDU0NmZkNmQ4Yjg0N2FhZmZkNjJmZC1yaW1nLXcxMjAwLWg2MjgtZGNmZWY2ZTItZ21pcj92PTE3ODIzMTQyMDA.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "isc2-vietnam-end-of-year-summit-2026-2026-12-18",
@@ -371,7 +512,15 @@
    "url": "https://www.meetup.com/isc2vietnam/events/317784582/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/9/e/7/4/600_537520564.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/9/e/7/4/600_537520564.jpeg",
+   "orgs": [
+    "ISC2 Vietnam Chapter"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "khoa-hoc-professional-negotiation-skills-pns-2026-12-18",
@@ -384,7 +533,15 @@
    "url": "https://www.meetup.com/scrum-day-vietnam/events/315690223/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/d/1/6/6/600_522773606.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/d/1/6/6/600_522773606.jpeg",
+   "orgs": [
+    "Scrum Day Vietnam"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "mahjong-rewind-tiles-with-80s-90s-tunes-2026-12-18",
@@ -397,7 +554,16 @@
    "url": "https://luma.com/zq4okgos",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/hu/6dda18d6-0f22-4a0a-96f3-e0d238cef936.png",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "The Circle Saigon",
+    "Mari Le"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "open-cue-one-year-anniversary-2026-12-18",
@@ -411,7 +577,45 @@
    "url": "https://www.eventbrite.sg/e/open-cue-one-year-anniversary-tickets-2006671078213",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199719456%2F2985818851856%2F1%2Foriginal.20261213-200948?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3309dd38a32ef24bb75aa76e68e944f1",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
+  },
+  {
+   "id": "piu-piu-radio-presents-noche-x-2tee-live-um-ba-la-2026-12-18",
+   "title": "Piu Piu Radio Presents: Noche x 2Tee LIVE @ Um Ba La",
+   "start": "2026-12-18",
+   "time": "20:00",
+   "venue": "14 Đ. Số 11, An Khánh, Hồ Chí Minh 700000, Vietnam",
+   "cat": "general",
+   "type": "music",
+   "url": "https://allevents.in/ho-chi-minh-city/piu-piu-radio-presents-noche-x-2tee-live-um-ba-la/200031311546754",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-17",
+   "image": "https://cdn-az.allevents.in/events1/banners/b7eeb506b798725107b9a4a19387f62339521e20c326289944e9d4aa1581cbce-rimg-w960-h503-dc080808-gmir?v=1797502433",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "trien-lam-art-aquarium-nuoc-non-ngan-dam-gigamall-tp-hcm-2026-12-18",
+   "title": "Triển lãm Art Aquarium – “Nước non ngàn dặm” (Gigamall TP.HCM)",
+   "start": "2026-12-18",
+   "time": "",
+   "venue": "Tầng 8, TTTM Gigamall, 240–242 Phạm Văn Đồng, phường Hiệp Bình, TP. Hồ Chí Minh, TP.HCM",
+   "cat": "general",
+   "type": "arts",
+   "url": "https://festdiary.com/vi/vietnam/su-kien/trien-lam-art-aquarium-nuoc-non-ngan-dam-gigamall-2026/",
+   "source": "festdiary.com",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "added": "2026-12-17",
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "workshop-banh-au-croissant-cake-cung-chuyen-gia-thai-2026-12-18",
@@ -424,7 +628,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/workshop-bÁnh-Âu-croissant-and-cake-cÙng-chuyÊn-gia-thÁi/200031179007012",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events6/banners/8c829e1abf7fba21cac8a26a46ec6a521cdf704e8069c5ca4d794541a5fabe9b-rimg-w960-h502-dcf8f8f8-gmir?v=1796084831"
+   "image": "https://cdn-az.allevents.in/events6/banners/8c829e1abf7fba21cac8a26a46ec6a521cdf704e8069c5ca4d794541a5fabe9b-rimg-w960-h502-dcf8f8f8-gmir?v=1796084831",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "wrencon-beta-the-last-fanmeeting-wren-evans-2026-12-18",
@@ -437,7 +646,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/wrencon-beta-the-last-fanmeeting-wren-evans-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "74a-madagui-adventure-discovering-mysterious-forests-2026-12-19",
@@ -450,7 +664,9 @@
    "url": "https://allevents.in/ho-chi-minh-city/74a-madagui-adventure-discovering-mysterious-forests/200031098729624",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events8/banners/af64fb210da9e739b86e78b5ac8da2f42e88c3a476433c57407cec0fe63627ed-rimg-w960-h720-dc080808-gmir?v=1795363643"
+   "image": "https://cdn-az.allevents.in/events8/banners/af64fb210da9e739b86e78b5ac8da2f42e88c3a476433c57407cec0fe63627ed-rimg-w960-h720-dc080808-gmir?v=1795363643",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "agora-2026-12-19",
@@ -463,7 +679,15 @@
    "url": "https://www.meetup.com/locals-international-friends-on-socialroad-saigon-vn/events/317848121/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/a/d/c/600_537606876.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/a/d/c/600_537606876.jpeg",
+   "orgs": [
+    "Locals & International Friends on SocialRoad, Saigon, VN"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "av-art-workshop-miyaji",
@@ -476,7 +700,9 @@
    "source": "allevents.in",
    "added": "2026-12-17",
    "cat": "tech",
-   "noimage": true
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), added and checked by hand"
   },
   {
    "id": "agentic-enterprise-summit-2026",
@@ -489,7 +715,9 @@
    "source": "dev.events",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://dev.events/dev@1x.png"
+   "image": "https://dev.events/dev@1x.png",
+   "trust": "medium",
+   "trust_why": "listed on dev.events, added and checked by hand"
   },
   {
    "id": "agentiq-club-building-with-decision-models-2026-12-19",
@@ -502,7 +730,16 @@
    "url": "https://luma.com/cbco9j0m",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ie/fe0d09ec-e481-47f5-a28d-e25c14dd2038.png",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Agentiq.Club",
+    "Marek michalski"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "binh-thanh-culture-and-language-exchange-2026-12-19",
@@ -515,7 +752,15 @@
    "url": "https://www.meetup.com/ho-chi-minh-city-language-culture-meetup/events/317627317/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/3/f/9/600_532121977.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/3/f/9/600_532121977.jpeg",
+   "orgs": [
+    "Saigon Language & Culture Meetup"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "cat-mouse-vuot-ngan-cam-xuc-thanh-duy-x-tang-phuc-2026-12-19",
@@ -528,7 +773,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/cat-mouse-vuot-ngan-cam-xuc-thanh-duy-tang-phuc-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "chess-board-games-mingle-2026-12-19",
@@ -541,7 +791,15 @@
    "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317663727/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/d/0/1/600_536767425.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/d/0/1/600_536767425.jpeg",
+   "orgs": [
+    "UniVini Social Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "echoing-trip-cl01-passage-to-cho-lon-19-12-2026-12-19",
@@ -554,7 +812,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-cl01-passage-to-cho-lon-1912/200031138642630",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events8/banners/89f0fde32d04c3d01cba4912aa8dfc106d288ec3c61a7b23f4b7ffa8a3a3c2e6-rimg-w1200-h675-dc18b8a8-gmir?v=1795651109"
+   "image": "https://cdn-az.allevents.in/events8/banners/89f0fde32d04c3d01cba4912aa8dfc106d288ec3c61a7b23f4b7ffa8a3a3c2e6-rimg-w1200-h675-dc18b8a8-gmir?v=1795651109",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "frc-sgn-christmas-picnic-secret-santa-2026-12-19",
@@ -567,7 +830,17 @@
    "url": "https://luma.com/t9gfttoq",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/te/96427956-a2e1-4d83-ad55-00f0f3bd3c9d.jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Tina Nguyen",
+    "Trung Nguyen",
+    "Hew Caffin"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "founders-running-club-ho-chi-minh-city-2026-12-19",
@@ -580,7 +853,15 @@
    "url": "https://www.meetup.com/founders-running-club-ho-chi-minh-city/events/317732495/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/c/f/8/600_528104280.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/c/f/8/600_528104280.jpeg",
+   "orgs": [
+    "Founders Running Club :: Ho Chi Minh City"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "house-night-at-cur8-no-cover-2026-12-19",
@@ -594,7 +875,9 @@
    "url": "https://www.eventbrite.co.uk/e/house-night-at-cur8-no-cover-tickets-2003547759282",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196084614%2F3008819201118%2F1%2Foriginal.20261019-111803?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2313d98346c148c6f3b13fc44a17f39c",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "hoc-tai-chinh-duoi-goc-nhin-nha-quan-tri-cung-ts-nguyen-tan--2026-12-19",
@@ -607,7 +890,34 @@
    "url": "https://allevents.in/ho-chi-minh-city/hỌc-tÀi-chÍnh-dƯỚi-gÓc-nhÌn-nhÀ-quẢn-trỊ-cÙng-ts-nguyỄn-tẤn-bÌnh/200031289639935",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8wMTc4NTNkMWFkNzI1NzM1NTFhM2M3NDA4ZDAwYzJjMTBkYmE4MDlmM2NjOWVlNmI0ZTg3ZDBmOGViMGRjODBlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzIzNjAxNQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "hoi-thao-quoc-te-ve-toan-ung-dung-2026-2026-12-19",
+   "title": "Hội thảo quốc tế về Toán ứng dụng 2026",
+   "start": "2026-12-19",
+   "time": "",
+   "venue": "TDTU",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://tdtu.edu.vn/su-kien/2026-12/hoi-thao-quoc-te-ve-toan-ung-dung-2026",
+   "source": "TDTU",
+   "campus": "TDTU",
+   "orgs": [
+    "TDTU"
+   ],
+   "seen_on": [
+    "TDTU"
+   ],
+   "added": "2026-12-17",
+   "image": "https://tdtu.edu.vn/sites/www/files/styles/social_thumb/public/events/2026/Dec/Banner_ICAM_v2.jpg?itok=wdp6zd8F",
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "is-your-startup-idea-worth-building-2026-12-19",
@@ -620,7 +930,15 @@
    "url": "https://www.meetup.com/startup-agile-group-thanh-pho-ho-chi-minh/events/317671924/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/8/7/6/e/600_537394670.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/8/7/6/e/600_537394670.jpeg",
+   "orgs": [
+    "Startup Agile Group - Thanh Pho Ho Chi Minh"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "khoa-hoc-professional-scrum-product-owner-thang-12-2026-2026-12-19",
@@ -634,7 +952,16 @@
    "url": "https://www.meetup.com/scrum-day-vietnam/events/317266585/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/3/0/c/c/600_498072492.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/3/0/c/c/600_498072492.jpeg",
+   "orgs": [
+    "Scrum Day Vietnam"
+   ],
+   "seen_on": [
+    "dev.events",
+    "meetup.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on meetup.com, on 2 sites, organizer named"
   },
   {
    "id": "mot-tay-nai-xanh-kilala-mottainai-day-lan-thu-5-2026-12-19",
@@ -648,7 +975,16 @@
    "url": "https://luma.com/3tt29smn",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kv/09eed206-7850-4e3a-9d46-8bf571818e5e.jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "MỘT TAY NẢI XANH - KILALA MOTTAINAI DAY"
+   ],
+   "seen_on": [
+    "allevents.in",
+    "luma.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on luma.com, on 2 sites, organizer named"
   },
   {
    "id": "no-cover-vol-27-mooney-s-saigon-19-12-2026-12-19",
@@ -661,7 +997,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/no-cover-vol27-mooneys-saigon-19-12/200031098728622",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events3/banners/fc33149d74d5a1a2b9be61d45361caf09125a205f095d5b5907da7fe9c534009-rimg-w1200-h675-dc382828-gmir?v=1795363642"
+   "image": "https://cdn-az.allevents.in/events3/banners/fc33149d74d5a1a2b9be61d45361caf09125a205f095d5b5907da7fe9c534009-rimg-w1200-h675-dc382828-gmir?v=1795363642",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "newbie-foreigner-friendly-pickle-ball-community-2026-12-19",
@@ -674,7 +1015,15 @@
    "url": "https://www.meetup.com/ho-chi-minh-city-expat-foreigner-meetup-group/events/317734604/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/6/7/c/3/600_537326563.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/6/7/c/3/600_537326563.jpeg",
+   "orgs": [
+    "Saigon Friends Pickle Ball Community"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "nghien-connect-7-x-mexc-foundation-hackathon-khong-kho-2026-12-19",
@@ -687,7 +1036,17 @@
    "url": "https://luma.com/b0jeh9az",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/25/95790b89-f2eb-439b-94aa-3837d50f0b7e.png",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Nghiên AI",
+    "MEXC",
+    "Nghiên Connect #7"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "ngay-hoi-tai-chinh-so-s-finfest-2026-tai-tp-hcm-2026-12-19",
@@ -700,7 +1059,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/s-finfest-tp-hcm-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "pupa-presents-river-edition-001-2026-12-19",
@@ -713,7 +1077,9 @@
    "url": "https://www.eventbrite.sg/e/pupa-presents-river-edition-001-tickets-2005831096806",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199111322%2F2789364566201%2F1%2Foriginal.20261203-034736?crop=focalpoint&fit=crop&w=438&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.922&fp-y=0.492&s=b562e3f9b6c18f22a1de469e3c850554",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "phien-cho-thang-muoi-hai-2026-12-19",
@@ -726,7 +1092,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/phiên-chợ-tháng-mười-hai/200031224929022",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events8/banners/2e704f52302359a6e0f5c96b9f72e253abdc7afcd0cd7856b5198bf47b84eb8d-rimg-w960-h640-dc080808-gmir?v=1796542821"
+   "image": "https://cdn-az.allevents.in/events8/banners/2e704f52302359a6e0f5c96b9f72e253abdc7afcd0cd7856b5198bf47b84eb8d-rimg-w960-h640-dc080808-gmir?v=1796542821",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "practical-philosophy-meetup-saigon-2026-12-19",
@@ -739,7 +1110,15 @@
    "url": "https://www.meetup.com/practical-philosophy-club-saigon/events/317478379/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/4/6/f/600_529842095.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/4/6/f/600_529842095.jpeg",
+   "orgs": [
+    "Practical Philosophy Club - Saigon"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "saturday-language-exchange-saigon-buddies-club-2026-12-19",
@@ -752,7 +1131,15 @@
    "url": "https://www.meetup.com/meet-locals-english-speaking-social-night-saigon/events/317626291/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/5/7/a/3/600_534322435.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/5/7/a/3/600_534322435.jpeg",
+   "orgs": [
+    "Meet Locals: English Speaking & Social Night (Saigon)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "shopx-claude-landing-pages",
@@ -765,7 +1152,15 @@
    "source": "allevents.in",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy84NzRmOGExMC1mMzBjLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oMTIwMC1kY2Y4ZjhkOC1nbWlyLnBuZz92PTE3OTY3MzcwNTY.webp"
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy84NzRmOGExMC1mMzBjLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oMTIwMC1kY2Y4ZjhkOC1nbWlyLnBuZz92PTE3OTY3MzcwNTY.webp",
+   "orgs": [
+    "Shopify"
+   ],
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), added and checked by hand, organizer named"
   },
   {
    "id": "tft-sgaming-giai-au-ai-chien-chao-vang-2026-12-19",
@@ -778,7 +1173,15 @@
    "url": "https://community.vnggames.com/tournament/tft/19-12-2026-tp-ho-chi-minh-sgaming-chinh-th-c-mo-dang-ky-giai-dau-dai-chien-chao-vang.html",
    "source": "VNGGames",
    "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/1012%20(1).png",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "taynew-polcasan-fam-outing-in-vietnam-fan-meeting-taynew-tai-2026-12-19",
@@ -791,7 +1194,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/taynew-polcasan-fam-outing-vietnam-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "the-software-factory-what-it-means-for-the-next-generation-2026-12-19",
@@ -804,7 +1212,16 @@
    "url": "https://luma.com/vprex4yt",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/9c/a5416410-1aa8-4068-be37-8bd739e04ae5.png",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Dương Phúc Khang",
+    "Thien Lu"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "the-starry-s-now-em-nhac-giang-sinh-voi-neko-le-s-t-son-thac-2026-12-19",
@@ -817,7 +1234,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/the-starry-snow-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "tippa-irie-live-in-saigon-grammy-nominated-reggae-dancehall--2026-12-19",
@@ -831,7 +1253,9 @@
    "url": "https://www.eventbrite.com/e/tippa-irie-live-in-saigon-grammy-nominated-reggae-dancehall-legend-tickets-2006046973499",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199309284%2F294438457005%2F1%2Foriginal.20261207-022258?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dc4e38991abf422acd7081a3acaa5698",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "tac-pham-nghe-thuat-av-chuan-bi-sap-at-phat-lai-buoi-thuc-ha-2026-12-19",
@@ -844,7 +1268,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/tác-phẩm-nghệ-thuật-av-chuẩn-bị-sắp-đặt-and-phát-lại-buổi-thực-hành-kỹ-thuật-với-masayuki-miyaji/200031300405319",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy82MzFiODhiYjEzZTgxZWE1OWQyMjEwMWU0MGRkNzcyMjdmMmZmZDNkNjY5ZmE1ODA2MTBiMzE3NzQ4YmM1ZWU4LXJpbWctdzEyMDAtaDYyOC1kYzE4MTgxOC1nbWlyP3Y9MTc5NzM3NDk1OQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "teu-live-tp-hcm-19-12-tour-hai-oc-thoai-ac-biet-2026-12-19",
@@ -857,7 +1286,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/tẾu-live-tphcm-19-12-tour-hài-Độc-thoại-Đặc-biệt/200031223555522",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83ZTJmOTIyODA0Zjk3NjM1ZjQyMWNhODc3MjUwYmFhODk0MzFiMDdmZmIyOWY1ZGViNDBhNmQ1MWNkOWY4ZGZlLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjgwOC1nbWlyP3Y9MTc5NzI2NzUxNg.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "univini-s-speed-dating-event-2026-12-19",
@@ -870,7 +1304,15 @@
    "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317614977/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/6/d/6/2/600_537328002.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/6/d/6/2/600_537328002.jpeg",
+   "orgs": [
+    "UniVini Social Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "univini-s-speed-dating-event-dec-19th-2026-2026-12-19",
@@ -883,7 +1325,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/univinis-speed-dating-event_dec19th2026/200031159042406",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events2/banners/5bb396df61bafcdf5a5ea53b1e7c15bb074929bb33f649b74d4b2641ba914efc-rimg-w877-h960-dcf8f8e8-gmir?v=1795854126"
+   "image": "https://cdn-az.allevents.in/events2/banners/5bb396df61bafcdf5a5ea53b1e7c15bb074929bb33f649b74d4b2641ba914efc-rimg-w877-h960-dcf8f8e8-gmir?v=1795854126",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "vietnam-hat-2026-2026-12-19",
@@ -896,7 +1343,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/vietnam-hat-2026/200031203323325",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events10/banners/37cefc67201119404f14fde4bb285e2812d690db87c50b1bd9b833aed1848ac7-rimg-w1200-h675-dc78a888-gmir?v=1796345124"
+   "image": "https://cdn-az.allevents.in/events10/banners/37cefc67201119404f14fde4bb285e2812d690db87c50b1bd9b833aed1848ac7-rimg-w1200-h675-dc78a888-gmir?v=1796345124",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "tcl-vietnam-2026-s3-valorant-final",
@@ -909,7 +1361,9 @@
    "url": "https://community.vnggames.com/news/val/giai-tcl-viet-nam-2026-m-a-3-chinh-th-c-mo-dang-ky-san-choi-valorant-danh-cho-game-th-rank-pho-thong.html",
    "source": "VNGGames",
    "added": "2026-12-17",
-   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/11/19118.jpg"
+   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/11/19118.jpg",
+   "trust": "high",
+   "trust_why": "official organizer page, added and checked by hand"
   },
   {
    "id": "vietnamese-language-exchange-cultural-hangout-practice-speak-2026-12-19",
@@ -922,7 +1376,15 @@
    "url": "https://www.meetup.com/meet-locals-english-speaking-social-night-saigon/events/317626038/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/3/9/8/600_537000920.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/3/9/8/600_537000920.jpeg",
+   "orgs": [
+    "Meet Locals: English Speaking & Social Night (Saigon)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "van-nghe-thuong-xuyen-8-tp-ho-chi-minh-2026-12-19",
@@ -935,7 +1397,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/vĂn-nghỆ-thƯỜng-xuyÊn-8-tp-hỒ-chÍ-minh/200031187516454",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events1/banners/88bcefb4da48627a849ac3e9f8d155e438fb4f94dd866e9fc66e1fc5c390f21e-rimg-w960-h540-dcf8f8f8-gmir?v=1796170014"
+   "image": "https://cdn-az.allevents.in/events1/banners/88bcefb4da48627a849ac3e9f8d155e438fb4f94dd866e9fc66e1fc5c390f21e-rimg-w960-h540-dcf8f8f8-gmir?v=1796170014",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "workshop-vietnamese-coffee-culture-2026-12-19",
@@ -948,7 +1415,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/workshop-vietnamese-coffee-culture/200031261049230",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events6/banners/b616ff06fad064c775581e9c7879ee033903563a720801fdb7685353511f906a-rimg-w1200-h675-dcf8e8c8-gmir?v=1796888850"
+   "image": "https://cdn-az.allevents.in/events6/banners/b616ff06fad064c775581e9c7879ee033903563a720801fdb7685353511f906a-rimg-w1200-h675-dcf8e8c8-gmir?v=1796888850",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "em-nhac-tim-lai-giac-mo-2026-12-19",
@@ -961,7 +1433,33 @@
    "url": "https://allevents.in/ho-chi-minh-city/Đêm-nhạc-tìm-lại-giấc-mơ/200031279387022",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events6/banners/ad2c0a2ceab95fcbeb02e733ff6f3c8ba6d39f2c18a89f20b72ff4ae0e89efcf-rimg-w1200-h1500-dc080828-gmir?v=1797097161"
+   "image": "https://cdn-az.allevents.in/events6/banners/ad2c0a2ceab95fcbeb02e733ff6f3c8ba6d39f2c18a89f20b72ff4ae0e89efcf-rimg-w1200-h1500-dc080828-gmir?v=1797097161",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "2035-2026-12-19",
+   "title": "🇯🇵 20〜35歳限定！若者向けシングルスパーティー 💕",
+   "start": "2026-12-19",
+   "time": "17:00",
+   "venue": "Ho Chi Minh City",
+   "cat": "general",
+   "type": "other",
+   "url": "https://www.meetup.com/premium-status-vietnam/events/317859172/",
+   "source": "meetup.com",
+   "orgs": [
+    "Hội Độc Thân & Hẹn Hò Tốc Độ HCMC | Saigon Speed Dating"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "added": "2026-12-17",
+   "image": "https://secure.meetupstatic.com/photos/event/4/0/4/8/600_537616456.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "saigons-hottest-latin-night-party-xolo-saigon-x-apocalypse-n-2026-12-19",
@@ -974,7 +1472,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/saigons-hottest-latin-night-party-xolo-saigon-x-apocalypse-now/200031291491131",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events4/banners/612ea740e88711d8800398a1da1821465d578f0cd8e610eca563b0ae772cf9a2-rimg-w1200-h675-dc080808-gmir?v=1797257911"
+   "image": "https://cdn-az.allevents.in/events4/banners/612ea740e88711d8800398a1da1821465d578f0cd8e610eca563b0ae772cf9a2-rimg-w1200-h675-dc080808-gmir?v=1797257911",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "board-game-saigon-trade-play-2026-12-20",
@@ -987,7 +1490,9 @@
    "url": "https://www.eventbrite.com/e/board-game-saigon-trade-play-tickets-2006917471181",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199894329%2F3023781912018%2F1%2Foriginal.20261216-103014?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=010751a55d3713dffac5e00db5487f74",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "bounprem-back-to-you-fan-meeting-in-vietnam-fan-meeting-boun-2026-12-20",
@@ -1000,7 +1505,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/bounprem-back-to-you-fan-meeting-vietnam-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "brave-to-speak-dec-20-2026-2026-12-20",
@@ -1013,7 +1523,15 @@
    "url": "https://www.meetup.com/brave-to-speak-english-club-speak-freely-grow-naturally/events/317848991/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/d/8/4/600_537607556.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/d/8/4/600_537607556.jpeg",
+   "orgs": [
+    "Brave to Speak English club - Speak freely, Grow naturally"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "eco-printing-a-tote-bag-with-natural-leaves-2026-12-20",
@@ -1026,7 +1544,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/eco-printing-a-tote-bag-with-natural-leaves/200031291491640",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events5/banners/4200e48404c899bd4c6c37ae3fd1124c2ab67866286f7d346919f2d0d637d8ea-rimg-w1200-h1515-dcd8d8d8-gmir?v=1797257919"
+   "image": "https://cdn-az.allevents.in/events5/banners/4200e48404c899bd4c6c37ae3fd1124c2ab67866286f7d346919f2d0d637d8ea-rimg-w1200-h1515-dcd8d8d8-gmir?v=1797257919",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "gala-vinh-danh-weyoung-awards-2026-2026-12-20",
@@ -1039,7 +1562,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/gala-vinh-danh-weyoung-awards-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "hanoi-korean-pickleball-club-1st-tournament-2026-12-20",
@@ -1052,7 +1580,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/hanoi-korean-pickleball-club-1st-tournament/200031170576544",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy81NjlhNzJjNzQ5NGY5NTM4Zjc5MGIwMWNjZDQ4MzYwOGI5OWQwZDFiMGQ4ZDE3MzEwMDMxZWYzMWQ1OGU2NjY3LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTU5OTQ5ODQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "hcm-build-station",
@@ -1065,7 +1598,9 @@
    "source": "allevents.in",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://cdn-az.allevents.in/events5/banners/e8688d70-f180-11f1-8133-03e41d53fefd-rimg-w1200-h1200-dc0848c8-gmir.png?v=1796567138"
+   "image": "https://cdn-az.allevents.in/events5/banners/e8688d70-f180-11f1-8133-03e41d53fefd-rimg-w1200-h1200-dc0848c8-gmir.png?v=1796567138",
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), added and checked by hand"
   },
   {
    "id": "hanh-trinh-toa-sang-yoga-20-12-2026-2026-12-20",
@@ -1078,7 +1613,30 @@
    "url": "https://allevents.in/ho-chi-minh-city/hÀnh-trÌnh-tỎa-sÁng-yoga-20122026/200031204160719",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events10/banners/f23e73e00297147db030317a4d36529a803fd6af540c3d388ebb960dfdc4b335-rimg-w1200-h447-dc082818-gmir?v=1796354599"
+   "image": "https://cdn-az.allevents.in/events10/banners/f23e73e00297147db030317a4d36529a803fd6af540c3d388ebb960dfdc4b335-rimg-w1200-h447-dc082818-gmir?v=1796354599",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "hoi-thao-inh-cu-eb3-va-au-tu-bat-ong-san-my-2026-12-20",
+   "title": "Hội thảo định cư eb3 và đầu tư bất động sản Mỹ",
+   "start": "2026-12-20",
+   "time": "08:00",
+   "venue": "First Hotel Vietnam",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://allevents.in/ho-chi-minh-city/hội-thảo-định-cư-eb3-và-đầu-tư-bất-động-sản-mỹ/200031276733723",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-17",
+   "image": "https://cdn-az.allevents.in/events6/banners/c730a2cc72511398a1922347602b659081790e51db872f59d4744824617312b9-rimg-w1200-h800-dcf8f8f8-gmir?v=1797041363",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "japanese-language-exchange-2026-12-20",
@@ -1091,7 +1649,15 @@
    "url": "https://www.meetup.com/japanese-buddy-language-exchange-ho-chi-minh/events/317640021/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/4/0/4/c/600_522496460.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/4/0/4/c/600_522496460.jpeg",
+   "orgs": [
+    "Japanese Buddy Language Exchange Ho Chi Minh"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "noel-cho-tinh-nhan-anniversary-liveshow-2026-12-20",
@@ -1104,7 +1670,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/noel-cho-tinh-nhan-anniversary-liveshow-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "rockon-2026-12-20",
@@ -1117,7 +1688,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/rockon/200031181787603",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events2/banners/c0df0b3aa2eaea00c056777bf036069a34a64f7864d681d3f0aeacaa9375426d-rimg-w768-h960-dc181818-gmir?v=1796110922"
+   "image": "https://cdn-az.allevents.in/events2/banners/c0df0b3aa2eaea00c056777bf036069a34a64f7864d681d3f0aeacaa9375426d-rimg-w768-h960-dc181818-gmir?v=1796110922",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "showcase-2026-inf-dance-2026-12-20",
@@ -1130,7 +1706,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/showcase-2026-inf-dance/200031162998525",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events5/banners/61b918c9de5517348c65c78cbaf892837cf650b57532d5481e003093c1c53936-rimg-w1200-h447-dc080808-gmir?v=1795907845"
+   "image": "https://cdn-az.allevents.in/events5/banners/61b918c9de5517348c65c78cbaf892837cf650b57532d5481e003093c1c53936-rimg-w1200-h447-dc080808-gmir?v=1795907845",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "soho-jingle-run-2026-2026-12-20",
@@ -1143,7 +1724,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/soho-jingle-run-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "saigon-bar-bus-sightseeing-tour-2026-12-20",
@@ -1156,7 +1742,9 @@
    "url": "https://www.eventbrite.com/e/saigon-bar-bus-sightseeing-tour-tickets-1389714596769",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1042470573%2F2785209643921%2F1%2Foriginal.20250530-164116?w=267&auto=format%2Ccompress&q=75&sharp=10&s=dc510d3f5a67cec4ad7af8478b41e79b",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "sao-nhap-ngu-concert-day-3-tai-tp-hcm-2026-12-20",
@@ -1169,7 +1757,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/sao-nhap-ngu-concert-day-3-tai-tp-hcm/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "sgaming-giai-au-valorant-x-sgaming-2026-12-20",
@@ -1182,7 +1775,15 @@
    "url": "https://community.vnggames.com/tournament/val/20-12-2026-tp-ho-chi-minh-sgaming-mo-dang-ky-giai-dau-valorant-x-sgaming.html",
    "source": "VNGGames",
    "added": "2026-12-17",
-   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/12/09123%20(1).png"
+   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/12/09123%20(1).png",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "social-interests-meetup-2026-12-20",
@@ -1195,7 +1796,15 @@
    "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317663711/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/b/e/1/600_536767137.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/b/e/1/600_536767137.jpeg",
+   "orgs": [
+    "UniVini Social Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "star-gaming-giai-au-union-valorant-s5-26-2026-12-20",
@@ -1208,7 +1817,15 @@
    "url": "https://community.vnggames.com/tournament/val/20-12-2026-tp-ho-chi-minh-star-gaming-mo-dang-ky-giai-dau-union-valorant-s5-26.html",
    "source": "VNGGames",
    "added": "2026-12-17",
-   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/12/09123%20(1).jpg"
+   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/VALORANT/2026/12/09123%20(1).jpg",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "sunday-vietnamese-practice-cultural-exchange-in-saigon-2026-12-20",
@@ -1221,7 +1838,15 @@
    "url": "https://www.meetup.com/meet-locals-english-speaking-social-night-saigon/events/317640356/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/c/6/b/600_536883179.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/c/6/b/600_536883179.jpeg",
+   "orgs": [
+    "Meet Locals: English Speaking & Social Night (Saigon)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "tft-cybercore-gaming-giai-au-ai-chien-chao-vang-2026-12-20",
@@ -1234,7 +1859,15 @@
    "url": "https://community.vnggames.com/tournament/tft/20-12-2026-tp-ho-chi-minh-cybercore-gaming-chinh-th-c-mo-dang-ky-giai-dau-dai-chien-chao-vang.html",
    "source": "VNGGames",
    "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/15121%20(3).jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "tft-galaxy-esports-center-giai-au-ai-chien-chao-vang-2026-12-20",
@@ -1247,7 +1880,15 @@
    "url": "https://community.vnggames.com/tournament/tft/20-12-2026-tp-ho-chi-minh-galaxy-esports-center-chinh-th-c-mo-dang-ky-giai-dau-dai-chien-chao-vang.html",
    "source": "VNGGames",
    "added": "2026-12-17",
-   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/1012%20(2).png"
+   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/1012%20(2).png",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "tft-jx2-ht-gaming-giai-au-ai-chien-chao-vang-2026-12-20",
@@ -1260,7 +1901,15 @@
    "url": "https://community.vnggames.com/tournament/tft/20-12-2026-tp-ho-chi-minh-jx2-ht-gaming-chinh-th-c-mo-dang-ky-giai-dau-dai-chien-chao-vang.html",
    "source": "VNGGames",
    "added": "2026-12-17",
-   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/0712.jpg"
+   "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/0712.jpg",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "v-concert-2026-trai-tim-phuong-nam-2026-12-20",
@@ -1273,7 +1922,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/v-concert-2026-trai-tim-phuong-nam/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "aabn-year-end-gathering-business-connect-2026-12-21",
@@ -1286,7 +1940,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/aabn-year-end-gathering-and-business-connect/200031263139430",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events8/banners/b20ae122234997304ab8dbcda7fc16058265430d859085257a7f733ebd70a593-rimg-w1200-h675-dcf8f8e8-gmir?v=1796906067"
+   "image": "https://cdn-az.allevents.in/events8/banners/b20ae122234997304ab8dbcda7fc16058265430d859085257a7f733ebd70a593-rimg-w1200-h675-dcf8f8e8-gmir?v=1796906067",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "codex-hackathon-ho-chi-minh-city-2026-12-21",
@@ -1299,7 +1958,18 @@
    "url": "https://luma.com/wlq9msxm",
    "source": "luma.com",
    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/hr/51f7099e-cbf7-46cd-aaf3-4ecbb540d584.jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Codex Community Events",
+    "Nhi Nguyen",
+    "Thu Nguyen",
+    "Build Stuffs"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "le-trao-giai-male-icon-awards-2026-2026-12-21",
@@ -1312,7 +1982,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/male-icon-awards-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "monday-language-exchange-saigon-buddies-club-2026-12-21",
@@ -1325,7 +2000,15 @@
    "url": "https://www.meetup.com/meet-locals-english-speaking-social-night-saigon/events/317656887/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/0/1/1/600_537004113.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/0/1/1/600_537004113.jpeg",
+   "orgs": [
+    "Meet Locals: English Speaking & Social Night (Saigon)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "robotics-fencing-camp-2026-12-21",
@@ -1338,7 +2021,34 @@
    "url": "https://allevents.in/ho-chi-minh-city/robotics-and-fencing-camp/200031159043313",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYjUxNWYzZGVlZTc2YzkxMDMxMTc0MTgwZTg2YzU4NDM0NWE1NzlhNTBjYWM3YzQ3MWQ3MDU0MTg3NTQ1NTQyLXJpbWctdzEwODAtaDE2MjAtZGNmOGU4ZDgtZ21pcj92PTE3OTU4NTQxMzM.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "toa-am-tham-van-chuyen-gia-va-hoi-thao-chia-se-ket-qua-nghie-2026-12-21",
+   "title": "Tọa đàm tham vấn chuyên gia và Hội thảo Chia sẻ kết quả nghiên cứu thuộc Dự án ReCIPE với chủ đề “Bất bình đẳng dẫn đến khoảng cách số trong thời đại số” và “Đạ",
+   "start": "2026-12-21",
+   "time": "",
+   "venue": "UEH",
+   "cat": "tech",
+   "type": "conference",
+   "url": "https://www.ueh.edu.vn/su-kien/[sap-dien-ra]-toa-dam-tham-van-chuyen-gia-va-hoi-thao-chia-se-ket-qua-nghien-cuu-thuoc-du-an-recipe-voi-chu-de-“bat-binh-dang-dan-den-khoang-cach-so-trong-thoi-dai-so”-va-“dao-duc-trong-hoat-dong-tri-tue-nhan-tao”-79571",
+   "source": "UEH",
+   "image": "https://www.ueh.edu.vn/images/sdg/vi/sdg-9.png",
+   "campus": "UEH",
+   "orgs": [
+    "UEH"
+   ],
+   "seen_on": [
+    "UEH"
+   ],
+   "added": "2026-12-17",
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "young-entrepreneurs-winter-camp-2026-2026-12-21",
@@ -1351,7 +2061,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/young-entrepreneurs-winter-camp-2026/200031246856332",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84ZjJlZWMzNGRmZmY0ZWMwNTkwYzBiYzI0OGJlNTRmM2EwNGEwMDE3YzliMThkNzAxNjUzYzliMWU3NzQ4MzIyLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NzM3MDI3Mg.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "winter-camp-2026-district-2-7-a-winter-full-of-fun-discovery-2026-12-21",
@@ -1364,7 +2079,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/winter-camp-2026-district-2-and-7-a-winter-full-of-fun-and-discovery-with-mandarin/200031191942829",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yZGQzMTczYThiZmE5ZjM1MmY2OTA3NjUzOTA4Yzc4YzE3MTQ5MDQ0YzEzOTRjOTM5NzIyMjRjODc0MWFkOTg3LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjIxMDk2OA.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "ballet-the-nutcracker-kep-hat-de-2026-12-22",
@@ -1377,7 +2097,30 @@
    "url": "https://allevents.in/ho-chi-minh-city/ballet-the-nutcracker-kẸp-hẠt-dẺ/200031157100138",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jMmZkZDY1NTkxMjEyMTAzYTVhMTIwMzZkZmRmOTJlYjlkZDEyMzljMmQ2YjZlMjNiNDUwZGUwMWE5OGM3YWRmLXJpbWctdzEyMDAtaDYyOC1kYzA4MTgzOC1nbWlyP3Y9MTc5NTgzNjc1Nw.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "floral-soar-trien-lam-workshop-hoa-bon-mua-2026-12-22",
+   "title": "FLORAL SOAR — TRIỂN LÃM & WORKSHOP HOA BỐN MÙA 🌸",
+   "start": "2026-12-22",
+   "time": "00:00",
+   "venue": "Hoa Sen University",
+   "cat": "general",
+   "type": "arts",
+   "url": "https://allevents.in/ho-chi-minh-city/floral-soar-triỂn-lÃm-and-workshop-hoa-bỐn-mÙa/200031156169901",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-17",
+   "image": "https://cdn-az.allevents.in/events3/banners/a631fd6fbdd6ee509f919ffe70e3b087d08fd30b98d4fad078e6fba04d21db37-rimg-w960-h365-dce8c8a8-gmir?v=1795826821",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "saigon-friends-badminton-community-2026-12-22",
@@ -1390,7 +2133,15 @@
    "url": "https://www.meetup.com/ho-chi-minh-city-badminton-meetup-group/events/317840326/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/7/9/5/600_537402901.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/7/9/5/600_537402901.jpeg",
+   "orgs": [
+    "Saigon Friends Badminton Community"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "vietnamese-lesson-language-exchange-2026-12-22",
@@ -1403,7 +2154,9 @@
    "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317848020/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/e/3/0/600_536767728.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/1/e/3/0/600_536767728.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com"
   },
   {
    "id": "echoing-trip-sg09-sai-gon-by-night-23-12-2026-12-23",
@@ -1416,7 +2169,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-sg09-sài-gòn-by-night-2312/200031020709612",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events1/banners/121920f9cea4fdbfff9f4666aa7370cd605b0070dbbf5f0fcafb1a1dade5dd33-rimg-w1200-h675-dc18b8a8-gmir?v=1794356831"
+   "image": "https://cdn-az.allevents.in/events1/banners/121920f9cea4fdbfff9f4666aa7370cd605b0070dbbf5f0fcafb1a1dade5dd33-rimg-w1200-h675-dc18b8a8-gmir?v=1794356831",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "le-hoi-noel-me-yeu-go-vap-2026-12-23",
@@ -1429,7 +2187,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/lễ-hội-noel-mẹ-yêu-gò-vấp/200029893761735",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events4/banners/c5e2a063cbcda02c789d2ab577f74e123b5c0a98e9e8ad694a9d5c41a48834ee-rimg-w1200-h1032-dcc87868-gmir?v=1788496233"
+   "image": "https://cdn-az.allevents.in/events4/banners/c5e2a063cbcda02c789d2ab577f74e123b5c0a98e9e8ad694a9d5c41a48834ee-rimg-w1200-h1032-dcc87868-gmir?v=1788496233",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "open-cue-open-decks-wednesdays-2026-12-23",
@@ -1442,7 +2205,9 @@
    "url": "https://www.eventbrite.sg/e/open-cue-open-decks-wednesdays-tickets-2002500986356",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198511553%2F2985818851856%2F1%2Foriginal.20261123-045429?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ca5fc1b4015dec8de26a40dacd607274",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "vietnam-investment-forum-2027-tp-hcm-2026-12-23",
@@ -1455,7 +2220,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/vietnam-investment-forum-2027-tp-hcm/200031231689041",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yMzg5YjFhM2ZkNmM0Mzk1ZjA5ZmRhODRhMDU2ZWE4ZmI2ZmViOTk0NmZlMTk5MDBkNDIyODA5MzlhYzNiMzRiLXJpbWctdzk2MC1oNTA0LWRjMDgwODc4LWdtaXI_dj0xNzk2NjAwNDQw.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "christmas-special-stelios-vassiloudis-dj-ouch-2026-12-24",
@@ -1469,7 +2239,9 @@
    "url": "https://www.eventbrite.sg/e/christmas-special-stelios-vassiloudis-dj-ouch-tickets-2004924966546",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198120442%2F2985818851856%2F1%2Foriginal.20261116-234605?crop=focalpoint&fit=crop&w=156&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=0.339&s=cd943a21a0e24ee6786e94aefc2ea316",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "mundo-lingo-saigon-thao-dien-d-2-2026-12-24",
@@ -1482,7 +2254,15 @@
    "url": "https://www.meetup.com/mundo-lingo-saigon/events/317732214/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/8/8/a/e/600_528394990.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/8/8/a/e/600_528394990.jpeg",
+   "orgs": [
+    "Mundo Lingo Saigon"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "mundo-lingo-saigon-thao-dien-d2-2026-12-24",
@@ -1495,7 +2275,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/mundo-lingo-saigon-thao-dien-d2/200031265939507",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events6/banners/03742ac88b20149917d6cb9f15f61a7cafef5cc769a9c192e8379bbb53122608-rimg-w1043-h547-dcf8a808-gmir?v=1796944387"
+   "image": "https://cdn-az.allevents.in/events6/banners/03742ac88b20149917d6cb9f15f61a7cafef5cc769a9c192e8379bbb53122608-rimg-w1043-h547-dcf8a808-gmir?v=1796944387",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "saigon-town-development-circle-2026-12-24",
@@ -1508,7 +2293,15 @@
    "url": "https://www.meetup.com/coffee-talk-coding-club/events/317570682/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/e/4/6/f/600_537058479.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/e/4/6/f/600_537058479.jpeg",
+   "orgs": [
+    "Coffee Talk Coding Club"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "tfie-2026-trien-lam-thoi-trang-viet-nam-blue-tide-sail-on-2026-12-24",
@@ -1522,7 +2315,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/tfie-vietnam-fashion-exhibition-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "the-feast-christmas-eve-dinner-2026-12-24",
@@ -1535,7 +2333,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/the-feast-christmas-eve-dinner/200031143362103",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83M2ZkZTQ4OGI2YTFhZWZlMDk4ZGZhZjRiYjQ2NDA1Y2VmNDZhYmYyYmVkNjExYjdlNTgyN2M0NzVmZjc4MTgwLXJpbWctdzk2MC1oNTAzLWRjMTgwODE4LWdtaXI_dj0xNzk1NzE0ODYy.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "trien-lam-quoc-te-lam-ep-viet-nam-trien-lam-quoc-te-nganh-ch-2026-12-24",
@@ -1549,7 +2352,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/beauty-expo-2026-trien-lam-lam-dep-cham-soc-suc-khoe/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "vietnam-international-beauty-expo-2026-12-24",
@@ -1562,7 +2370,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/vietnam-international-beauty-expo/200031169891512",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events3/banners/fdb830e8bc5cabb5dfe37013dd4d96211a75fbaaa569cfa61420f3ed8e3e3cd3-rimg-w1080-h1920-dc083858-gmir?v=1795984933"
+   "image": "https://cdn-az.allevents.in/events3/banners/fdb830e8bc5cabb5dfe37013dd4d96211a75fbaaa569cfa61420f3ed8e3e3cd3-rimg-w1080-h1920-dc083858-gmir?v=1795984933",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "an-matsusaka-wagyu-tha-ga-2026-12-24",
@@ -1575,7 +2388,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/Ăn-matsusaka-wagyu-thẢ-ga/200031306287950",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events6/banners/9a96b6915353a86787920adb358e87af38c01520fd91b4a4624682f54af611ef-rimg-w1200-h1200-dc280808-gmir?v=1797426590"
+   "image": "https://cdn-az.allevents.in/events6/banners/9a96b6915353a86787920adb358e87af38c01520fd91b4a4624682f54af611ef-rimg-w1200-h1200-dc280808-gmir?v=1797426590",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "socialroad-christmas-dinner-2026-12-24",
@@ -1588,7 +2406,15 @@
    "url": "https://www.meetup.com/locals-international-friends-on-socialroad-saigon-vn/events/317821126/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/9/8/6/5/600_537579013.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/9/8/6/5/600_537579013.jpeg",
+   "orgs": [
+    "Locals & International Friends on SocialRoad, Saigon, VN"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "52b-2-days-ta-nang-phan-dung-hilltop-discovery-unveiling-the-2026-12-25",
@@ -1601,7 +2427,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/52b-2-days-ta-nang-phan-dung-hilltop-discovery-unveiling-the-majestic-green-hills/200031150097726",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events4/banners/b7ae196103807fe7401c4f69304aafd2a24502404bfddaac499ecc791cdde3e6-rimg-w1200-h900-dcc8c8b8-gmir?v=1795775126"
+   "image": "https://cdn-az.allevents.in/events4/banners/b7ae196103807fe7401c4f69304aafd2a24502404bfddaac499ecc791cdde3e6-rimg-w1200-h900-dcc8c8b8-gmir?v=1795775126",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "black-in-saigon-christmas-brunch-2026-12-25",
@@ -1614,7 +2445,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/black-in-saigon-christmas-brunch/200031191941216",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events3/banners/19ef2814f7a75af873bdc46f5785f2007e02a9935a494869f93e3fcb0b5ccce9-rimg-w640-h960-dc481808-gmir?v=1796210956"
+   "image": "https://cdn-az.allevents.in/events3/banners/19ef2814f7a75af873bdc46f5785f2007e02a9935a494869f93e3fcb0b5ccce9-rimg-w640-h960-dc481808-gmir?v=1796210956",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "hcmc-tech-mixer-dec25",
@@ -1627,7 +2463,9 @@
    "source": "Eventbrite",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://www.eventbrite.com.au/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1173199353%252F188149727845%252F1%252Foriginal.20251218-133256%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D069a536d7886c89f4ce7b2bbd5c4d195&amp;w=940&amp;q=75"
+   "image": "https://www.eventbrite.com.au/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1173199353%252F188149727845%252F1%252Foriginal.20251218-133256%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D069a536d7886c89f4ce7b2bbd5c4d195&amp;w=940&amp;q=75",
+   "trust": "medium",
+   "trust_why": "listed on Eventbrite, added and checked by hand"
   },
   {
    "id": "lien-hoan-am-nhac-quoc-te-tp-hcm-lan-thu-6-ho-do-hozo-2026-2026-12-25",
@@ -1641,7 +2479,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/hozo-2026-le-hoi-chinh/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-minh-tri-quoc-phu-bao-ang-khang-ngoc-em-nhac-thu-sau-tai--2026-12-25",
@@ -1654,7 +2497,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/lê-minh-trí-quốc-phú-bảo-Đăng-khang-ngọc-•-Đêm-nhạc-thứ-sáu-tại-ravie-tickets/80002219020958",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194882588%2F442422400804%2F1%2Foriginal.20261002-050612?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82222af676c1d1a2db01a9e40f79748c"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194882588%2F442422400804%2F1%2Foriginal.20261002-050612?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82222af676c1d1a2db01a9e40f79748c",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "tinh-hoa-lang-nghe-va-ac-san-vung-mien-2026-2026-12-25",
@@ -1668,7 +2516,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/tinh-hoa-lang-nghe-dac-san-vung-mien-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "trien-lam-quoc-te-design-with-nature-now-tp-hcm-2026-12-25",
@@ -1682,7 +2535,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/trien-lam-design-with-nature-now-tp-hcm-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "em-nhac-ong-hung-music-night-2026-12-25",
@@ -1695,7 +2553,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/dong-hung-music-night-ben-thanh-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "6a2-nam-cat-tien-national-park-where-nature-s-wonders-come-a-2026-12-26",
@@ -1708,7 +2571,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/6a2-nam-cat-tien-national-park-where-natures-wonders-come-alive/200030750322007",
    "source": "allevents.in",
    "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events1/banners/206f39f9408922f8ae68a5bca988426360a9377b0a8dc30f18b9439cfe2742ce-rimg-w1200-h900-dc181818-gmir?v=1790660406"
+   "image": "https://cdn-az.allevents.in/events1/banners/206f39f9408922f8ae68a5bca988426360a9377b0a8dc30f18b9439cfe2742ce-rimg-w1200-h900-dc181818-gmir?v=1790660406",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "diu-em-i-ghibli-tribute-concert-carrying-you-2026-12-26",
@@ -1721,7 +2589,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/dìu-em-đi-ghibli-tribute-concert-carrying-you/200030951936726",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iMzNhN2ZlMjUyYjc2Y2E0YTFiNDZiMTI3Y2FiMmY0NmU2NzFmMTU2NGYxNTk0MDY2YzM2OWJlMTBkNWFjMjY4LXJpbWctdzEyMDAtaDQ0NS1kYzc4YjhlOC1nbWlyP3Y9MTc5MzYwNDY4NQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "fan-meeting-innongsa-the-edge-of-horizon-giang-sinh-au-tien--2026-12-26",
@@ -1734,7 +2607,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/innongsa-the-edge-of-horizon-fan-meeting-tp-hcm-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ghibli-tribute-concert-carrying-you-8-the-theatre-cam-philha-2026-12-26",
@@ -1748,7 +2626,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/ghibli-tribute-concert-carrying-you-8-the-theatre-cam-philharmonic/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "khoa-hoc-professional-scrum-master-ai-essentials-2026-12-26",
@@ -1761,7 +2644,17 @@
    "url": "https://www.meetup.com/scrum-day-vietnam/events/316942743/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/5/3/b/1/600_532821425.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/5/3/b/1/600_532821425.jpeg",
+   "orgs": [
+    "Scrum Day Vietnam",
+    "Liberating Structures Vietnam"
+   ],
+   "seen_on": [
+    "dev.events",
+    "meetup.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on meetup.com, on 2 sites, organizer named"
   },
   {
    "id": "otaku-year-end-festival-2026-2026-12-26",
@@ -1774,7 +2667,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/otaku-year-end-festival-2026/200030044660957",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy82ZTE0YjgxOTJiZWQyMDgzY2EyZGM2Zjc4N2FlNjFjNDhjZDA2NzI4Yjc2NzhmNThmZWY4NzdjOWM2MTMxMzE4LXJpbWctdzEyMDAtaDY3NS1kY2M4MDgwOC1nbWlyP3Y9MTc5NjEzMjM1MA.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "otaku-festival-19-year-end-festival-2026-12-26",
@@ -1788,7 +2686,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/otaku-festival-19-year-end-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "practical-philosophy-meetup-saigon-2026-12-26",
@@ -1801,7 +2704,15 @@
    "url": "https://www.meetup.com/practical-philosophy-club-saigon/events/317478381/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/4/6/f/600_529842095.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/4/6/f/600_529842095.jpeg",
+   "orgs": [
+    "Practical Philosophy Club - Saigon"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "say-hi-2027-ai-nhac-hoi-on-nam-moi-ben-song-sai-gon-2026-12-26",
@@ -1814,7 +2725,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/say-hi-2027-dai-nhac-hoi-don-nam-moi-tp-hcm/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "tix3-live-tour-2026-buc-tuong-tai-tp-hcm-2026-12-26",
@@ -1827,7 +2743,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/tix3-live-tour-2026-buc-tuong-tp-hcm/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "the-read-circle-non-pressure-book-club-2026-12-26",
@@ -1840,7 +2761,15 @@
    "url": "https://www.meetup.com/saigon-hobby-circle/events/317539697/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/4/2/3/e/600_537256958.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/4/2/3/e/600_537256958.jpeg",
+   "orgs": [
+    "Saigon Hobby Circle"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "vong-tron-cuoi-nam-ai-2027",
@@ -1853,7 +2782,9 @@
    "source": "allevents.in",
    "added": "2026-12-17",
    "cat": "tech",
-   "noimage": true
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), added and checked by hand"
   },
   {
    "id": "em-nhac-toki-thanh-tho-k-o-day-2-2u-show-2026-12-26",
@@ -1866,7 +2797,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/dem-nhac-toki-thanh-tho-k-o-day-2-2u-show/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "giai-chay-ia-hinh-dinh-harvest-final-2026-2026-12-27",
@@ -1879,7 +2815,33 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/dinh-harvest-final-2026/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
+  },
+  {
+   "id": "japanese-language-exchange-2026-12-27",
+   "title": "Japanese Language Exchange/日本語交流会",
+   "start": "2026-12-27",
+   "time": "14:00",
+   "venue": "Sweet Home | The Bistro Coffee Sweet Home | Coffee View Đẹp Trương Định, 107 Trương Định, Phường 6, Quận 3, Hồ Chí Minh,",
+   "cat": "general",
+   "type": "social",
+   "url": "https://www.meetup.com/japanese-buddy-language-exchange-ho-chi-minh/events/317117865/",
+   "source": "meetup.com",
+   "orgs": [
+    "Japanese Buddy Language Exchange Ho Chi Minh"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "added": "2026-12-17",
+   "image": "https://secure.meetupstatic.com/photos/event/4/0/4/c/600_522496460.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "khoa-hoc-professional-scrum-product-owner-ai-essentials-2026-12-27",
@@ -1892,7 +2854,17 @@
    "url": "https://www.meetup.com/scrum-day-vietnam/events/316942747/",
    "source": "meetup.com",
    "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/c/e/8/600_528764264.jpeg"
+   "image": "https://secure.meetupstatic.com/photos/event/a/c/e/8/600_528764264.jpeg",
+   "orgs": [
+    "Scrum Day Vietnam",
+    "Liberating Structures Vietnam"
+   ],
+   "seen_on": [
+    "dev.events",
+    "meetup.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on meetup.com, on 2 sites, organizer named"
   },
   {
    "id": "mo-battle-vol-1-2026-12-27",
@@ -1904,7 +2876,13 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/mỞ-battle-vol1/200031222823428",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events2/banners/7b5e7aca7079604b357821c0ef931c27ee223c66c7fab6a5117f32831d4710f0-rimg-w768-h960-dc080808-gmir?v=1796509948",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "tft-six-coffee-star-gaming-giai-au-ai-chien-chao-vang-2026-12-27",
@@ -1917,7 +2895,15 @@
    "url": "https://community.vnggames.com/tournament/tft/27-12-2026-tp-ho-chi-minh-six-coffee-star-gaming-chinh-th-c-mo-dang-ky-giai-dau-dai-chien-chao-vang.html",
    "source": "VNGGames",
    "image": "https://cdn-mainsite-aka.vnggames.com/upload/community/source/News/TFT/2026/12/15121%20(2).jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "VNGGames"
+   ],
+   "seen_on": [
+    "VNGGames"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "x-metal-days-gone-by-2026-12-27",
@@ -1929,7 +2915,13 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/x-metal-days-gone-by/200031236056425",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events7/banners/5f68065d63fc5381dc0bead191cb9c45572fecc942d5b3c23c3c21b3f2dfe858-rimg-w960-h355-dc080808-gmir?v=1796625805",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "laser-limbo-family-tournament-2026-12-27",
@@ -1942,7 +2934,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/laser-limbo-family-tournament/200031253998921",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83M2VjMGM1ZjhkNzc4N2IxOWI5Mzg3NTM4NDAwNzE0NWNlNDAwMDgwZTE5NTVjZTFiZDVjN2Y2NzY3OWZiN2VmLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjgyNDc2MQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "countdown-chao-nam-moi-2027-tai-pho-i-bo-nguyen-hue-2026-12-28",
@@ -1955,7 +2952,13 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/countdown-chao-nam-moi-2027-tai-pho-di-bo-nguyen-hue/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ganh-show-phien-ban-ac-biet-chuyen-sai-gon-ke-bang-vu-ieu-am-2026-12-28",
@@ -1967,7 +2970,13 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/ganh-show-phien-ban-dac-biet-2026/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "lounge-asia-ho-chi-minh-city-international-social-meetup-eas-2026-12-29",
@@ -1979,7 +2988,10 @@
    "type": "social",
    "url": "https://www.eventbrite.com.au/e/lounge-asia-ho-chi-minh-city-international-social-meetup-easy-english-tickets-2003525156677",
    "source": "eventbrite.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "asian-background-social-lounge-asia-meetup-easy-english-hcmc-2026-12-29",
@@ -1991,7 +3003,16 @@
    "type": "social",
    "url": "https://www.meetup.com/loungeasia/events/316962382/",
    "source": "meetup.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Lounge Asia Asia-Pacific | Asian Socials (Easy English)"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "image": "https://secure.meetupstatic.com/photos/event/6/b/d/2/600_535707602.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "food-lovers-meetup-hcmc-buoi-gap-go-nhung-nguoi-yeu-am-thuc--2026-12-30",
@@ -2003,7 +3024,13 @@
    "type": "food",
    "url": "https://allevents.in/ho-chi-minh-city/food-lovers-meetup-hcmc-buổi-gặp-gỡ-những-người-yêu-ẩm-thực-tại-thành-phố-hồ-chí-minh/200030848699918",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events9/banners/7ad90207f80163ac296f5bee2aeb343d1905bdf9cbead790b9b97ac2ea7c3545-rimg-w1200-h900-dc080808-gmir?v=1792282158",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "runclub-outrun-the-comfort-zone-2026-12-30",
@@ -2015,7 +3042,13 @@
    "type": "sports",
    "url": "https://allevents.in/ho-chi-minh-city/runclub-outrun-the-comfort-zone/200031263141749",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events1/banners/482d40b11d53036b08f768053b169db5aa43cdd9ee91f4d446cffab2b3795c25-rimg-w1200-h900-dc181818-gmir?v=1796906089",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "chuoi-le-hoi-bien-khoi-song-binh-minh-2027-tai-vung-tau-2026-12-31",
@@ -2028,7 +3061,13 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/chuoi-le-hoi-bien-khoi-song-binh-minh-2027-vung-tau/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "chuong-trinh-nghe-thuat-chao-nam-moi-2027-phu-tho-du-kien-2026-12-31",
@@ -2040,7 +3079,13 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/chuong-trinh-nghe-thuat-chao-nam-moi-2027-phu-tho/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "countdown-chao-nam-moi-2027-tai-nghe-an-2026-12-31",
@@ -2052,7 +3097,13 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/countdown-chao-nam-moi-2027-nghe-an/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "nye-dj-ouch-manny-maham-crokay-2026-12-31",
@@ -2066,7 +3117,9 @@
    "url": "https://www.eventbrite.sg/e/nye-dj-ouch-manny-maham-crokay-tickets-2005904007885",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199135865%2F2985818851856%2F1%2Foriginal.20261203-145016?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.111&s=1c0de32d30c19ec4106dd116272a9ef3",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-31-1-2026-12-31",
@@ -2079,7 +3132,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-3112/200031264393035",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zZDk3YjIyYmJjN2ViNDBiODk1NjUzMjE2MmViNTgxYjVkYWJkNjM5ZDdkMmUxOWRjMmU2YjE1YjFiZDMxZGE4LXJpbWctdzEyMDAtaDYzMC1kYzA4MDgwOC1nbWlyP3Y9MTc5NjkyNjUzNQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "rave-a-tot-nye-dance-party-for-families-2026-12-31",
@@ -2091,7 +3149,13 @@
    "type": "music",
    "url": "https://allevents.in/ho-chi-minh-city/rave-a-tốt-nye-dance-party-for-families/200031142016815",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events4/banners/c4eea34a7e5ca6751edd94fc0807cf9ee0324e2182a3fac526decbc18bc0117a-rimg-w960-h960-dcf82828-gmir?v=1795694715",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "the-golden-night-2027-new-year-s-eve-party-in-ho-chi-minh-ci-2026-12-31",
@@ -2103,7 +3167,13 @@
    "type": "festival",
    "url": "https://allevents.in/ho-chi-minh-city/the-golden-night-2027-new-years-eve-party-in-ho-chi-minh-city/200031098729524",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events3/banners/be95e455fffd6a5c2e87e04a86453cc7856e7b4115648a6e67e5346eb3f13b79-rimg-w960-h480-dc080808-gmir?v=1795363643",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "echoing-trip-sg02-theo-dau-tien-nhan-01-01-2027-tet-duong-li-2027-01-01",
@@ -2116,7 +3186,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-sg02-theo-dấu-tiền-nhân-01012027-tết-dương-lịch/200031264405731",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wNjA1M2FhMjYzNGEwYzQ2MDkwZGY2NWUzMWQyOWI1ZTA2YzczYzQ4MWNjMTI2OTZhOTU2NGYzNTBlN2NjYjNjLXJpbWctdzEyMDAtaDY3NS1kYzE4YjhhOC1nbWlyP3Y9MTc5NjkyNjU5MQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "giai-chay-khoi-song-binh-minh-2027-2027-01-01",
@@ -2128,7 +3203,13 @@
    "type": "sports",
    "url": "https://allevents.in/ho-chi-minh-city/giải-chạy-khơi-sóng-bình-minh-2027/200030844151934",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events5/banners/66e7fac27ccac9841fa07b6376a4060e6694e75c43ff1e0d51247ab966ffe6b8-rimg-w1200-h1506-dc183888-gmir?v=1792175914",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "liveshow-tang-phuc-tai-tam-ao-ung-cho-anh-nua-2027-01-01",
@@ -2140,7 +3221,13 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/liveshow-tang-phuc-tai-tam-dao-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "tiktok-tet-fest-2027-2027-01-01",
@@ -2153,7 +3240,16 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/tiktok-tet-fest-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "TikTok"
+   ],
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com, organizer named"
   },
   {
    "id": "tiktok-tet-fest-2027",
@@ -2167,7 +3263,12 @@
    "source": "Hello Vietnam (HCMC gov)",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://hello.hochiminhcity.gov.vn/opengraph-image.png"
+   "image": "https://hello.hochiminhcity.gov.vn/opengraph-image.png",
+   "orgs": [
+    "TikTok"
+   ],
+   "trust": "high",
+   "trust_why": "official organizer page, added and checked by hand"
   },
   {
    "id": "nau-tiec-tron-goi-tai-gia-2027-01-01",
@@ -2179,7 +3280,13 @@
    "type": "social",
    "url": "https://allevents.in/ho-chi-minh-city/nấu-tiệc-trọn-gói-tại-gia/200029725904408",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events3/banners/0c80e014e0460a9b140823c2546e9bc6da959423bd122fef53e43c3458c0411a-rimg-w1200-h1600-dc888888-gmir?v=1788496360",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "larva-001-with-dopeamin-2027-01-02",
@@ -2193,7 +3300,9 @@
    "url": "https://www.eventbrite.sg/e/larva-001-with-dopeamin-tickets-2006820925410",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199811472%2F2789364566201%2F1%2Foriginal.20261215-054258?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.07&fp-y=0.502&s=429c0e1c8c1b1b327ba954851aab8df7",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "liveshow-at-g-ngay-mai-em-i-mat-tam-ao-2027-01-02",
@@ -2205,7 +3314,13 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/liveshow-dat-g-ngay-mai-em-di-mat-tam-dao-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "echoing-trip-nt01-lai-thieu-du-ky-03-01-2027-2027-01-03",
@@ -2218,7 +3333,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-nt01-lái-thiêu-du-ký-03012027/200031060685627",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wMDljM2E1YTViYTQwMzdmYmY3OGY2MDljN2ZiMjljZjZhMzZkZGZkYTQxNzhiMWJmNWRmYzIxMjEzNWJiMmQzLXJpbWctdzEyMDAtaDY3NS1kYzE4YjhhOC1nbWlyP3Y9MTc5NDg2NjcyNg.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "giai-chay-khoi-song-binh-minh-2027-2027-01-03",
@@ -2230,7 +3350,13 @@
    "type": "sports",
    "url": "https://festdiary.com/vi/vietnam/su-kien/giai-chay-khoi-song-binh-minh-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "k-rease-fan-meeting-duy-khanh-zhouzhou-tai-tp-hcm-2027-2027-01-03",
@@ -2242,7 +3368,13 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/k-rease-duy-khanh-zhouzhou-fan-meeting-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "liveshow-to-my-my-s-show-tinh-10-nam-2027-01-03",
@@ -2254,7 +3386,13 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/liveshow-to-my-my-show-tinh-10-nam/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "runclub-sunday-long-run-2027-01-03",
@@ -2267,7 +3405,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/runclub-sunday-long-run/200031285345613",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lNGU3OGYyMGJkNmY2YWNiYzVlNzc5Y2M4NmY3OTljZjg0YThmZTU4MzNiMTUwNDliNjEzZTBkNGQzMDA5MjhlLXJpbWctdzk2MC1oNzIwLWRjYjhjOGQ4LWdtaXI_dj0xNzk3MTY3MTcz.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "nerd-snipe-jan-2027",
@@ -2280,7 +3423,16 @@
    "source": "Meetup",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png"
+   "image": "https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png",
+   "orgs": [
+    "Nerd-snipe Saigon"
+   ],
+   "seen_on": [
+    "Meetup",
+    "meetup.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on Meetup, added and checked by hand, on 2 sites, organizer named"
   },
   {
    "id": "product-and-beyond-jan-2027",
@@ -2293,7 +3445,16 @@
    "source": "Meetup",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png"
+   "image": "https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png",
+   "orgs": [
+    "Product and Beyond"
+   ],
+   "seen_on": [
+    "Meetup",
+    "meetup.com"
+   ],
+   "trust": "high",
+   "trust_why": "listed on Meetup, added and checked by hand, on 2 sites, organizer named"
   },
   {
    "id": "friends-of-screate-labs-saigon-thursday-walk-2027-01-07",
@@ -2305,7 +3466,13 @@
    "type": "social",
    "url": "https://allevents.in/ho-chi-minh-city/friends-of-screate-labs-saigon-·-thursday-walk/4700031272716614",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "image": "https://cdn-az.allevents.in/events1/banners/37a04510-f55d-11f1-a977-4f16693c52a3-rimg-w744-h1292-dc181818-gmir.png?v=1796991613",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "mom-baby-tet-fest-hcmc-2027-hoi-cho-me-va-be-on-tet-2027-01-07",
@@ -2318,7 +3485,13 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/mom-baby-tet-fest-hcmc-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "noimage": true,
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "trien-vong-kinh-te-2027-2027-01-07",
@@ -2331,7 +3504,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/triỂn-vỌng-kinh-tẾ-2027/200031132837006",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80OGI4YmY5NWMzOTE2OWNhNDliNTU1YjM5YWZmYTc4MTYwMmM5M2UwMmY0MWYyOGY3MmVhYTJlMTE3ZTgwMjQ2LXJpbWctdzEyMDAtaDYyOS1kYzA4NDgyOC1nbWlyP3Y9MTc5NTYzNjg2Ng.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "vico-workshop-getting-to-yes-harvard-negotiation-2027-01-07",
@@ -2344,7 +3522,9 @@
    "url": "https://www.eventbrite.nl/e/vico-workshop-getting-to-yes-harvard-negotiation-registration-2006905553535",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199810985%2F3017224518341%2F1%2Foriginal.20261215-052440?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9fc5fb9d5618019398da374aaef47c99",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "fan-meeting-quan-nha-haha-hoi-lang-haha-chang-tp-hcm-2027-01-09",
@@ -2356,7 +3536,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/fan-meeting-quan-nha-haha-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "liveshow-vinh-tuan-chuyen-loai-co-em-2027-01-09",
@@ -2368,7 +3553,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/liveshow-vinh-tuan-chuyen-loai-co-dem-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "perthsanta-sweet-encounter-fan-meeting-tai-tp-hcm-2027-2027-01-09",
@@ -2380,7 +3570,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/perthsanta-sweet-encounter-fan-meeting-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "practical-philosophy-meetup-saigon-2027-01-09",
@@ -2392,7 +3587,9 @@
    "type": "social",
    "url": "https://www.meetup.com/practical-philosophy-club-saigon/events/317821671/",
    "source": "meetup.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com"
   },
   {
    "id": "quang-hung-masterd-the-initial-fancon-ban-tam-2027-01-09",
@@ -2404,7 +3601,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/quang-hung-masterd-the-initial-fancon-ban-tam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "trien-lam-quy-nghe-si-novikov-tp-hcm-2027-01-09",
@@ -2417,7 +3619,12 @@
    "type": "arts",
    "url": "https://festdiary.com/vi/vietnam/su-kien/trien-lam-quy-nghe-si-novikov-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "liveshow-35-nam-dong-chay-thanh-am-tieng-hat-nsut-kim-tieu-l-2027-01-10",
@@ -2429,7 +3636,12 @@
    "type": "music",
    "url": "https://allevents.in/ho-chi-minh-city/liveshow-35-nĂm-dÒng-chẢy-thanh-Âm-tiẾng-hÁt-nsƯt-kim-tiỂu-long/200031167209902",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "liveshow-35-nam-dong-chay-thanh-am-nsut-kim-tieu-long-2027-01-10",
@@ -2441,7 +3653,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/liveshow-35-nam-dong-chay-thanh-am/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "mua-vang-ngay-than-tai-2027-01-10",
@@ -2454,7 +3671,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/mua-vàng-ngày-thần-tài/200030951787004",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80MGE0NWE0ODcwNWE1Y2M4NGZjYTkzMDMwNmNiN2QxODgyMDcxNjVkMDM1NDg2NmE4YjNmNWRkMzU1MTdkOTk0LXJpbWctdzEyMDAtaDgwMC1kYzA4MDgwOC1nbWlyP3Y9MTc5MzYwMzk0NA.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "run-rise-2027-2027-01-10",
@@ -2467,7 +3689,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/run-and-rise-2027/200031222982808",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yMDc4MGJlODFlZDEyMGU5YTVlNTA0MjBmZmFiYzVkNmZiZTJkYzYyMDkwNjQ4NGNhNDFkNjNkNTJhODViMjgyLXJpbWctdzk2MC1oNTQwLWRjZjhmOGY4LWdtaXI_dj0xNzk2NTExNDg4.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "seakeen-next-chapter-fan-meeting-tai-tp-hcm-2027-2027-01-10",
@@ -2479,7 +3706,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/seakeen-next-chapter-fan-meeting-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "via-than-tai-2027-01-10",
@@ -2491,7 +3723,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/vÍa-thẦn-tÀi/200029808158549",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "oc-tau-piano-beyond-the-horizon-phia-ben-kia-chan-troi-nguye-2027-01-10",
@@ -2503,7 +3740,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/piano-recital-beyond-the-horizon-nguyen-hao-quang/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "acting-class-for-kids-teens-jan-jun-2027-2027-01-12",
@@ -2515,7 +3757,12 @@
    "type": "learning",
    "url": "https://allevents.in/ho-chi-minh-city/acting-class-for-kids-and-teens-jan-jun-2027/200031002550827",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "make-friends-in-saigon-hcmc-2027-01-12",
@@ -2527,7 +3774,15 @@
    "type": "social",
    "url": "https://www.meetup.com/make-friends-saigon/events/317771692/",
    "source": "meetup.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "orgs": [
+    "Make Friends Saigon"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "portfolio-management-course-2027-01-12",
@@ -2541,7 +3796,9 @@
    "url": "https://www.eventbrite.sg/e/portfolio-management-course-tickets-2002278039516",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F56265451%2F220572363630%2F1%2Foriginal.jpg?w=156&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C114%2C156%2C78&s=596bcdc1a108973cc964fb4025b9bfd8",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "britcham-pub-quiz-new-year-new-questions-same-friendly-rival-2027-01-13",
@@ -2554,7 +3811,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/britcham-pub-quiz-new-year-new-questions-same-friendly-rivalry/200031042782156",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy80YzE3NmExZTRlYWM3Nzk1NzRiY2EwNmMwY2M1MWFiYjM3OGMyODkzMWMyZjMwYzAxODdlOWRmZTBkODJiNjYxLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyP3Y9MTc5NDYyMTk1NQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "asian-fish-welfare-network-project-workshop-vietnam-2027-01-14",
@@ -2567,7 +3829,9 @@
    "url": "https://www.eventbrite.com/e/asian-fish-welfare-network-project-workshop-vietnam-tickets-2005692427041",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198983002%2F3001932864849%2F1%2Foriginal.20261201-124313?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=e6b2c7fb49f8882f5ed8eeaf9a2c7ff2",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "first-move-2027-ai-leaders-dinner-with-mongodb-2027-01-14",
@@ -2580,7 +3844,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/first-move-2027-ai-leaders-dinner-with-mongodb/4700031226982822",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kZWM2YmI3MC1mMTgwLTExZjEtODEzMy0wM2U0MWQ1M2ZlZmQtcmltZy13NjAwLWg2MDAtZGMwODE4MjgtZ21pci5wbmc_dj0xNzk2NTY3MTIy.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "le-trao-giai-mai-vang-lan-thu-32-2027-01-14",
@@ -2592,7 +3861,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/giai-mai-vang-lan-thu-32-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "vico-circle-reimagining-plastic-2027-01-14",
@@ -2605,7 +3879,9 @@
    "url": "https://www.eventbrite.nl/e/vico-circle-reimagining-plastic-tickets-2006688322792",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199888882%2F3017224518341%2F1%2Foriginal.20261216-080411?crop=focalpoint&fit=crop&w=438&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=087a073fcf4443f7feacdbc81ace8d52",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "vico-pizzamovie-the-boy-who-harnessed-the-wind-2027-01-14",
@@ -2618,7 +3894,9 @@
    "url": "https://www.eventbrite.nl/e/vico-pizzamovie-the-boy-who-harnessed-the-wind-tickets-2006906676895",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881201%2F3017224518341%2F1%2Foriginal.20261216-032859?crop=focalpoint&fit=crop&w=438&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=345fd1ce89b1aac6adfbd09fe650b6cd",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "tet-limited-edition-lop-hoc-goi-banh-chung-make-your-own-tra-2027-01-15",
@@ -2630,7 +3908,12 @@
    "type": "festival",
    "url": "https://allevents.in/ho-chi-minh-city/tết-limited-edition-lỚp-hỌc-gÓi-bÁnh-chƯng-make-your-own-traditional-bánh-chưng/200031294767735",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "beyond-festival-2027-by-hobby-horizon-2027-01-16",
@@ -2644,7 +3927,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/beyond-festival-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "chuong-trinh-i-bo-tu-thien-lawrence-s-ting-lan-thu-22-2027-2027-01-16",
@@ -2656,7 +3944,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/di-bo-tu-thien-lawrence-s-ting-2027-phu-my-hung/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "concert-jack-tuan-tour-the-jack-odyssey-2027-2027-01-16",
@@ -2668,7 +3961,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/jack-tuan-tour-the-jack-odyssey-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "lotus-head-w-tba-secret-band-2027-01-16",
@@ -2680,7 +3978,12 @@
    "type": "music",
    "url": "https://allevents.in/ho-chi-minh-city/lotus_head-w-tba-secret-band/200031210202121",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "park-siwoo-fan-meeting-asia-tour-tai-tp-hcm-2027-2027-01-16",
@@ -2692,7 +3995,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/park-siwoo-fan-meeting-asia-tour-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "the-growing-circle-2-getting-through-the-holiday-season-with-2027-01-16",
@@ -2704,7 +4012,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/the-growing-circle-2-getting-through-the-holiday-season-without-losing-yourself/200031261048427",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "eximbank-hcmc-marathon-2027-lan-thu-14-2027-01-17",
@@ -2716,7 +4029,33 @@
    "type": "sports",
    "url": "https://festdiary.com/vi/vietnam/su-kien/eximbank-hcmc-marathon-2027-lan-thu-14/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
+  },
+  {
+   "id": "information-day-discover-rmit-scholarships-2027-and-pathways-2027-01-17",
+   "title": "Information Day: Discover RMIT scholarships 2027 and pathways to RMIT",
+   "start": "2027-01-17",
+   "time": "",
+   "venue": "RMIT",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://www.rmit.edu.vn/events/infosessions/ug",
+   "source": "RMIT",
+   "campus": "RMIT",
+   "orgs": [
+    "RMIT"
+   ],
+   "seen_on": [
+    "RMIT"
+   ],
+   "added": "2026-12-17",
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "you-had-me-at-first-bite-happy-gfriend-12th-anniversary-2027-01-17",
@@ -2728,7 +4067,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/you-had-me-at-first-bite-happy-gfriend-12th-anniversary/200031137788115",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "global-immigration-investment-summit-giis-2027-wealth-beyond-2027-01-19",
@@ -2740,7 +4084,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/global-immigration-and-investment-summit-giis-2027-wealth-beyond-borders/200031263141142",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "le-trao-giai-lan-song-xanh-lan-thu-29-du-kien-2027-01-20",
@@ -2752,7 +4101,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/giai-thuong-lan-song-xanh-lan-thu-29-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "property-deal-network-ho-chi-minh-vietnam-pdn-investor-netwo-2027-01-20",
@@ -2765,7 +4119,9 @@
    "url": "https://www.eventbrite.co.uk/e/property-deal-network-ho-chi-minh-vietnam-pdn-investor-networking-event-tickets-1999694328567",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F480813169%2F138789452760%2F1%2Foriginal.20191105-214025?w=438&auto=format%2Ccompress&q=75&sharp=10&rect=61%2C0%2C438%2C219&s=b031b9e0963eddb2d99b56377d6bac26",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "le-hoi-tet-viet-2027-2027-01-21",
@@ -2778,7 +4134,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-tet-viet-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "cho-hoa-xuan-tren-ben-duoi-thuyen-2027-2027-01-22",
@@ -2791,7 +4152,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/cho-hoa-xuan-tren-ben-duoi-thuyen-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "giai-chay-at-thep-city-trail-2027-2027-01-23",
@@ -2804,7 +4170,12 @@
    "type": "sports",
    "url": "https://festdiary.com/vi/vietnam/su-kien/giai-chay-dat-thep-city-trail-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "japan-vietnam-style-expo-2027-japan-now-anime-am-thuc-cong-n-2027-01-23",
@@ -2818,7 +4189,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/japan-vietnam-style-expo-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "hoi-hoa-xuan-phu-my-hung-2027-xuan-hanh-phuc-2027-01-24",
@@ -2831,7 +4207,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/hoi-hoa-xuan-phu-my-hung-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "tet-run-mien-nam-2027-2027-01-24",
@@ -2843,7 +4224,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/tet-run-mien-nam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "huy-nhat-to-su-2027-01-26",
@@ -2855,7 +4241,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/húy-nhật-tổ-sư/200029830037605",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "cho-hoa-xuan-binh-ien-inh-mui-2027-2027-01-28",
@@ -2869,7 +4260,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/cho-hoa-xuan-binh-dien-dinh-mui-2027/",
    "source": "festdiary.com",
    "image": "https://festdiary.com/images/cho-hoa.jpg",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "hoi-hoa-xuan-tao-an-lan-thu-47-2027-2027-01-30",
@@ -2882,7 +4278,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/hoi-hoa-xuan-tao-dan-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "echoing-trip-nt01-lai-thieu-by-night-31-01-2027-2027-01-31",
@@ -2895,7 +4296,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-nt01-lái-thiêu-by-night-31012027/200031263434702",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy83ZDUzOGJhOGQ2YjBiZWYxZTRkMmVjYWYzOTExNzEyYzY0MWU3ZGJiMzRiNzEyMDVkMjQ0OWNiZjhiZDk3OTJkLXJpbWctdzEyMDAtaDY3NS1kYzE4YjhhOC1nbWlyP3Y9MTc5NjkxMjQwMQ.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "uong-hoa-nguyen-hue-tet-inh-mui-2027-2027-02-02",
@@ -2908,7 +4314,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/duong-hoa-nguyen-hue-tet-dinh-mui-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "uong-sach-tet-inh-mui-2027-2027-02-02",
@@ -2921,7 +4332,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/duong-sach-tet-dinh-mui-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ban-phao-hoa-em-giao-thua-tet-inh-mui-2027-tai-nghe-an-2027-02-05",
@@ -2933,7 +4349,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/ban-phao-hoa-giao-thua-tet-dinh-mui-2027-nghe-an/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "mua-kich-tet-tp-hcm-2027-2027-02-06",
@@ -2946,7 +4367,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/mua-kich-tet-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-bach-hac-en-tam-giang-2027-2027-02-08",
@@ -2959,7 +4385,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-bach-hac-den-tam-giang-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-en-mau-au-co-2027-2027-02-10",
@@ -2972,7 +4403,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-den-mau-au-co-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-khai-ha-dan-toc-muong-muong-bi-2027-2027-02-11",
@@ -2985,7 +4421,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-khai-ha-dan-toc-muong-muong-bi-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "echoing-trip-khai-xuan-khai-xuan-cau-an-12-02-2027-mung-7-2027-02-12",
@@ -2997,7 +4438,12 @@
    "type": "sports",
    "url": "https://allevents.in/ho-chi-minh-city/echoing-trip-khai-xuân-khai-xuân-cầu-an-12022027-mùng-7/200031202873319",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "hoi-xoan-2027-2027-02-12",
@@ -3010,7 +4456,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/hoi-xoan-2027-phu-tho/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-en-thac-bo-2027-2027-02-12",
@@ -3023,7 +4474,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-den-thac-bo-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-tro-tram-2027-2027-02-16",
@@ -3036,7 +4492,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-tro-tram-2027-phu-tho/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-chua-ba-thien-hau-thu-dau-mot-2027-02-19",
@@ -3049,7 +4510,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-chua-ba-thien-hau-thu-dau-mot/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-nguyen-tieu-cho-lon-2027-2027-02-19",
@@ -3062,7 +4528,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-nguyen-tieu-cho-lon-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "project-analysis-and-management-2027-02-23",
@@ -3076,7 +4547,9 @@
    "url": "https://www.eventbrite.sg/e/project-analysis-and-management-tickets-2002282420620",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F56265451%2F220572363630%2F1%2Foriginal.jpg?w=156&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C114%2C156%2C78&s=596bcdc1a108973cc964fb4025b9bfd8",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "viatt-2027-hoi-cho-thuong-mai-quoc-te-det-may-viet-nam-2027-02-24",
@@ -3089,7 +4562,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/viatt-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "fintech-revolution-summit-vietnam-2027-02-25",
@@ -3102,7 +4580,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/fintech-revolution-summit-vietnam-tickets/80002359540347",
    "source": "allevents.in",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjA3YzQyYTQ0ZDM1LmpwZw.webp",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "vifa-expo-2027-trien-lam-noi-that-quoc-te-2027-02-26",
@@ -3115,7 +4598,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/vifa-expo-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "dinh-harvest-spring-2027-giai-trail-nui-dinh-2027-02-27",
@@ -3127,7 +4615,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/dinh-harvest-spring-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "japan-vietnam-festival-2027-lan-thu-12-jvf-2027-02-27",
@@ -3141,7 +4634,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/japan-vietnam-festival-2027-lan-thu-12/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ngay-hoi-van-hoa-mua-xuan-ho-duong-tinh-phu-tho-2027-2027-02-27",
@@ -3154,7 +4652,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/ngay-hoi-van-hoa-mua-xuan-ho-duong-phu-tho-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-ao-dai-tp-hcm-2027-2027-03-01",
@@ -3167,7 +4670,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-ao-dai-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "corporate-credit-analysis-master-class-2027-03-02",
@@ -3181,7 +4689,9 @@
    "url": "https://www.eventbrite.sg/e/corporate-credit-analysis-master-class-tickets-2004083369306",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196845177%2F220572363630%2F1%2Foriginal.jpg?w=156&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C111%2C156%2C78&s=c8b47ac85c82030a40760039e0d08489",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "hawaexpo-2027-hoi-cho-o-go-va-noi-that-viet-nam-2027-03-03",
@@ -3194,7 +4704,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/hawaexpo-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "iciit-12th-international-conference-on-intelligent-informati-2027-03-04",
@@ -3208,7 +4723,9 @@
    "url": "https://www.eventbrite.com/e/iciit-12th-international-conference-on-intelligent-information-technology-tickets-1990948256831",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186040564%2F183815772042%2F1%2Foriginal.20260603-090207?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.069&fp-y=0.038&s=107befd57daea8905ce9fca0104b2624",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "tlefirstone-just-you-me-fan-meeting-tai-tp-hcm-2027-2027-03-06",
@@ -3220,7 +4737,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/tlefirstone-just-you-and-me-fan-meeting-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "giai-en-hung-marathon-ve-nguon-2027-2027-03-07",
@@ -3232,7 +4754,12 @@
    "type": "sports",
    "url": "https://festdiary.com/vi/vietnam/su-kien/giai-den-hung-marathon-ve-nguon-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "teeteepor-right-on-time-fan-meeting-tai-tp-hcm-2027-2027-03-07",
@@ -3244,7 +4771,12 @@
    "type": "music",
    "url": "https://festdiary.com/vi/vietnam/su-kien/teeteepor-right-on-time-fan-meeting-tp-hcm-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ultra-asia-race-2027-2027-03-08",
@@ -3257,7 +4789,12 @@
    "type": "sports",
    "url": "https://festdiary.com/vi/vietnam/su-kien/ultra-asia-race-2027-mai-chau/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "2027-eb-5-global-immigration-expo-vietnam-2027-03-10",
@@ -3271,7 +4808,9 @@
    "url": "https://www.eventbrite.com/e/2027-eb-5-global-immigration-expo-vietnam-tickets-2003682469203",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196634491%2F1270446424833%2F1%2Foriginal.20261026-210839?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ec73f543d796122094552586bda5bd98",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "drinktech-vietnam-2027-khu-trung-bay-cong-nghe-o-uong-trong--2027-03-10",
@@ -3284,7 +4823,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/drinktech-vietnam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "propak-vietnam-2027-trien-lam-quoc-te-cong-nghe-che-bien-va--2027-03-10",
@@ -3297,7 +4841,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/propak-vietnam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "future-health-medical-technology-biohacking-festival-in-ho-c-2027-03-12",
@@ -3311,7 +4860,9 @@
    "url": "https://www.eventbrite.com/e/future-health-medical-technology-biohacking-festival-in-ho-chi-minh-city-tickets-1999977651995",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192856980%2F3005601342688%2F1%2Foriginal.20260907-052556?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e711076eec4eda41a68a5492c7e04a5e",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "happy-startuptm-connecting-startups-investors-ho-chi-minh-ci-2027-03-12",
@@ -3325,7 +4876,9 @@
    "url": "https://www.eventbrite.com/e/happy-startuptm-connecting-startups-investors-ho-chi-minh-city-tickets-2000192604925",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192986180%2F3005601342688%2F1%2Foriginal.20260908-170449?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=850c456039f266447be288e47caa1206",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "ha-giang-ultra-trail-2027-03-12",
@@ -3337,7 +4890,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/ha-giang-ultra-trail/200030791456744",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "living-tomorrowtm-ho-chi-minh-city-holistic-real-estate-desi-2027-03-12",
@@ -3351,7 +4909,9 @@
    "url": "https://www.eventbrite.com/e/living-tomorrowtm-ho-chi-minh-city-holistic-real-estate-design-wellness-tickets-2000038345531",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192900108%2F3005601342688%2F1%2Foriginal.20260907-172905?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=393e1853a38cb84df50508b7934d3613",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "world-ballet-superstars-vietnam-gala-2027-tai-tp-hcm-2027-03-13",
@@ -3363,7 +4923,12 @@
    "type": "arts",
    "url": "https://festdiary.com/vi/vietnam/su-kien/world-ballet-superstars-vietnam-gala-2027-tp-hcm/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "britcham-fun-run-2027-run-have-fun-feel-the-energy-2027-03-14",
@@ -3376,7 +4941,12 @@
    "url": "https://allevents.in/ho-chi-minh-city/britcham-fun-run-2027-run-have-fun-and-feel-the-energy/200031288723151",
    "source": "allevents.in",
    "image": "https://dyn-image.allevents.in/generate-image?v=4&title=BRITCHAM+FUN+RUN+2027+-+RUN%2C+HAVE+FUN+%26+FEEL+THE+ENERGY%21&date=Sun+Mar+14+2027+at+05%3A30+am&bg=2",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "hortex-vietnam-2027-03-16",
@@ -3388,7 +4958,12 @@
    "type": "other",
    "url": "https://allevents.in/ho-chi-minh-city/hortex-vietnam/3700031042251050",
    "source": "allevents.in",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "agritechnica-asia-vietnam-2027-trien-lam-may-moc-va-ky-thuat-2027-03-17",
@@ -3401,7 +4976,12 @@
    "type": "arts",
    "url": "https://festdiary.com/vi/vietnam/su-kien/agritechnica-asia-vietnam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "hortex-vietnam-2027-2027-03-17",
@@ -3414,7 +4994,12 @@
    "type": "other",
    "url": "https://festdiary.com/vi/vietnam/su-kien/hortex-vietnam-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "le-hoi-dinh-co-long-hai-2027-2027-03-17",
@@ -3427,7 +5012,12 @@
    "type": "festival",
    "url": "https://festdiary.com/vi/vietnam/su-kien/le-hoi-dinh-co-long-hai-2027/",
    "source": "festdiary.com",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "ensci-ho-chi-minh-2027-int-conference-on-engineering-science-2027-05-05",
@@ -3441,7 +5031,9 @@
    "url": "https://www.eventbrite.com/e/ensci-ho-chi-minh-2027-int-conference-on-engineering-sciences-05-06-may-tickets-1994004734839",
    "source": "eventbrite.com",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195848778%2F239220397465%2F1%2Foriginal.20261015-085750?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7d6b7049c28966876fa3f8b2a348d620",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "trust": "medium",
+   "trust_why": "listed on eventbrite.com"
   },
   {
    "id": "smart-city-asia-2027-trien-lam-thanh-pho-thong-minh-chau-a-2027-05-06",
@@ -3455,7 +5047,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/smart-city-asia-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "smart-tech-vietnam-2027",
@@ -3469,7 +5066,9 @@
    "source": "vietbest.vn",
    "added": "2026-12-17",
    "cat": "tech",
-   "image": "https://expo.vietbest.vn/media/com_jbusinessdirectory/pictures/events/151/smart-tech-vietnam-2027-banner-trien-lam-cong-nghe-lien-nganh.webp"
+   "image": "https://expo.vietbest.vn/media/com_jbusinessdirectory/pictures/events/151/smart-tech-vietnam-2027-banner-trien-lam-cong-nghe-lien-nganh.webp",
+   "trust": "medium",
+   "trust_why": "listed on vietbest.vn, added and checked by hand"
   },
   {
    "id": "vietnam-international-smart-factory-expo-2027-vse-trien-lam--2027-05-12",
@@ -3483,7 +5082,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/vietnam-international-smart-factory-expo-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "edutech-vietnam-expo-2027-trien-lam-cong-nghe-giao-duc-2027-06-29",
@@ -3497,7 +5101,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/edutech-vietnam-expo-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "vietnam-ictcomm-2027-trien-lam-quoc-te-ve-vien-thong-va-cong-2027-06-29",
@@ -3511,7 +5120,12 @@
    "url": "https://festdiary.com/vi/vietnam/su-kien/vietnam-ictcomm-2027/",
    "source": "festdiary.com",
    "added": "2026-12-17",
-   "noimage": true
+   "noimage": true,
+   "seen_on": [
+    "festdiary.com"
+   ],
+   "trust": "medium",
+   "trust_why": "listed on festdiary.com"
   },
   {
    "id": "founders-running-club",
@@ -3524,7 +5138,9 @@
    "url": "https://www.createwith.com/cities/ho-chi-minh-city",
    "source": "createwith.com",
    "added": "2026-12-17",
-   "cat": "tech"
+   "cat": "tech",
+   "trust": "medium",
+   "trust_why": "listed on createwith.com, added and checked by hand"
   },
   {
    "id": "openclaw-meetup",
@@ -3537,7 +5153,9 @@
    "url": "https://luma.com/65fp4ss8",
    "source": "Luma",
    "added": "2026-12-17",
-   "cat": "tech"
+   "cat": "tech",
+   "trust": "medium",
+   "trust_why": "listed on Luma, added and checked by hand"
   }
  ],
  "watch": [
@@ -3624,9 +5242,35 @@
    "note": "Tickets for concerts, shows and festivals",
    "url": "https://ticketbox.vn/",
    "cat": "general"
+  },
+  {
+   "name": "GDG on Campus (HCMC universities)",
+   "note": "UIT, IU, HCMUS, Bách Khoa, FPT, Saigon Uni, Hoa Sen, Transport Uni",
+   "url": "https://gdg.community.dev/chapters/search?q=Ho%20Chi%20Minh",
+   "cat": "tech"
+  },
+  {
+   "name": "University event pages",
+   "note": "UEH, TDTU, RMIT, HCMUTE, UEL",
+   "url": "https://www.ueh.edu.vn/su-kien",
+   "cat": "general"
   }
  ],
  "news": [
+  {
+   "title": "Tài xế xe ôm công nghệ đội nắng trải nghiệm xe máy điện ở TP.HCM - Znews",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnJPNmlXNVBFdWl6ZDQ0RGFzTXEyclJDMGZ3NzFqcllxaFFUM0tCeV9IQktIa3NJWHgwbTdaX2VjS19QYXA3bzlQdGdCX2dDRWR4SklnRGxQYlBiRnpLSTU0TDA2eDhWTkZEQmk0V3pRU3g5NXhWeEhVQmx2UHh4WW51NWtBUjBlaWZHeUF1TkYxYXJxTXJ6SUV5dHdsTWxDRHkydlFVRC0?oc=5",
+   "date": "2026-12-17",
+   "source": "Znews",
+   "cat": "tech"
+  },
+  {
+   "title": "Dấu ấn sự kiện lập trình, trí tuệ nhân tạo sinh viên quốc tế tại Đà Nẵng - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGZ6RTdZaG1tODZRcXFsTDY4LW5pZGR5V1RSYlE0ZXNEekk3bEFaNXVFQkxUeWJfdGNmcDVmTTVYX1FSTko4QjVZVWhRckQyN1Z3Y3hIaWlZeHRhc2tpdkhaVXY0TnpfNVF1dGlMRlNwZEFkTXpTZVlLOWUycDF2c2FiMkxVYVBkYndLcHh6YUlWOFFTNDZiaEJB?oc=5",
+   "date": "2026-12-17",
+   "source": "Vietnam.vn",
+   "cat": "tech"
+  },
   {
    "title": "UGREEN bắt tay POP MART, ra mắt bộ sưu tập công nghệ mang dấu ấn HACIPUPU - HTV",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNG9FMS1mZU40ODE2SUlRN2dOMmVQNjBQS2dzRXdFVi03NE9aUWJpbTd6Y1JQX0NHWEJUeXBYSGU2eU1YM1B1V2VsejVjelV0ZGZMWVd1Zk1NNno0ZDVVWldYejNsWTlWekw5RXNMZ2xOMXJMUEZkU3EtRW4tYzBtcjVIZjNLX3lQVHBDZUJjOHE2M2JCaU5LMjJ6bF85dDBmU01EeDV6T2sycE9rOERF?oc=5",
@@ -3641,6 +5285,14 @@
    "source": "Báo Lâm Đồng",
    "cat": "tech",
    "kind": "competition"
+  },
+  {
+   "title": "Trường Đại học Công nghệ Kỹ thuật TP.HCM tăng cường kết nối, mở rộng cơ hội việc làm quốc tế cho sinh viên - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeUVyOU5wOXk1UmVWc0NrdnBVQlhEdmp2SkRSalJaYXI5MlBtcXFWZ05mNWZwVnlQbjlOWEI0VzF2ZHJBYlp5ZUE0WTRqNzdCdml4SHJ6UThUSUVKYzBUeWliS1hQWEk0M1NHeDIxM2ZNTFJSZlRrd2RnX2dmNjZLZ3B0RlRDbXgzbU5weUNhakNjU0ltWU9VWVhxejcyUVJNYTVkVEJRMjlJUml1c3BtNE11TjZJbjdicnNSMkNhUVRXZXpXZW1Z?oc=5",
+   "date": "2026-12-15",
+   "source": "Vietnam.vn",
+   "cat": "tech",
+   "campus": true
   },
   {
    "title": "Phát động cuộc thi về STEM, AI, Robotic và Toán học cho học sinh phổ thông - Báo Thanh Hóa",
@@ -3686,6 +5338,29 @@
    "open": true
   },
   {
+   "title": "Đại học Quốc gia TP. Hồ Chí Minh ra mắt Không gian Đổi mới sáng tạo - HTV",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWS1FNTVMbTNMNk9jdlNlU3doY0lhc0g4QzNEY3JXZGJaMkhZMVZXbW5Qa2JNa3BXM2YxNmI5LXdxRXBzejA4aGRRbkplZ0NTVG9BcGtBODFoRUN6QzJteEdja3Q2Q3VNSlNObzdydE1sclcxeWVYcnF0UGtCYW9OdGtGRGcxQUowVDNvYUE4WlNmVzJUUG50bGlBOTJDQlVVZ2VFcWRNcw?oc=5",
+   "date": "2026-12-14",
+   "source": "HTV",
+   "cat": "tech"
+  },
+  {
+   "title": "Trường Đại học Mở TP HCM kết nối 2.500 việc làm, thực tập cho sinh viên - Tạp chí Diễn đàn Doanh nghiệp",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3k2S0FwTTc3R0s3ZE1GZE5BekYxcW54THZ5a1dYUUJUUlNfWWpTb1ZoOEtFZWV2ZzJ4OUI2ZUVkSEx3TlU0RlNWVGlvcXNpZExWeTBRRVYyOW5NVWRnUlIwalMyZlNieUIwS3EwdGVVSlhmbXJ3OHUyVFpXX09IeTFVWmExVEFFMDI1YWlDVXRiT09iTXNrc1pSdV8yM0p1MXZldVVNZmZLa19EbS13VDg3VjQ?oc=5",
+   "date": "2026-12-14",
+   "source": "Tạp chí Diễn đàn Doanh nghiệp",
+   "cat": "general",
+   "campus": true
+  },
+  {
+   "title": "Ulaw Career Day 2026: Mở rộng cơ hội nghề nghiệp cho sinh viên - VOH",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTA3UG5xaDJBVFR5WDF6Mi1BOW1PVWJQTml6S1B5c2N1T3ppZm1Wb3lELVlCUGQxRDd4WUU4LVFaOTAyRU9iU3htLU5ETTV0YnFQRVZkdUZxRTZhLVZDYWZPV1QwTmtoVU1sNU5BT3NLZjdnSm5Fc0p2dWZSNW9aMVN1UTJSVmp6T0NmRWlZWkQ2b050RDl2ZmZNZEVqZDh1c0tz?oc=5",
+   "date": "2026-12-14",
+   "source": "VOH",
+   "cat": "general",
+   "campus": true
+  },
+  {
    "title": "Sinh viên Trường Đại học Công nghệ đạt Cúp Vàng Kỳ thi Olympic Tin học Sinh viên Việt Nam lần thứ 35 và huy chương Bạc Lập trình sinh viên quốc tế ICPC Asia Danang - vnu.edu.vn",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYUszdDdnNVQtUnZhQ2RDQVVsTmUyR1ZzZ2ZkNFhldEZYbjNBMEVFWjRhcC1PQ1c4a3ZGN3JGSVlJT09FSGNQclpmZkN3MzdKcTdHVE41aVpMQ09UcGt1bzcxVGNoX2w5Tktrb1ZNUG1lOVBQRF8zN0VuaUNyWTJSNW0tVkh4aGVEZHoxaWJ2a0lmQndBVnZncmFzY0dvVjloU2JCQ052blo1S21qQlpmZVY4aTd5NXBhV05XNW9vYmRwV19xZ05jZGRXV0g2T04xV3RWaHI3X3dLZ19SX3FGSWhDd2cwcVpLek1YNTFRbjRBZHdmWkV6S2RLLVVyMGtPOGVNekQxTFRjZ25nU3d1VDJqaE9vOWNWWVk4SzhCZlN5X3YtdHc?oc=5",
    "date": "2026-12-14",
@@ -3700,6 +5375,46 @@
    "source": "Học viện Cảnh sát nhân dân",
    "cat": "tech",
    "kind": "competition"
+  },
+  {
+   "title": "Hơn 1.000 sinh viên trường Luật kết nối trực tiếp với nhà tuyển dụng - BÁO SÀI GÒN GIẢI PHÓNG",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFNNcVFoUGtpYjByQkg3QWVqbXpUb2NRRHBFY0pzWThsNVU5ZFpqZWNCcUdCdHVnWFRfaEh0N01lcWtQdFVXN2lXVzluVlotQlYwaFlwOFVsR0QwRnpBNkRTV0FDYWdRQlJERXFKUWk3MlNrelRZSFA1ZXZxd184Qlhod294aE9UWkRLYjJzeEtLdENVVjJHQi15UHhoZFJaVFBaLUI5clV6YTA?oc=5",
+   "date": "2026-12-13",
+   "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+   "cat": "general",
+   "campus": true
+  },
+  {
+   "title": "ULAW kết nối sinh viên với nhà tuyển dụng qua Ngày hội việc làm - Báo Pháp Luật Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXd2dXhRa3NCSUg0ZDZrajVVSE1GV3BQeWt0SWxPYWtkcmZqNkgxOGtLbVZoYVJGQ3dXSjB3M0VVejJCVXQxQmk4TkdZS1pQeGVjVmtaQkZjR2lvTzM3T2syODJwY00yb082aUZqdEczelJxRWhjdmlkeFNFclk4UWpMdnoxbzBHRkFxWnFybkpVOHpaSEE?oc=5",
+   "date": "2026-12-13",
+   "source": "Báo Pháp Luật Việt Nam",
+   "cat": "general",
+   "campus": true
+  },
+  {
+   "title": "Sinh viên Luật tìm việc: Nhà tuyển dụng trực tiếp góp ý CV, phỏng vấn tại trường - Báo Văn Hóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaEZyRldQczZZR21VX2FZNmcyOTQ3OXJpT2lTU3lnd0RTMTB0MDhvNmZrSnpFa1R4LTNjOW5xMmJ2RGpVTlhCdkFnek5DZDhpdjR5OGVVV3JyOWtDR0tMYUdwTnpkNEQ4cThGWkh5U09ZWFNPemZpNm9VS0NtNENBY3lFd1lsWmlCSWRGdFlMOUcxdmFMN0dkY2N0endmU0g4aF92OUpOYw?oc=5",
+   "date": "2026-12-13",
+   "source": "Báo Văn Hóa",
+   "cat": "general",
+   "campus": true
+  },
+  {
+   "title": "Hơn 2.500 cơ hội việc làm, thực tập cho sinh viên dịp Tết 2027 - Báo Giáo dục và Thời đại Online",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakJTU2VxWXhvNEtDZy1fY0x6elEwajZOX1pkSUZpSEt5RXAyZXRVRVJnd3NKOTVCbzN6dTFySEhhNzJoSFJBcTZYMVJnMWJMU0pDRlJTYk40Zjc4OHJpNktIZGF6NHhCa25GMExETmZzVVV2SG9fZWI4ZkowRVBmLWd1S0xlaWlCS09CdVhxT29ROVl3dU90NmNpdDJXenNfNnlaQQ?oc=5",
+   "date": "2026-12-13",
+   "source": "Báo Giáo dục và Thời đại Online",
+   "cat": "general",
+   "campus": true
+  },
+  {
+   "title": "Gần 20 doanh nghiệp, tổ chức tham gia ngày hội việc làm tại Trường ĐH Luật TPHCM - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaU5ONHpXVGg5d0tSTDBEaE90Sko5dUEzT0MwMUV4MFVfc1dmVlFvUWp6RkJZMGJmOWRYMzYwc193Nzdsc1FSUkp5THhJN3Y3VlRzSEFxcnZmeXBhQk1QSjFxb1NOOHNESjZaMzdvcFpMbUJVVWMzcTVDdmtubzkxQXpvUllNSzF1UmNoSTE5SFRxSnRfd3RuSDA0c0RjMENLMXJNNw?oc=5",
+   "date": "2026-12-13",
+   "source": "Vietnam.vn",
+   "cat": "general",
+   "campus": true
   },
   {
    "title": "Học sinh TTHPT Chuyên Bắc Ninh ghi dấu ấn tại đấu trường Tin học quốc tế ICPC Asia Danang 2026 - Thuonghieucongluan.com.vn",
@@ -3774,10 +5489,10 @@
    "kind": "competition"
   },
   {
-   "title": "Bình Tây Food ra mắt 6 sản phẩm mới ứng dụng công nghệ Tetra Recart - Báo Tuổi Trẻ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLV9tSFk3RFY3djhad3hJTVNmN3RyeTByWUJZa1ZZenB0ajJ3b29xcEZWUmdITmtUbF9oN1pMRnF5NndnOVNITThVZFBxWWowZ2xWaFFOQlJvc3VLZlJZZE51Qms5TlJOQmNoYTZaYWs0eUJvNnVaTFc4RWZseGJPUVROOFNyUjhDVWIzeFZ0bXQtM1FnNURfTWZDY0Vzel9sRzVmQTdQcHdRWXFhYnc?oc=5",
+   "title": "Ra mắt 2 trung tâm dữ liệu AI tại Hà Nội và TP.HCM - Báo Thanh Niên",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam13dU9XSlh3ZXFDUXVjUHZFV0hjVDZHa19Wdjl2dWRBTDdqSVIxWDdGbnBIV19HRG9OR1huclo1eUJDLTlsR3RkSTRfdkg1bEZPOTBPOEtPRjVzWlF0RF9STnhnemg3MXo1T1hJY0RCdk5RYk9NZkd2aW1CWWhXM2hadnlvV3lyNGY0LXo4SWhEbkk4bEJTag?oc=5",
    "date": "2026-12-08",
-   "source": "Báo Tuổi Trẻ",
+   "source": "Báo Thanh Niên",
    "cat": "tech"
   },
   {
@@ -3800,13 +5515,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0JTRVNZbTREa3pDSTRVMDExMVFJaDNGOXBxM1BKNkNadlNjLXl5NzFjYWZXb1EyYXZtN3Fra2ltMzhhOE1kZVU0SUIzN2tmWkE5SEJKQXplUGtQSWRqczlKUi0wZ2NHbnJUV3QzYjRlVWtmb0E0VFAyQktacjlQQ21tQzVMeExq?oc=5",
    "date": "2026-12-05",
    "source": "VTV.vn",
-   "cat": "general"
-  },
-  {
-   "title": "TP.HCM khởi động Tuần lễ Du lịch với chuỗi sự kiện đa trải nghiệm - bvhttdl.gov.vn",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVFGZUNPSkZYcVFXLWxXdF9fU3dxTC15bWhFdG92aGlScmxfV2cxZkdkYy1BR1Uxd0ZnUDJJcDJDZE1uelRuMG5vbnU0WlNsUXBza3BrcDB5a1NEOW5EYVdGekdfclN0d2FIZU1wZXZhOXBSV24zbEJFYXRPUncyNUl4SDgyX0RIXzlxLVh6YXNWcUhzdHh2VUswTWpoY2RPZU1PUTRNMVpyaHlYRUE?oc=5",
-   "date": "2026-12-05",
-   "source": "bvhttdl.gov.vn",
    "cat": "general"
   },
   {
