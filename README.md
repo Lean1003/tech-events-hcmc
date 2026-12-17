@@ -6,6 +6,7 @@ Every day at 6:17 (Vietnam time) GitHub runs `scrape.py`, which:
   - **Tech**: Meetup, Luma, allevents, Eventbrite, dev.events, festdiary and the GDG chapters (where **DevFest**, Build with AI and I/O Extended are posted)
     - a **Competitions & hackathons** filter (hackathons, coding challenges, ICPC, Olympic Tin học, CTFs), plus nationwide news about coding competitions, with newly announced ones marked **Registration open**
   - **Games & cosplay**: Valorant, League, TFT and Tốc Chiến tournaments from VNGGames, plus anime, cosplay and Japan festivals from festdiary, allevents, Meetup and Eventbrite
+  - **University events** (a 🎓 **University** filter on every page): every GDG on Campus chapter in HCMC (found automatically each run), the event pages of UEH, TDTU, RMIT, HCMUTE and UEL, and student news (job fairs, seminars, contests)
   - **General**: everything else in the next 3 months, such as concerts, festivals, exhibitions, food, sports and social meetups (allevents, festdiary, Luma, Meetup)
 - has four pages: `index.html` (start page), `tech.html`, `games.html` and `general.html`
 - shows every event as a picture card (events with no picture get artwork instead)
@@ -37,7 +38,7 @@ You'll get a message whenever new events are found (and a short summary every Mo
 
 ## Customising
 
-- **Add or remove sources:** edit the lists at the top of `scrape.py` (`HCMC_PAGES`, `ALLEVENTS_PAGES`, `MIXED_PAGES`, `GDG_CHAPTERS`, `VNG_PAGES`, `NEWS_QUERIES`).
+- **Add or remove sources:** edit the lists at the top of `scrape.py` (`HCMC_PAGES`, `ALLEVENTS_PAGES`, `MIXED_PAGES`, `GDG_CHAPTERS`, `GDG_SEARCH`, `UNI_PAGES`, `VNG_PAGES`, `NEWS_QUERIES`).
 - **Add an event by hand:** edit `docs/events.json` and copy the shape of an existing entry. `"cat"` is `"tech"`, `"games"` or `"general"`, and `"image"` is an optional picture link. It stays until its date passes.
 - **Change the day or time:** edit the `cron` line in `.github/workflows/update.yml`. Times are in UTC (Vietnam is UTC+7): `17 23 * * *` is every day at 6:17 Vietnam time, `0 0 * * 1` is Mondays at 7:00.
 - **What goes on which page** is set by the word lists in `scrape.py`: `GAME_RE` (games & cosplay), `TECH_RE` (tech), and `NOT_GAME_RE` (board games, sports and similar, which go to General). Everything else in HCMC goes to General, sorted by `GENERAL_KINDS`. To show General events further ahead, change `GENERAL_HORIZON`.
@@ -48,3 +49,7 @@ You'll get a message whenever new events are found (and a short summary every Mo
 - GitHub pauses scheduled workflows in repositories with no activity for 60 days. The bot commits every week (at least the "updated" date changes), so this shouldn't happen. If GitHub ever emails you about it, click the button in the email to turn the workflow back on.
 - Websites change their layouts. If a source stops returning events, the others keep working, and the run log under **Actions** shows which one failed.
 - For DevFest specifically, also click **Join** on the GDG Ho Chi Minh City and GDG Cloud HCMC pages at gdg.community.dev. Members get an email when a new event is posted.
+
+## Facebook
+
+Facebook pages can't be read by a script: Facebook sends anyone who isn't signed in to a login page, and its events API is closed. To catch events that are only posted on Facebook, follow the pages you care about (school, faculty, clubs, GDG) and turn on **Notifications → All posts** or **Events** for each one.

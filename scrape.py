@@ -74,6 +74,20 @@ GDG_CHAPTERS = [
     "https://gdg.community.dev/gdg-on-campus-vnu-hcm-university-of-science-ho-chi-minh-city-vietnam/",
     "https://gdg.community.dev/gdg-on-campus-ho-chi-minh-city-university-of-technology-vnuhcm-ho-chi-minh-city/",
 ]
+# The GDG directory is searched every run, so new HCMC chapters (incl. every
+# "GDG on Campus" university chapter) are picked up automatically.
+GDG_SEARCH = ["Ho Chi Minh", "HCMC", "HCM"]
+
+# University event pages: (page, school, which links are events).
+# Only items dated today or later are kept, so past news on these pages is ignored.
+UNI_PAGES = [
+    ("https://www.ueh.edu.vn/su-kien", "UEH", r"/su-kien/"),
+    ("https://tdtu.edu.vn/su-kien", "TDTU", r"/su-kien/"),
+    ("https://www.rmit.edu.vn/events", "RMIT", r"/events/"),
+    ("https://hcmute.edu.vn/bai-viet/danh-muc/su-kien", "HCMUTE", r"/bai-viet/"),
+    ("https://www.uel.edu.vn/su-kien", "UEL", r"uel\.edu\.vn/[a-z0-9-]{15,}"),
+]
+
 # VNGGames community: Valorant, League, TFT, Tốc Chiến tournaments & offline events.
 VNG_PAGES = [
     "https://community.vnggames.com/",
@@ -90,6 +104,9 @@ NEWS_QUERIES = [
     ("giải đấu Valorant Liên Minh TP.HCM", None),
     ("lễ hội cosplay anime TP.HCM", None),
     ("lễ hội sự kiện cuối tuần TP.HCM", "general"),
+    ("ngày hội việc làm sinh viên TP.HCM", "campus"),
+    ("hội thảo sinh viên đại học TP.HCM", "campus"),
+    ("cuộc thi sinh viên TP.HCM 2027", "campus"),
     ("cuộc thi lập trình 2027", "tech"),
     ("hackathon Việt Nam", "tech"),
     ("Olympic Tin học sinh viên ICPC", "tech"),
@@ -156,12 +173,12 @@ GENERAL_KINDS = [
              r"film|phim|cinema|museum|bảo tàng|photography|nhiếp ảnh|poetry|comedy|hài|stand-?up"),
     ("food", r"food|ẩm thực|wine|rượu vang|beer|bia|cocktail|dinner|brunch|buffet|tasting|coffee|cà phê|"
              r"bbq|cooking|nấu ăn|bakery"),
-    ("sports", r"adventure|trip\b|trekking|discover|road ?trip|outdoor|run\b|running|marathon|giải chạy|yoga|pickle ?ball|badminton|cầu lông|football|bóng đá|"
+    ("sports", r"adventure|trip\b|trekking|road ?trip|outdoor|run\b|running|marathon|giải chạy|yoga|pickle ?ball|badminton|cầu lông|football|bóng đá|"
                r"fitness|gym|cycling|đạp xe|swim|bơi|tennis|golf|hiking|trekking|camping|boxing|"
                r"martial|võ|fencing|climbing|race"),
     ("social", r"meetup|exchange|language|networking|club|speed dating|board ?games?|boardgame|"
                r"mahjong|chess|book|social|friends|hangout|party|tiệc|mingle|community"),
-    ("learning", r"workshop|bootcamp|class|course|khóa học|khoá học|talk|seminar|hội thảo|lớp|học|training|"
+    ("learning", r"information day|info ?session|open day|tư vấn tuyển sinh|workshop|bootcamp|class|course|khóa học|khoá học|talk|seminar|hội thảo|lớp|học|training|"
                  r"masterclass|webinar|tọa đàm"),
 ]
 GENERIC_IMG = re.compile(r"/fallbacks?/|og-image\.jpg$|default|placeholder|logo", re.I)
@@ -461,6 +478,83 @@ def dedupe(events):
     return list(best.values())
 
 
+UNI_DATE = re.compile(
+    r"\b(?P<d>\d{1,2})[/.-](?P<m>\d{1,2})[/.-](?P<y>20\d\d)\b"
+    r"|\b(?P<d2>\d{1,2})(?:\s*[-–]\s*\d{1,2})?\s+(?P<mon>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*,?\s+(?P<y2>20\d\d)"
+    r"|ngày\s+(?P<d3>\d{1,2})\s*(?:tháng\s+|/)(?P<m3>\d{1,2})(?:\s*(?:năm\s+|/)(?P<y3>20\d\d))?", re.I)
+MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+
+
+def uni_date(text):
+    """First date in a piece of text, or None."""
+    for m in UNI_DATE.finditer(text or ""):
+        try:
+            if m["d"]:
+                return dt.date(int(m["y"]), int(m["m"]), int(m["d"]))
+            if m["d2"]:
+                return dt.date(int(m["y2"]), MONTHS[m["mon"][:3].lower()], int(m["d2"]))
+            y = int(m["y3"]) if m["y3"] else TODAY.year
+            d = dt.date(y, int(m["m3"]), int(m["d3"]))
+            if not m["y3"] and d < TODAY - dt.timedelta(days=60):
+                d = d.replace(year=y + 1)   # "ngày 5/1" seen in December = next January
+            return d
+        except ValueError:
+            continue
+    return None
+
+
+def university(html, page_url, school, link_pat):
+    """Upcoming items on a university events page (a date in the title, else on its card)."""
+    out, seen = [], set()
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=True):
+        href = urljoin(page_url, a["href"])
+        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        if len(title) < 20 or href in seen or not re.search(link_pat, href):
+            continue
+        card = a
+        for _ in range(4):
+            if card.parent is None:
+                break
+            card = card.parent
+            if uni_date(card.get_text(" ", strip=True)):
+                break
+        start = uni_date(title) or uni_date(card.get_text(" ", strip=True))
+        if not start or start < TODAY or start > TODAY + dt.timedelta(days=120):
+            continue
+        seen.add(href)
+        title = re.sub(r"^(\[[^\]]{0,30}\]\s*|Sự kiện\s+)", "", title)
+        cat, kind = classify(title)
+        img = card.find("img")
+        img = (img.get("data-src") or img.get("src") or "") if img else ""
+        e = make(title, start, None, "", school, href, pick_image(img, page_url), cat, kind, school)
+        e["campus"] = school
+        out.append(e)
+    return out
+
+
+def gdg_chapters():
+    """Every GDG chapter in HCMC from the GDG directory, plus the fixed list."""
+    found = list(GDG_CHAPTERS)
+    for q in GDG_SEARCH:
+        try:
+            r = requests.get("https://gdg.community.dev/api/search/chapter/",
+                             params={"q": q, "page_size": 200}, headers=UA, timeout=25)
+            for c in r.json().get("results", []):
+                url, title = c.get("url") or "", c.get("title") or ""
+                if url and HCMC_RE.search(title) and url not in found:
+                    found.append(url)
+        except Exception as e:
+            print(f"  ! GDG search {q}: {str(e)[:80]}", file=sys.stderr)
+    return found
+
+
+def campus_of(chapter_url):
+    """'gdg-on-campus-university-of-information-technology-ho-chi-minh-city-vietnam' -> 'University Of Information Technology'."""
+    m = re.search(r"gdg-on-campus-(.+?)(?:-ho-chi-minh.*|-hcm.*)?/?$", chapter_url)
+    return m[1].replace("-", " ").title().replace("Vnu Hcm ", "VNU-HCM ").replace("Vnuhcm", "VNU-HCM") if m else ""
+
+
 def gdg_events(chapter_url):
     html = get(chapter_url)
     if not html:
@@ -474,6 +568,10 @@ def gdg_events(chapter_url):
             if re.search(r"devfest|build with ai|extended", e["title"], re.I):
                 e["type"] = "conference"
             found.append(e)
+    school = campus_of(chapter_url)
+    if school:
+        for e in found:
+            e["campus"] = school
     return found
 
 
@@ -505,6 +603,14 @@ def news():
                 continue
             if page == "general":
                 cat = "general" if EVENT_WORDS_RE.search(title) else None
+            elif page == "campus":  # student events: keep headlines that announce something
+                if not re.search(r"sinh viên|student|đại học|university|trường", title, re.I) or \
+                        not re.search(TECH_KINDS[0][1] + r"|" + EVENT_WORDS_RE.pattern +
+                                      r"|ngày hội|việc làm|tuyển dụng|hội thảo|workshop|tọa đàm|talkshow|"
+                                      r"diễn đàn|career|job fair", title, re.I):
+                    cat = None
+                else:
+                    cat = classify(title)[0] or "general"
             elif page == "tech":  # competition searches: keep headlines about contests
                 cat = "tech" if re.search(TECH_KINDS[0][1], title, re.I) else None
             else:
@@ -514,6 +620,8 @@ def news():
             seen.add(key)
             src = it.source.get_text(strip=True) if it.source else ""
             item = {"title": title, "url": link, "date": day.isoformat(), "source": src, "cat": cat}
+            if page == "campus":
+                item["campus"] = True
             if cat == "tech" and re.search(TECH_KINDS[0][1], title, re.I):
                 item["kind"] = "competition"
                 if re.search(r"phát động|mở đăng ký|đăng ký|khởi động|ra mắt cuộc thi|registration|"
@@ -521,7 +629,7 @@ def news():
                     item["open"] = True
             items.append(item)
     items.sort(key=lambda x: x["date"], reverse=True)
-    return items[:50]
+    return items[:60]
 
 
 # ----------------------------------------------------------------- merge --
@@ -550,6 +658,8 @@ def merge(old, fresh):
             old_e = by_key[k]
             if e.get("image") and not old_e.get("image"):
                 old_e["image"] = e["image"]
+            if e.get("campus") and not old_e.get("campus"):
+                old_e["campus"] = e["campus"]
             continue
         by_key[k] = e
         e["added"] = TODAY.isoformat()
@@ -593,6 +703,15 @@ def telegram(new, total):
         print(f"  ! telegram: {e}", file=sys.stderr)
 
 
+# "Sources checked" boxes on the pages (added to events.json if missing).
+DEFAULT_WATCH = [
+    {"name": "GDG on Campus (HCMC universities)", "note": "UIT, IU, HCMUS, Bách Khoa, FPT, Saigon Uni, Hoa Sen, Transport Uni",
+     "url": "https://gdg.community.dev/chapters/search?q=Ho%20Chi%20Minh", "cat": "tech"},
+    {"name": "University event pages", "note": "UEH, TDTU, RMIT, HCMUTE, UEL",
+     "url": "https://www.ueh.edu.vn/su-kien", "cat": "general"},
+]
+
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -609,9 +728,12 @@ def main():
     for url in VNG_PAGES:
         print("·", url)
         fresh += vnggames(get(url), url)
-    for url in GDG_CHAPTERS:
+    for url in gdg_chapters():
         print("·", url)
         fresh += gdg_events(url)
+    for url, school, pat in UNI_PAGES:
+        print("·", url)
+        fresh += university(get(url), url, school, pat)
     events, new = merge(data.get("events", []), dedupe(fresh))
     # pictures for events that came without one (max 30 page loads per run)
     missing = [e for e in events if not e.get("image") and e.get("url", "").startswith("http")
@@ -623,6 +745,8 @@ def main():
         else:
             e["noimage"] = True   # don't retry every week
     data["events"] = events
+    names = {w.get("name") for w in data.setdefault("watch", [])}
+    data["watch"] += [w for w in DEFAULT_WATCH if w["name"] not in names]
     n = news()
     if n:
         data["news"] = n
@@ -630,6 +754,7 @@ def main():
     with open(DATA, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     c = lambda cat: sum(e.get("cat", "tech") == cat for e in events)
+    print(f"{sum(1 for e in events if e.get('campus'))} university events")
     print(f"{len(fresh)} found, {len(new)} new, {c('tech')} tech + {c('games')} games/cosplay + "
           f"{c('general')} general upcoming, "
           f"{len(n)} headlines")

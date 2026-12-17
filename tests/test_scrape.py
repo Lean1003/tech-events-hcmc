@@ -135,3 +135,30 @@ def test_seed_json_valid():
 def test_tidy_venue():
     assert scrape.tidy_venue("Ho Chi Minh City, , Ho Chi Minh City, Ho Chi Minh City") == "Ho Chi Minh City"
     assert scrape.tidy_venue("The Joi Factory, The Joi Factory, Thành phố Hồ Chí Minh") == "The Joi Factory, Thành phố Hồ Chí Minh"
+
+
+def test_uni_date():
+    u = scrape.uni_date
+    assert u("Hội thảo 21/12/2026 tại UEH") == dt.date(2026, 12, 21)
+    assert u("Information Day 17 Jan 2027") == dt.date(2027, 1, 17)
+    assert u("Open day 17 - 18 Jan 2027") == dt.date(2027, 1, 17)
+    assert u("diễn ra vào ngày 5 tháng 3 năm 2027") == dt.date(2027, 3, 5)
+    assert u("không có ngày") is None
+
+def test_university(monkeypatch):
+    html = f"""<div class="item"><span>{dd(4).strftime('%d/%m/%Y')}</span>
+      <a href="/su-kien/hoi-thao-ai-trong-giao-duc">[Sắp diễn ra] Hội thảo AI trong giáo dục đại học</a><img src="/img/a.jpg"></div>
+      <div class="item"><span>{dd(-20).strftime('%d/%m/%Y')}</span><a href="/su-kien/le-tot-nghiep-cu">Lễ tốt nghiệp đợt tháng 11 đã diễn ra</a></div>
+      <div class="item"><span>{dd(3).strftime('%d/%m/%Y')}</span><a href="/trang-chu-khac-hoan-toan">Trang chủ của trường đại học</a></div>
+      <div class="item"><span>{dd(9).strftime('%d/%m/%Y')}</span><a href="/su-kien/ngay-hoi-viec-lam">Ngày hội việc làm sinh viên 2027</a></div>"""
+    ev = scrape.university(html, "https://www.ueh.edu.vn/su-kien", "UEH", r"/su-kien/")
+    t = {e["title"]: e for e in ev}
+    assert set(t) == {"Hội thảo AI trong giáo dục đại học", "Ngày hội việc làm sinh viên 2027"}
+    a = t["Hội thảo AI trong giáo dục đại học"]
+    assert a["cat"] == "tech" and a["campus"] == "UEH" and a["start"] == d(4)
+    assert a["image"] == "https://www.ueh.edu.vn/img/a.jpg" and a["url"] == "https://www.ueh.edu.vn/su-kien/hoi-thao-ai-trong-giao-duc"
+    assert t["Ngày hội việc làm sinh viên 2027"]["cat"] == "general"
+
+def test_campus_of():
+    assert scrape.campus_of("https://gdg.community.dev/gdg-on-campus-university-of-information-technology-ho-chi-minh-city-vietnam/") == "University Of Information Technology"
+    assert scrape.campus_of("https://gdg.community.dev/gdg-ho-chi-minh-city/") == ""
