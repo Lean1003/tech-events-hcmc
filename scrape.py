@@ -76,7 +76,7 @@ GDG_CHAPTERS = [
 ]
 # The GDG directory is searched every run, so new HCMC chapters (incl. every
 # "GDG on Campus" university chapter) are picked up automatically.
-GDG_SEARCH = ["Ho Chi Minh", "HCMC", "HCM"]
+GDG_SEARCH = ["Ho Chi Minh", "HCMC", "HCM", "Binh Duong", "Vung Tau"]
 
 # University event pages: (page, school, which links are events).
 # Only items dated today or later are kept, so past news on these pages is ignored.
@@ -84,9 +84,35 @@ UNI_PAGES = [
     ("https://www.ueh.edu.vn/su-kien", "UEH", r"/su-kien/"),
     ("https://tdtu.edu.vn/su-kien", "TDTU", r"/su-kien/"),
     ("https://www.rmit.edu.vn/events", "RMIT", r"/events/"),
-    ("https://hcmute.edu.vn/bai-viet/danh-muc/su-kien", "HCMUTE", r"/bai-viet/"),
     ("https://www.uel.edu.vn/su-kien", "UEL", r"uel\.edu\.vn/[a-z0-9-]{15,}"),
+    ("https://fulbright.edu.vn/events/", "Fulbright University", r"fulbright\.edu\.vn/events/[a-z0-9-]{8,}"),
+    # UIT's dates on cards are posting dates, so only dates written in the text count ("posted")
+    ("https://www.uit.edu.vn/tin-tuc-su-kien", "UIT", r"uit\.edu\.vn/bai-viet/", "posted"),
 ]
+# Schools whose lists show no event dates: the bot opens their newest articles
+# (only ones it hasn't read before) and looks for "ngày …" / "Thời gian: …" in the text.
+# A page ending in /feed/ is read as an RSS news feed.
+UNI_DEEP = [
+    ("https://www.fit.hcmus.edu.vn/", "HCMUS (FIT)", r"fit\.hcmus\.edu\.vn/tin-tuc/"),
+    ("https://hcmute.edu.vn/bai-viet/danh-muc/su-kien", "HCMUTE", r"hcmute\.edu\.vn/bai-viet/"),
+    ("https://iuh.edu.vn/", "IUH", r"iuh\.edu\.vn/vi/(su-kien|tin-tuc)/"),
+    ("https://sgu.edu.vn/feed/", "SGU", r"sgu\.edu\.vn/"),
+    ("https://ou.edu.vn/feed/", "Open University", r"ou\.edu\.vn/"),
+    ("https://www.hoasen.edu.vn/feed/", "Hoa Sen University", r"hoasen\.edu\.vn/"),
+    ("https://hiu.vn/tin-tuc/", "HIU (Hồng Bàng)", r"hiu\.vn/tin-tuc/"),
+    ("https://ufm.edu.vn/", "UFM", r"ufm\.edu\.vn/.+\.html"),
+    ("https://huflit.edu.vn/tin-tuc/", "HUFLIT", r"huflit\.edu\.vn/"),
+    ("https://tdmu.edu.vn/tin-tuc", "TDMU", r"tdmu\.edu\.vn/tin-tuc/"),
+    ("https://eiu.edu.vn/tin-tuc/", "EIU", r"eiu\.edu\.vn/"),
+    ("https://bdu.edu.vn/tin-tuc", "Bình Dương University", r"bdu\.edu\.vn/"),
+]
+NOT_EVENT_RE = re.compile(r"chúc mừng|đạt giải|giành giải|thông báo (kết quả|tuyển)|cung cấp dịch vụ|mời chào giá|"
+                          r"báo giá|tuyển dụng (giảng viên|viên chức|nhân sự)|kết quả|vinh danh|đã diễn ra|tổng kết|"
+                          r"thông báo (nộp|v/v|về việc|lịch|đăng ký học)|gia hạn|học phí|học phần|lịch thi|"
+                          r"học bổng|xét tốt nghiệp|nghỉ tết|nghỉ lễ|lịch công tác|lịch tuần|làm việc (cùng|với)|ký kết|"
+                          r"tiếp đón|tiếp và làm việc|thăm và làm việc|lịch tuyển sinh|thông tin tuyển sinh|điểm chuẩn|"
+                          r"phương án tuyển sinh|bản tin|cáo phó|tuyển dụng", re.I)
+EVENT_DATE = re.compile(r"(?:ngày|vào|lúc[^,.]{0,15}ngày|diễn ra[^,.]{0,20}|thời gian\s*:[^\n]{0,25}?|on)\s+(\d{1,2}[/.-]\d{1,2}[/.-]20\d\d|\d{1,2}\s+tháng\s+\d{1,2}(?:\s+năm\s+20\d\d)?|\d{1,2}/\d{1,2}\b)", re.I)
 
 # VNGGames community: Valorant, League, TFT, Tốc Chiến tournaments & offline events.
 VNG_PAGES = [
@@ -107,6 +133,15 @@ NEWS_QUERIES = [
     ("ngày hội việc làm sinh viên TP.HCM", "campus"),
     ("hội thảo sinh viên đại học TP.HCM", "campus"),
     ("cuộc thi sinh viên TP.HCM 2027", "campus"),
+    ("Đại học Khoa học Tự nhiên TP.HCM sinh viên sự kiện", "campus"),
+    ("Đại học Bách khoa TP.HCM sinh viên sự kiện", "campus"),
+    ("Đại học Giao thông vận tải TP.HCM sinh viên", "campus"),
+    ("HCMUTE sinh viên sự kiện", "campus"),
+    ("Đại học Việt Đức VGU sinh viên", "campus"),
+    ("HUTECH sinh viên sự kiện", "campus"),
+    ("Đại học Văn Lang sinh viên sự kiện", "campus"),
+    ("Đại học Sư phạm TP.HCM sinh viên", "campus"),
+    ("Đại học Kinh tế TP.HCM UEH sinh viên sự kiện", "campus"),
     ("cuộc thi lập trình 2027", "tech"),
     ("hackathon Việt Nam", "tech"),
     ("Olympic Tin học sinh viên ICPC", "tech"),
@@ -116,9 +151,15 @@ EVENT_WORDS_RE = re.compile(r"lễ hội|sự kiện|festival|concert|hòa nhạ
 
 # ------------------------------------------------------------ word lists --
 HCMC_RE = re.compile(r"h[oồ]\s*ch[ií]\s*minh|\bhcm|tp\.?\s*hcm|s[aà]i\s*g[oò]n|th[uủ]\s*đ[uứ]c|thu duc|"
-                     r"quận\s*\d|district\s*\d|sky expo|secc|phú thọ|bình thạnh|tân bình|gò vấp|phú nhuận", re.I)
+                     r"quận\s*\d|district\s*\d|sky expo|secc|(nhà thi đấu|sân vận động|svđ)\s+phú thọ|bình thạnh|tân bình|gò vấp|phú nhuận|"
+                     # since July 2025 these are part of HCMC too
+                     r"b[iì]nh\s*d[uư][oơ]ng|binh duong|thủ dầu một|thu dau mot|dĩ an|di an|thuận an|thuan an|"
+                     r"bến cát|ben cat|tân uyên|vũng tàu|vung tau|bà rịa|ba ria|côn đảo|con dao", re.I)
 OTHER_CITY_RE = re.compile(r"h[aà]\s*n[oộ]i|\bhanoi|đ[aà]\s*n[aẵ]ng|da nang|h[aả]i ph[oò]ng|c[aầ]n th[oơ]|"
-                           r"nha trang|hu[eế]\b|đà lạt|da lat|vũng tàu|singapore|bangkok|kuala lumpur|"
+                           r"nha trang|hu[eế]\b|đà lạt|da lat|(tỉnh|xã|đền hùng)[^,]{0,30}phú thọ|phú thọ$|hà giang|ha giang|mèo vạc|"
+                           r"lào cai|sa ?pa|ninh bình|ninh binh|hạ long|ha long|quảng ninh|nghệ an|thanh hóa|"
+                           r"quy nhơn|quy nhon|phú quốc|phu quoc|tây ninh|đồng nai|long an|tiền giang|bến tre|"
+                           r"singapore|bangkok|kuala lumpur|"
                            r"jakarta|manila|tokyo|seoul|london|berlin", re.I)
 TECH_RE = re.compile(
     r"\b(ai|a\.i\.|tech|dev|devs|developers?|code|coding|coder|software|engineer\w*|data|cloud|aws|azure|"
@@ -164,21 +205,33 @@ GAME_KINDS = [
                 r"showmatch|watch party|đại chiến|thi đấu|qualifier"),
 ]
 GENERAL_KINDS = [
+    ("ceremony", r"gala|awards?\b|lễ trao giải|trao giải|vinh danh|tôn vinh|lễ kỷ niệm|kỷ niệm|tri ân|"
+                 r"tưởng niệm|lễ khai mạc|lễ tốt nghiệp|commencement|graduation|convocation|húy nhật|lễ giỗ"),
+    ("business", r"forum|diễn đàn|summit|investment|đầu tư|kinh tế|business|doanh nghiệp|banking|ngân hàng|"
+                 r"financ\w*|tài chính|management|quản trị|real estate|bất động sản|immigration|startup|"
+                 r"entrepreneur|khởi nghiệp|trade show|hội chợ thương mại|b2b|hortex|connect\b"),
     ("music", r"concert|live ?show|liveshow|live music|\blive\b|session|house night|techno|showcase|"
+              r"fan ?con|\bshow\b|battle|vol\.?\s*\d|open decks|presents|rock|metal|văn nghệ|"
               r"fan ?meeting|fanmeet|hip ?hop|r&b|rave|hòa nhạc|nhạc|music|dj\b|band|acoustic|jazz|"
               r"rap|edm|tour|show diễn|orchestra|giao hưởng|recital|piano|opera"),
     ("festival", r"festival|lễ hội|fest\b|countdown|tết|noel|christmas|giáng sinh|new year|năm mới|"
+                 r"hội hoa|hội xuân|\bxuân\b|vía|thần tài|làng nghề|đặc sản|ngày hội|hội \w+ 20\d\d|"
                  r"carnival|hội chợ|fair|market|chợ|bazaar|expo|triển lãm quốc tế"),
     ("arts", r"exhibition|triển lãm|art|nghệ thuật|gallery|theatre|theater|kịch|ballet|dance|múa|"
              r"film|phim|cinema|museum|bảo tàng|photography|nhiếp ảnh|poetry|comedy|hài|stand-?up"),
     ("food", r"food|ẩm thực|wine|rượu vang|beer|bia|cocktail|dinner|brunch|buffet|tasting|coffee|cà phê|"
+             r"wagyu|\băn\b|bếp|"
              r"bbq|cooking|nấu ăn|bakery"),
-    ("sports", r"adventure|trip\b|trekking|road ?trip|outdoor|run\b|running|marathon|giải chạy|yoga|pickle ?ball|badminton|cầu lông|football|bóng đá|"
+    ("family", r"camp\b|winter camp|summer camp|kids?\b|children|trẻ em|thiếu nhi|family|gia đình|"
+               r"mầm non|học sinh"),
+    ("sports", r"adventure|trip\b|trekking|road ?trip|trail|ultra|waterfall|thác|national park|vườn quốc gia|"
+               r"village|hilltop|hiking|day tour|đi bộ|walk(ing)?\b|outdoor|run\b|running|marathon|giải chạy|yoga|pickle ?ball|badminton|cầu lông|football|bóng đá|"
                r"fitness|gym|cycling|đạp xe|swim|bơi|tennis|golf|hiking|trekking|camping|boxing|"
                r"martial|võ|fencing|climbing|race"),
     ("social", r"meetup|exchange|language|networking|club|speed dating|board ?games?|boardgame|"
+               r"opening|anniversary|gathering|circle|singles|シングル|mundo lingo|agora|"
                r"mahjong|chess|book|social|friends|hangout|party|tiệc|mingle|community"),
-    ("learning", r"information day|info ?session|open day|tư vấn tuyển sinh|workshop|bootcamp|class|course|khóa học|khoá học|talk|seminar|hội thảo|lớp|học|training|"
+    ("learning", r"eco-?printing|diy|craft|thủ công|information day|info ?session|open day|tư vấn tuyển sinh|workshop|bootcamp|class|course|khóa học|khoá học|talk|seminar|hội thảo|lớp|học|training|"
                  r"masterclass|webinar|tọa đàm"),
 ]
 GENERIC_IMG = re.compile(r"/fallbacks?/|og-image\.jpg$|default|placeholder|logo", re.I)
@@ -494,6 +547,7 @@ def dedupe(events):
 UNI_DATE = re.compile(
     r"\b(?P<d>\d{1,2})[/.-](?P<m>\d{1,2})[/.-](?P<y>20\d\d)\b"
     r"|\b(?P<d2>\d{1,2})(?:\s*[-–]\s*\d{1,2})?\s+(?P<mon>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*,?\s+(?P<y2>20\d\d)"
+    r"|\b(?P<mon4>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s+(?P<d4>\d{1,2}),?\s+(?P<y4>20\d\d)"
     r"|ngày\s+(?P<d3>\d{1,2})\s*(?:tháng\s+|/)(?P<m3>\d{1,2})(?:\s*(?:năm\s+|/)(?P<y3>20\d\d))?", re.I)
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 
@@ -506,6 +560,8 @@ def uni_date(text):
                 return dt.date(int(m["y"]), int(m["m"]), int(m["d"]))
             if m["d2"]:
                 return dt.date(int(m["y2"]), MONTHS[m["mon"][:3].lower()], int(m["d2"]))
+            if m["d4"]:
+                return dt.date(int(m["y4"]), MONTHS[m["mon4"][:3].lower()], int(m["d4"]))
             y = int(m["y3"]) if m["y3"] else TODAY.year
             d = dt.date(y, int(m["m3"]), int(m["d3"]))
             if not m["y3"] and d < TODAY - dt.timedelta(days=60):
@@ -516,14 +572,113 @@ def uni_date(text):
     return None
 
 
-def university(html, page_url, school, link_pat):
+def event_date(text):
+    """A date written as part of a sentence ('lúc 9h30 ngày 18/12/2026'), not a posting date."""
+    m = EVENT_DATE.search(text or "")
+    return uni_date("ngày " + m[1]) if m else None
+
+
+def article_event(url, school, checked, hint=""):
+    """Open a news article and return an event if its text names an upcoming date."""
+    checked.add(url)
+    html = get(url)
+    if not html:
+        return None
+    soup = BeautifulSoup(html, "html.parser")
+    og = soup.find("meta", property="og:title")
+    h1 = soup.find("h1")
+    title = (og.get("content") if og else "") or (h1.get_text(" ", strip=True) if h1 else "")
+    title = re.sub(r"\s+", " ", title).strip(" -–|")
+    title = re.split(r"\s+[|–-]\s+(?=[^|–-]*(?:Trường|Đại học|University|ĐH|HCMUS|HCMUTE|UTH)[^|–-]*$)", title)[0]
+    if len(hint) >= 20 and (len(title) < 20 or norm(title) in norm(soup.title.get_text() if soup.title else "")
+                            and not norm(hint)[:20] in norm(title)):
+        title = hint   # the page's own title is just the site name
+    if re.match(r"^(khoa|trường|faculty|đại học)\b.{0,60}$", title, re.I) and len(hint) >= 20:
+        title = hint
+    if len(title) < 15 or NOT_EVENT_RE.search(title):
+        return None
+    for t in soup(["script", "style", "nav", "header", "footer"]):
+        t.decompose()
+    pub = soup.find("meta", property="article:published_time") or soup.find(itemprop="datePublished")
+    pub = to_date((pub.get("content") or pub.get("datetime") or "") if pub else "")
+    main = soup.find("article") or soup.find("main") or soup.body or soup
+    text = main.get_text(" ", strip=True)[:4000]
+    start = uni_date(title)
+    if not start or start < TODAY:
+        start = None
+        for m in EVENT_DATE.finditer(text):
+            d = uni_date("ngày " + m[1])
+            # a news story's first line ("Ngày 17/12, …") is when it was written, not an event
+            if not d or d < TODAY or d == pub or (pub is None and d == TODAY and m.start() < 200):
+                continue
+            start = d
+            break
+    if not start or start > TODAY + dt.timedelta(days=120):
+        return None
+    cat, kind = classify(title)
+    img = soup.find("meta", property="og:image")
+    e = make(title, start, None, "", school, url, pick_image(img.get("content") if img else "", url), cat, kind, school)
+    e["campus"], e["orgs"] = school, [school]
+    return e
+
+
+def feed_links(xml):
+    """Article links from an RSS feed."""
+    soup = BeautifulSoup(xml, "xml")
+    return [(i.link.get_text(strip=True), i.title.get_text(strip=True) if i.title else "")
+            for i in soup.find_all("item") if i.link]
+
+
+def university_deep(html, page_url, school, link_pat, checked, limit=15):
+    """For school news pages without event dates: read the newest articles themselves."""
+    out, links, hints = [], [], {}
+    if "<rss" in html[:500] or "<feed" in html[:500]:
+        for link, title in feed_links(html):
+            if re.search(link_pat, link):
+                links.append(link)
+                hints[link] = title
+        html = ""
+    soup = BeautifulSoup(html, "html.parser")
+    menu_cls = re.compile(r"^([\w]+-)*(menu|navbar|nav)(-[\w]+)*$", re.I)
+    for t in soup.select("nav, aside, footer") + soup.find_all(
+            lambda tag: tag.name not in ("html", "body", "main", "article")
+            and (any(menu_cls.match(c) for c in tag.get("class", [])) or menu_cls.match(tag.get("id") or ""))):
+        if not t.decomposed:
+            t.decompose()
+    for t in soup.find_all("header"):
+        if t.find("nav") or t.find(class_=re.compile("menu")):
+            t.decompose()
+    for a in soup.find_all("a", href=True):
+        href = urljoin(page_url, a["href"]).split("#")[0]
+        slug = href.rstrip("/").rsplit("/", 1)[-1]
+        text = a.get_text(" ", strip=True)
+        if not text and a.find("img"):
+            text = a.find("img").get("alt") or ""
+        if (re.search(link_pat, href) and slug.count("-") >= 4 and len(text) >= 25
+                and not re.search(r"/(category|tag|page|danh-muc|chuyen-muc)/", href)):
+            if href not in links:
+                links.append(href)
+            if len(text) > len(hints.get(href, "")):
+                hints[href] = re.sub(r"\s+", " ", text).strip()
+    for href in [h for h in links if h not in checked][:limit]:
+        title_hint = href.rsplit("/", 1)[-1]
+        if NOT_EVENT_RE.search(title_hint.replace("-", " ") + " " + hints.get(href, "")):
+            checked.add(href)
+            continue
+        e = article_event(href, school, checked, hints.get(href, ""))
+        if e:
+            out.append(e)
+    return out
+
+
+def university(html, page_url, school, link_pat, mode=""):
     """Upcoming items on a university events page (a date in the title, else on its card)."""
     out, seen = [], set()
     soup = BeautifulSoup(html, "html.parser")
     for a in soup.find_all("a", href=True):
         href = urljoin(page_url, a["href"])
         title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
-        if len(title) < 20 or href in seen or not re.search(link_pat, href):
+        if len(title) < 20 or href in seen or not re.search(link_pat, href) or NOT_EVENT_RE.search(title):
             continue
         card = a
         for _ in range(4):
@@ -532,15 +687,19 @@ def university(html, page_url, school, link_pat):
             card = card.parent
             if uni_date(card.get_text(" ", strip=True)):
                 break
-        start = uni_date(title) or uni_date(card.get_text(" ", strip=True))
+        text = card.get_text(" ", strip=True)
+        start = uni_date(title) or event_date(text) or (None if mode == "posted" else uni_date(text))
         if not start or start < TODAY or start > TODAY + dt.timedelta(days=120):
             continue
         seen.add(href)
+        tm = re.search(r"20\d\d,?\s+(\d{1,2}:\d{2})", title)
+        title = re.sub(r"\s*\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s+\d{1,2},?\s+20\d\d(,?\s+\d{1,2}:\d{2})?\s*$", "", title)
         title = re.sub(r"^(\[[^\]]{0,30}\]\s*|Sự kiện\s+)", "", title)
         cat, kind = classify(title)
         img = card.find("img")
         img = (img.get("data-src") or img.get("src") or "") if img else ""
-        e = make(title, start, None, "", school, href, pick_image(img, page_url), cat, kind, school)
+        e = make(title, start, None, tm[1] if tm and tm[1] != "00:00" else "", school, href,
+                 pick_image(img, page_url), cat, kind, school)
         e["campus"] = school
         e["orgs"] = [school]
         out.append(e)
@@ -607,6 +766,49 @@ def og_image(url):
     return pick_image(m[1], url) if m else ""
 
 
+def gnews_real_url(url):
+    """Google News RSS links hide the real article: ask Google for it (no extra library needed)."""
+    m = re.search(r"news\.google\.com/(?:rss/)?(?:articles|read)/([^?/]+)", url)
+    if not m:
+        return url
+    art = m[1]
+    try:
+        page = requests.get(f"https://news.google.com/rss/articles/{art}?hl=vi&gl=VN&ceid=VN:vi",
+                            headers=UA, timeout=20).text
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+        if not (sg and ts):
+            return ""
+        ctx = [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+               "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0]
+        inner = ["garturlreq", ctx, art, int(ts[1]) if ts[1].isdigit() else ts[1], sg[1]]
+        body = "f.req=" + quote_plus(json.dumps([[["Fbv4je", json.dumps(inner, separators=(",", ":")), None, "1"]]],
+                                                 separators=(",", ":")))
+        r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body, timeout=20,
+                          headers={**UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        m2 = re.search(r'garturlres\\",\\"(https?://[^\\"]+)', r.text)
+        return m2[1] if m2 else ""
+    except Exception as e:
+        print(f"  ! google news link: {str(e)[:80]}", file=sys.stderr)
+        return ""
+
+
+def news_pictures(items, cache, limit=40):
+    """Give each headline the real article link and its picture (remembered between runs)."""
+    done = 0
+    for n in items:
+        c = cache.get(n["url"])
+        if c is None and done < limit:
+            done += 1
+            real = gnews_real_url(n["url"])
+            c = cache[n["url"]] = {"real": real, "image": og_image(real) if real else ""}
+        if c:
+            if c.get("real"):
+                n["link"] = c["real"]
+            if c.get("image"):
+                n["image"] = c["image"]
+
+
 def news():
     items, seen = [], set()
     cutoff = TODAY - dt.timedelta(days=14)
@@ -666,7 +868,7 @@ BRANDS = ["Google", "Microsoft", "AWS", "Amazon Web Services", "Meta", "NVIDIA",
           "FPT", "Viettel", "VNPT", "VinAI", "Vingroup", "VinFast", "Techcombank", "VPBank", "MB Bank",
           "Vietcombank", "KMS Technology", "NashTech", "Bosch", "Riot Games", "Garena", "Binance", "MEXC",
           "OKX", "Bybit", "Coinbase", "Unilever", "Heineken", "Thế Giới Di Động", "CellphoneS", "Phong Vũ",
-          "Di Động Việt", "FPT Shop", "RMIT", "UEH", "TDTU", "HCMUTE", "UEL", "UIT", "HCMUS", "Saigon Hi-Tech Park",
+          "Di Động Việt", "FPT Shop", "Sting", "Pepsi", "Coca-Cola", "Red Bull", "RMIT", "UEH", "TDTU", "HCMUTE", "UEL", "UIT", "HCMUS", "Saigon Hi-Tech Park",
           "NIC", "SECC", "JICA", "KOTRA", "British Council", "Goethe-Institut", "Institut français", "AmCham",
           "EuroCham"]
 BRAND_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(b) for b in sorted(BRANDS, key=len, reverse=True)) + r")(?![\w-])")
@@ -746,6 +948,10 @@ def rate(e):
 
 def annotate(events):
     for e in events:
+        if e.get("cat") == "general" and e.get("type") not in ("recurring",):
+            c, k = classify(e.get("title", ""))
+            if c == "general":
+                e["type"] = k
         e["orgs"] = merge_orgs(e.get("orgs"), title_orgs(e.get("title", "")))
         if not e["orgs"]:
             e.pop("orgs")
@@ -831,7 +1037,9 @@ def telegram(new, total):
 DEFAULT_WATCH = [
     {"name": "GDG on Campus (HCMC universities)", "note": "UIT, IU, HCMUS, Bách Khoa, FPT, Saigon Uni, Hoa Sen, Transport Uni",
      "url": "https://gdg.community.dev/chapters/search?q=Ho%20Chi%20Minh", "cat": "tech"},
-    {"name": "University event pages", "note": "UEH, TDTU, RMIT, HCMUTE, UEL",
+    {"name": "University event pages", "note": "UEH, TDTU, RMIT, UEL, UIT, Fulbright, HCMUS (FIT), HCMUTE, IUH, SGU, Open Uni, "
+                                                "Hoa Sen, HIU, UFM, HUFLIT, TDMU, EIU, Bình Dương Uni; news searches for VGU, "
+                                                "Bách Khoa, UTH, HUTECH, Văn Lang, Sư phạm",
      "url": "https://www.ueh.edu.vn/su-kien", "cat": "general"},
 ]
 
@@ -855,9 +1063,14 @@ def main():
     for url in gdg_chapters():
         print("·", url)
         fresh += gdg_events(url)
-    for url, school, pat in UNI_PAGES:
+    for url, school, pat, *mode in UNI_PAGES:
         print("·", url)
-        fresh += university(get(url), url, school, pat)
+        fresh += university(get(url), url, school, pat, *mode)
+    checked = set(data.get("checked_articles", []))
+    for url, school, pat in UNI_DEEP:
+        print("·", url)
+        fresh += university_deep(get(url), url, school, pat, checked)
+    data["checked_articles"] = sorted(checked)[-3000:]
     events, new = merge(data.get("events", []), dedupe(fresh))
     # pictures for events that came without one (max 30 page loads per run)
     missing = [e for e in events if not e.get("image") and e.get("url", "").startswith("http")
@@ -870,10 +1083,14 @@ def main():
             e["noimage"] = True   # don't retry every week
     annotate(events)
     data["events"] = events
-    names = {w.get("name") for w in data.setdefault("watch", [])}
-    data["watch"] += [w for w in DEFAULT_WATCH if w["name"] not in names]
+    names = {w["name"] for w in DEFAULT_WATCH}
+    data["watch"] = [w for w in data.get("watch", []) if w.get("name") not in names] + DEFAULT_WATCH
     n = news()
     if n:
+        cache = data.get("news_cache", {})
+        news_pictures(n, cache)
+        keep = {x["url"] for x in n}
+        data["news_cache"] = {k: v for k, v in cache.items() if k in keep}
         data["news"] = n
     data["updated"] = TODAY.isoformat()
     with open(DATA, "w", encoding="utf-8") as f:

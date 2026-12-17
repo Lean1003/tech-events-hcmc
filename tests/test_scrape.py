@@ -193,3 +193,85 @@ def test_dedupe_tracks_sites():
     assert e["also_on"] == ["meetup.com"] and e["orgs"] == ["AI Saigon"]
     ev, new = scrape.merge([], [dict(e, start=d(3))])
     assert ev[0]["seen_on"] == ["luma.com", "meetup.com"]
+
+
+def test_uit_posted_dates():
+    post = T.strftime('%d-%m-%Y')
+    html = f"""<div><span>{post}</span><a href="/bai-viet/seapp"><img alt="x"></a>
+      <a href="/bai-viet/seapp">Triển lãm ứng dụng SEAPP 2026 của Khoa Công nghệ Phần mềm UIT</a>
+      <p>tổ chức triển lãm lúc 9h30 ngày {dd(1).strftime('%d/%m/%Y')} tại Tầng 7, Tòa nhà E</p></div>
+      <div><span>{post}</span><a href="/bai-viet/sting">Sting Gaming Arena tại UIT: sự kiện gaming miễn phí cho sinh viên ngày {dd(1).strftime('%d/%m/%Y')}</a></div>
+      <div><span>{post}</span><a href="/bai-viet/chuc-mung">Chúc mừng nhóm sinh viên UIT đạt giải Ba tại cuộc thi Khởi nghiệp</a></div>
+      <div><span>{post}</span><a href="/bai-viet/research-day-poster">Cung cấp dịch vụ in ấn Poster cho sự kiện Research Day 2026</a></div>
+      <div><span>{post}</span><a href="/bai-viet/hoi-thao-khong-ngay">Hội thảo chuyển đổi số trong giáo dục đại học</a></div>"""
+    ev = {e["title"]: e for e in scrape.university(html, "https://www.uit.edu.vn/tin-tuc-su-kien", "UIT", r"uit\.edu\.vn/bai-viet/", "posted")}
+    assert set(ev) == {"Triển lãm ứng dụng SEAPP 2026 của Khoa Công nghệ Phần mềm UIT",
+                       "Sting Gaming Arena tại UIT: sự kiện gaming miễn phí cho sinh viên ngày " + dd(1).strftime('%d/%m/%Y')}, set(ev)
+    assert all(e["start"] == d(1) for e in ev.values())
+    sting = next(e for t, e in ev.items() if t.startswith("Sting"))
+    assert sting["cat"] == "games" and "Sting" in scrape.title_orgs(sting["title"])
+
+
+def test_deep_reader(monkeypatch):
+    listing = f"""<body class="mega-menu-main_navigation"><div class="menuMb:mt-[120px]"><nav><a href="/tin-tuc/gioi-thieu-ve-khoa-cntt-cua-truong">Giới thiệu về Khoa Công nghệ Thông tin của trường</a></nav>
+      <a href="/tin-tuc/d/hoi-thao-ai-va-du-lieu-lon-2027">Hội thảo Trí tuệ nhân tạo và Dữ liệu lớn 2027 cho sinh viên</a>
+      <a href="/tin-tuc/d/chuc-mung-sinh-vien-dat-giai-olympic">Chúc mừng sinh viên đạt giải Olympic Tin học toàn quốc</a></div>"""
+    article = f"""<html><head><title>Khoa Công Nghệ Thông Tin - Trường ĐH KHTN</title>
+      <meta property="og:title" content="Khoa Công Nghệ Thông Tin - Trường ĐH KHTN"></head>
+      <body><article>Ngày đăng: {T.strftime('%d/%m/%Y')}. Hội thảo diễn ra vào ngày {dd(6).strftime('%d/%m/%Y')} tại cơ sở Nguyễn Văn Cừ.</article></body></html>"""
+    opened = []
+    monkeypatch.setattr(scrape, "get", lambda u: (opened.append(u), article)[1])
+    checked = set()
+    ev = scrape.university_deep(listing, "https://www.fit.hcmus.edu.vn/", "HCMUS (FIT)", r"fit\.hcmus\.edu\.vn/tin-tuc/", checked)
+    assert [e["title"] for e in ev] == ["Hội thảo Trí tuệ nhân tạo và Dữ liệu lớn 2027 cho sinh viên"]
+    assert ev[0]["start"] == d(6) and ev[0]["cat"] == "tech" and ev[0]["campus"] == "HCMUS (FIT)"
+    assert len(opened) == 1                      # the congrats post and the menu link were never opened
+    assert scrape.university_deep(listing, "https://www.fit.hcmus.edu.vn/", "HCMUS (FIT)", r"fit\.hcmus\.edu\.vn/tin-tuc/", checked) == []
+    assert len(opened) == 1                      # already-read articles are skipped next run
+
+
+def test_merged_hcmc_and_us_dates():
+    assert scrape.city_ok("Vietnamese-German University, Thủ Dầu Một, Bình Dương", False)
+    assert scrape.city_ok("Bãi Sau, Vũng Tàu", False)
+    assert not scrape.city_ok("Hồ Gươm, Hà Nội", True)
+    assert scrape.uni_date("Commencement 2027 June 7, 2027, 06:00") == dt.date(2027, 6, 7)
+    html = f"""<a href="/events/sensing-photography-vietnam">Sensing Photography: Vietnam &amp; Global Photography {dd(5).strftime('%B')} {dd(5).day}, {dd(5).year}, 18:00</a>"""
+    (e,) = scrape.university(html, "https://fulbright.edu.vn/events/", "Fulbright University", r"fulbright\.edu\.vn/events/[a-z0-9-]{8,}")
+    assert e["title"] == "Sensing Photography: Vietnam & Global Photography" and e["time"] == "18:00" and e["start"] == d(5)
+
+
+def test_article_posting_date_is_not_event(monkeypatch):
+    news = f"""<html><head><meta property="og:title" content="Sinh viên ra mắt mô hình robot mới">
+      <meta property="article:published_time" content="{d(0)}T08:00:00+07:00"></head>
+      <body><article>Ngày {T.strftime('%d/%m/%Y')}, sinh viên đã giới thiệu robot.</article></body></html>"""
+    event = news.replace("đã giới thiệu robot.", f"đã giới thiệu robot. Triển lãm diễn ra vào ngày {dd(4).strftime('%d/%m/%Y')}.")
+    monkeypatch.setattr(scrape, "get", lambda u: news)
+    assert scrape.article_event("https://x.edu.vn/a", "X", set()) is None
+    monkeypatch.setattr(scrape, "get", lambda u: event)
+    e = scrape.article_event("https://x.edu.vn/b", "X", set())
+    assert e and e["start"] == d(4)
+    assert scrape.NOT_EVENT_RE.search("Bệnh viện Đại học Quốc tế Hồng Bàng làm việc cùng Bệnh viện")
+    assert scrape.NOT_EVENT_RE.search("25 sinh viên HIU được chọn nhận học bổng 1 tỉ đồng")
+
+
+def test_general_kinds():
+    c = scrape.classify
+    assert c("Gala vinh danh WeYoung Awards 2026") == ("general", "ceremony")
+    assert c("Vietnam Investment Forum 2027 - TP HCM") == ("general", "business")
+    assert c("Hội hoa Xuân Tao Đàn lần thứ 47 — 2027") == ("general", "festival")
+    assert c("Ha Giang Ultra Trail") == ("general", "sports")
+    assert c("WINTER CAMP 2026 (DISTRICT 2 & 7)") == ("general", "family")
+    assert c("NO COVER Vol.27 @ MOONEY'S SAIGON") == ("general", "music")
+    assert not scrape.city_ok("Làng Hương Nha, xã Tam Thanh, Phú Thọ", False)
+    assert scrape.city_ok("Nhà thi đấu Phú Thọ, Quận 11", False)
+
+def test_news_pictures(monkeypatch):
+    calls = []
+    monkeypatch.setattr(scrape, "gnews_real_url", lambda u: (calls.append(u), "https://vnexpress.net/a")[1])
+    monkeypatch.setattr(scrape, "og_image", lambda u: "https://img/a.jpg")
+    items = [{"url": "https://news.google.com/rss/articles/ABC"}]
+    cache = {}
+    scrape.news_pictures(items, cache)
+    assert items[0]["link"] == "https://vnexpress.net/a" and items[0]["image"] == "https://img/a.jpg"
+    scrape.news_pictures([{"url": "https://news.google.com/rss/articles/ABC"}], cache)
+    assert len(calls) == 1   # cached next run
