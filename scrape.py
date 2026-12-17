@@ -376,9 +376,13 @@ def events_from_html(html, page_url, assume_hcmc, force=None, strict=False):
             url = d.get("url") or page_url
             if isinstance(url, list):
                 url = url[0]
-            out.append(make(title, start, to_date(d.get("endDate")), to_time(d.get("startDate")),
-                            venue, urljoin(page_url, str(url)), pick_image(d.get("image"), page_url),
-                            cat, kind, source_name(page_url)))
+            e = make(title, start, to_date(d.get("endDate")), to_time(d.get("startDate")),
+                     venue, urljoin(page_url, str(url)), pick_image(d.get("image"), page_url),
+                     cat, kind, source_name(page_url))
+            orgs = org_names(d.get("organizer")) + org_names(d.get("sponsor"))
+            if orgs:
+                e["orgs"] = orgs
+            out.append(e)
     return out
 
 
@@ -463,18 +467,27 @@ def vnggames(html, page_url):
             title = f"{game}: {title}"
         img = a.find("img")
         img = (img.get("src") or img.get("data-src") or "") if img else ""
-        out.append(make(title, start, None, "", "TP. Hồ Chí Minh (see post)", href,
-                        pick_image(img, page_url), "games", "esports", "VNGGames"))
+        e = make(title, start, None, "", "TP. Hồ Chí Minh (see post)", href,
+                 pick_image(img, page_url), "games", "esports", "VNGGames")
+        e["orgs"] = ["VNGGames"]
+        out.append(e)
     return out
 
 
 def dedupe(events):
     """Same link listed twice (e.g. a cut-off title on one page): keep the longest title."""
-    best = {}
+    best, sources, orgs = {}, {}, {}
     for e in events:
         k = e["url"] if "vnggames" in e["url"] else e["id"]
+        sources.setdefault(k, set()).add(e.get("source", ""))
+        orgs[k] = merge_orgs(orgs.get(k), e.get("orgs"))
         if k not in best or len(e["title"]) > len(best[k]["title"]):
             best[k] = e
+    for k, e in best.items():
+        if len(sources[k]) > 1:
+            e["also_on"] = sorted(sources[k] - {e.get("source", "")})
+        if orgs[k]:
+            e["orgs"] = orgs[k]
     return list(best.values())
 
 
@@ -529,6 +542,7 @@ def university(html, page_url, school, link_pat):
         img = (img.get("data-src") or img.get("src") or "") if img else ""
         e = make(title, start, None, "", school, href, pick_image(img, page_url), cat, kind, school)
         e["campus"] = school
+        e["orgs"] = [school]
         out.append(e)
     return out
 
@@ -555,6 +569,15 @@ def campus_of(chapter_url):
     return m[1].replace("-", " ").title().replace("Vnu Hcm ", "VNU-HCM ").replace("Vnuhcm", "VNU-HCM") if m else ""
 
 
+def gdg_name(chapter_url):
+    """'.../gdg-cloud-hcmc/' -> 'GDG Cloud HCMC'; campus chapters -> 'GDG on Campus <school>'."""
+    school = campus_of(chapter_url)
+    if school:
+        return f"GDG on Campus {school}"
+    slug = chapter_url.rstrip("/").rsplit("/", 1)[-1]
+    return "GDG " + slug.removeprefix("gdg-").replace("-", " ").title().replace("Hcmc", "HCMC")
+
+
 def gdg_events(chapter_url):
     html = get(chapter_url)
     if not html:
@@ -569,9 +592,11 @@ def gdg_events(chapter_url):
                 e["type"] = "conference"
             found.append(e)
     school = campus_of(chapter_url)
-    if school:
-        for e in found:
+    chapter = gdg_name(chapter_url)
+    for e in found:
+        if school:
             e["campus"] = school
+        e["orgs"] = [chapter] + [o for o in e.get("orgs", []) if o != chapter]
     return found
 
 
@@ -632,6 +657,101 @@ def news():
     return items[:60]
 
 
+# ------------------------------------------------- organizers and trust --
+GENERIC_ORGS = re.compile(r"^(lịch lễ hội việt nam|festdiary|allevents|meetup|luma|eventbrite|dev\.events)$", re.I)
+BRANDS = ["Google", "Microsoft", "AWS", "Amazon Web Services", "Meta", "NVIDIA", "Intel", "AMD", "Apple",
+          "Samsung", "OpenAI", "Anthropic", "IBM", "Oracle", "Cisco", "Shopify", "Notion", "GitHub", "Figma",
+          "Canva", "Atlassian", "Cloudflare", "Alibaba Cloud", "Tencent", "Huawei", "Xiaomi", "Sony", "LG",
+          "TikTok", "Grab", "Shopee", "Lazada", "Tiki", "MoMo", "ZaloPay", "VNPay", "VNG", "VNGGames", "Zalo",
+          "FPT", "Viettel", "VNPT", "VinAI", "Vingroup", "VinFast", "Techcombank", "VPBank", "MB Bank",
+          "Vietcombank", "KMS Technology", "NashTech", "Bosch", "Riot Games", "Garena", "Binance", "MEXC",
+          "OKX", "Bybit", "Coinbase", "Unilever", "Heineken", "Thế Giới Di Động", "CellphoneS", "Phong Vũ",
+          "Di Động Việt", "FPT Shop", "RMIT", "UEH", "TDTU", "HCMUTE", "UEL", "UIT", "HCMUS", "Saigon Hi-Tech Park",
+          "NIC", "SECC", "JICA", "KOTRA", "British Council", "Goethe-Institut", "Institut français", "AmCham",
+          "EuroCham"]
+BRAND_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(b) for b in sorted(BRANDS, key=len, reverse=True)) + r")(?![\w-])")
+PARTNER_RE = re.compile(r"\s+[x×]\s+")
+
+
+def org_names(v):
+    """Names from a JSON-LD organizer/sponsor field (dict, list or string)."""
+    if isinstance(v, list):
+        return [n for x in v for n in org_names(x)]
+    if isinstance(v, dict):
+        v = v.get("name") or ""
+    if not isinstance(v, str):
+        return []
+    v = re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF]", "", v)  # drop emoji
+    v = re.sub(r"\s+", " ", v).strip(" |-–")
+    return [v[:60]] if v and not GENERIC_ORGS.match(v) else []
+
+
+def title_orgs(title):
+    """Companies named in a title, and partners written as 'A x B'."""
+    found = BRAND_RE.findall(title)
+    parts = PARTNER_RE.split(re.split(r"[:|–]| - ", title)[0])
+    if len(parts) > 1:
+        for i, part in enumerate(parts):
+            words = part.split()
+            words = words[-4:] if i == 0 else words[:4]
+            name = " ".join(w for w in words if w[:1].isupper() or w[:1] in "#0123456789").strip()
+            if 2 <= len(name) <= 40:
+                found.append(name)
+    return found
+
+
+def merge_orgs(*lists):
+    out, seen = [], set()
+    for lst in lists:
+        for o in lst or []:
+            k = norm(o)
+            if k and k not in seen and not any(k in s_ or s_ in k for s_ in seen):
+                seen.add(k)
+                out.append(o)
+    return out[:5]
+
+
+OFFICIAL = re.compile(r"^(gdg|vnggames|ueh|tdtu|rmit|hcmute|uel|hello vietnam|.*\.gov\.vn)", re.I)
+ACCOUNTABLE = re.compile(r"luma|meetup|eventbrite|dev\.events|festdiary|vietbest|createwith|di động việt", re.I)
+SCAM_RE = re.compile(r"airdrop|giveaway|free (iphone|money|crypto)|nhận quà miễn phí|kiếm tiền|thu nhập thụ động|"
+                     r"passive income|get rich|làm giàu|việc nhẹ lương cao|đa cấp|\bmlm\b|forex|binary option|"
+                     r"lợi nhuận (cao|khủng|\d)|cam kết lợi nhuận|x\d+ (tài khoản|lợi nhuận)", re.I)
+SHORT_LINK = re.compile(r"^https?://(bit\.ly|tinyurl\.com|cutt\.ly|t\.co|rb\.gy|is\.gd|shorturl\.at|s\.id)/", re.I)
+
+
+def rate(e):
+    """Trust level from where the event came from and what it looks like."""
+    src = e.get("source", "")
+    why, score = [], 0
+    if OFFICIAL.match(src) or e.get("campus"):
+        score += 4; why.append("official organizer page")
+    elif ACCOUNTABLE.search(src):
+        score += 2; why.append(f"listed on {src}")
+    else:
+        score += 1; why.append(f"copied listing ({src})")
+    if not re.search(r"-\d{4}-\d{2}-\d{2}$", e.get("id", "")):
+        score += 1; why.append("added and checked by hand")
+    if len(e.get("seen_on", [])) > 1:
+        score += 1; why.append(f"on {len(e['seen_on'])} sites")
+    if e.get("orgs") and not OFFICIAL.match(src):
+        score += 1; why.append("organizer named")
+    url = e.get("url", "")
+    if SCAM_RE.search(e.get("title", "")):
+        score -= 3; why.append("scam-like wording")
+    if SHORT_LINK.match(url) or url.startswith("http://"):
+        score -= 2; why.append("unclear link")
+    level = "high" if score >= 4 else "medium" if score >= 2 else "low"
+    return level, ", ".join(why)
+
+
+def annotate(events):
+    for e in events:
+        e["orgs"] = merge_orgs(e.get("orgs"), title_orgs(e.get("title", "")))
+        if not e["orgs"]:
+            e.pop("orgs")
+        e["trust"], e["trust_why"] = rate(e)
+
+
 # ----------------------------------------------------------------- merge --
 def is_live(e):
     if e.get("type") == "recurring" or not e.get("start"):
@@ -660,8 +780,12 @@ def merge(old, fresh):
                 old_e["image"] = e["image"]
             if e.get("campus") and not old_e.get("campus"):
                 old_e["campus"] = e["campus"]
+            old_e["orgs"] = merge_orgs(old_e.get("orgs"), e.get("orgs"))
+            old_e["seen_on"] = sorted(set(old_e.get("seen_on", [old_e.get("source", "")])) | {e.get("source", "")}
+                                      | set(e.pop("also_on", [])))
             continue
         by_key[k] = e
+        e["seen_on"] = sorted({e.get("source", "")} | set(e.pop("also_on", [])))
         e["added"] = TODAY.isoformat()
         new.append(e)
     allv = keep + new
@@ -744,6 +868,7 @@ def main():
             e["image"] = img
         else:
             e["noimage"] = True   # don't retry every week
+    annotate(events)
     data["events"] = events
     names = {w.get("name") for w in data.setdefault("watch", [])}
     data["watch"] += [w for w in DEFAULT_WATCH if w["name"] not in names]

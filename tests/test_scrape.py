@@ -162,3 +162,34 @@ def test_university(monkeypatch):
 def test_campus_of():
     assert scrape.campus_of("https://gdg.community.dev/gdg-on-campus-university-of-information-technology-ho-chi-minh-city-vietnam/") == "University Of Information Technology"
     assert scrape.campus_of("https://gdg.community.dev/gdg-ho-chi-minh-city/") == ""
+
+
+def test_orgs():
+    assert scrape.org_names({"@type": "Organization", "name": "🍜 Lounge Asia | Asian Socials"}) == ["Lounge Asia | Asian Socials"]
+    assert scrape.org_names({"name": "Lịch Lễ Hội Việt Nam"}) == []
+    assert scrape.title_orgs("Nghiên Connect #7 x MEXC Foundation: Hackathon không khó!") == ["MEXC", "Nghiên Connect #7", "MEXC Foundation"]
+    assert scrape.merge_orgs(["MEXC"], ["Nghiên Connect #7", "MEXC Foundation"]) == ["MEXC", "Nghiên Connect #7"]
+    assert "Google" in scrape.title_orgs("Build with AI by Google Developer Groups")
+    assert scrape.gdg_name("https://gdg.community.dev/gdg-cloud-hcmc/") == "GDG Cloud HCMC"
+
+def test_trust():
+    r = lambda **k: scrape.rate({"id": "x-2027-01-01", "title": "Event", "url": "https://a.com/e", **k})[0]
+    assert r(source="GDG") == "high"
+    assert r(source="meetup.com") == "medium"
+    assert r(source="meetup.com", orgs=["AI Saigon"]) == "medium"
+    assert r(source="meetup.com", orgs=["AI Saigon"], seen_on=["meetup.com", "luma.com"]) == "high"
+    assert r(source="UEH", campus="UEH") == "high"
+    assert r(source="allevents.in") == "low"
+    assert r(source="allevents.in", seen_on=["allevents.in", "luma.com"]) == "medium"
+    assert r(source="GDG", title="Free iPhone giveaway") == "low"
+    assert r(source="luma.com", title="Crypto AIRDROP giveaway night") == "low"
+    assert r(source="luma.com", url="https://bit.ly/xyz") == "low"
+    assert scrape.rate({"id": "pango-summit-2026", "title": "Pango Summit", "url": "https://a.com", "source": "allevents.in"})[0] == "medium"
+
+def test_dedupe_tracks_sites():
+    a = {"id": "e-1", "title": "AI Night", "url": "https://luma.com/a", "source": "luma.com", "orgs": ["AI Saigon"]}
+    b = {"id": "e-1", "title": "AI Night", "url": "https://meetup.com/b", "source": "meetup.com"}
+    (e,) = scrape.dedupe([a, b])
+    assert e["also_on"] == ["meetup.com"] and e["orgs"] == ["AI Saigon"]
+    ev, new = scrape.merge([], [dict(e, start=d(3))])
+    assert ev[0]["seen_on"] == ["luma.com", "meetup.com"]

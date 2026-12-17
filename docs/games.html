@@ -95,6 +95,15 @@ body.general .acts a{color:light-dark(#0a5fb4,#8fd3ff)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.tech .acts a{color:var(--acc2)}}
 :root[data-theme=dark] body.tech .acts a{color:var(--acc2)}
 .empty{color:var(--mut);padding:30px 0}
+.orgs{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.orgs b{color:var(--ink);font-weight:600}
+.trust{display:flex;align-items:flex-start;gap:8px;padding:9px 14px;font-size:13px;line-height:1.35;border-top:1px solid var(--line)}
+.trust i{flex:none;width:9px;height:9px;border-radius:50%;margin-top:4px}
+.trust b{font-weight:600;white-space:nowrap}
+.trust span{color:var(--mut)}
+.trust.high{background:light-dark(#e9f7ee,#10261a)}.trust.high i{background:#1f9d55}.trust.high b{color:light-dark(#137a3e,#6ee7a0)}
+.trust.medium{background:light-dark(#fff6e0,#2a2210)}.trust.medium i{background:#e0a100}.trust.medium b{color:light-dark(#8a6100,#f5cc5c)}
+.trust.low{background:light-dark(#fdecec,#2c1414)}.trust.low i{background:#d93b3b}.trust.low b{color:light-dark(#b42323,#ff8a8a)}
 </style>
 <main class="wrap" id="list"></main>
 
@@ -129,11 +138,11 @@ footer{font-size:13px;color:var(--mut);padding:18px 0 30px}
 {
 const TABS={
  tech:{title:"HCMC tech events",note:"DevFest and other GDG events are posted here first, often only a few weeks ahead.",
-  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["meetup","Meetups"],["conference","Conferences"],["competition","Competitions & hackathons"],["workshop","Workshops"],["promo","Promos & deals"],["online","Online"],["recurring","Recurring"]]},
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["trusted","High trust"],["meetup","Meetups"],["conference","Conferences"],["competition","Competitions & hackathons"],["workshop","Workshops"],["promo","Promos & deals"],["online","Online"],["recurring","Recurring"]]},
  general:{title:"HCMC general events",note:"allevents, festdiary, Luma and Meetup cover concerts, festivals, exhibitions, food and sports. Showing the next 3 months.",
-  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["music","Music & concerts"],["festival","Festivals & markets"],["arts","Arts & shows"],["food","Food & drink"],["sports","Sports"],["social","Social"],["learning","Classes & talks"],["other","Other"]]},
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["trusted","High trust"],["music","Music & concerts"],["festival","Festivals & markets"],["arts","Arts & shows"],["food","Food & drink"],["sports","Sports"],["social","Social"],["learning","Classes & talks"],["other","Other"]]},
  games:{title:"HCMC games & cosplay",note:"VNGGames posts Valorant, League and TFT tournaments; festdiary and allevents carry the cosplay and anime festivals.",
-  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["esports","Esports & tournaments"],["cosplay","Cosplay & anime"],["gaming","Other gaming"]]}};
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["campus","University"],["trusted","High trust"],["esports","Esports & tournaments"],["cosplay","Cosplay & anime"],["gaming","Other gaming"]]}};
 const label={competition:"Competition",meetup:"Meetup",conference:"Conference",workshop:"Workshop",promo:"Promo",online:"Online",recurring:"Recurring",esports:"Esports",cosplay:"Cosplay & anime",gaming:"Gaming",music:"Music",festival:"Festival",arts:"Arts & shows",food:"Food & drink",sports:"Sports",social:"Social",learning:"Class / talk",other:"Event"};
 const glyph={competition:"Code",meetup:"Meet",conference:"Conf",workshop:"Build",promo:"Deal",online:"Live",recurring:"Weekly",esports:"GG",cosplay:"Cos",gaming:"Play",music:"Live",festival:"Fest",arts:"Art",food:"Eat",sports:"Go",social:"Hi",learning:"Learn",other:"Event"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -156,6 +165,7 @@ function pass(e){
  if(f==="all")return true;
  if(f==="new")return isNew(e);
  if(f==="campus")return !!e.campus;
+ if(f==="trusted")return e.trust==="high";
  if(f==="week"){const s=pd(e.start);return s&&s<=days(7)&&endOf(e)>=today}
  return e.type===f;
 }
@@ -163,6 +173,17 @@ function pic(e,cls="pic"){
  const s=pd(e.start),img=safeUrl(e.image);
  const art=`<div class="art">${esc(glyph[e.type]||"Event")}<span>${esc(e.source||"")}</span></div>`;
  return `<div class="${cls}">${art}${img?`<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}${s?`<div class="dt"><b>${s.getDate()}</b><i>${fmt(s,{month:"short"})}</i></div>`:""}${isNew(e)?'<span class="badge">New</span>':""}</div>`;
+}
+const TRUST={high:"High trust",medium:"Medium trust",low:"Low trust"};
+const TRUST_TIP={high:"",medium:" Check the details on the organizer's own page.",low:" Confirm with the organizer before paying or signing up."};
+function trustBar(e){
+ const t=TRUST[e.trust]?e.trust:"medium";
+ const why=e.trust?e.trust_why:"not rated yet";
+ return `<div class="trust ${t}" title="How sure we are that this event is real and accurate"><i></i><div><b>${TRUST[t]}</b> <span>· ${esc(why)}.${TRUST_TIP[t]}</span></div></div>`;
+}
+function orgLine(e){
+ const o=(e.orgs||[]).slice(0,5);
+ return o.length?`<div class="orgs">With <b>${o.map(esc).join("</b> · <b>")}</b></div>`:"";
 }
 function card(e){
  const s=pd(e.start),en=pd(e.end);
@@ -172,7 +193,8 @@ function card(e){
  return `<article class="card">${pic(e)}<div class="body"><h3>${esc(e.title)}</h3>
  <div class="meta">${when}${e.venue?"<br>"+esc(e.venue):""}</div>
  <div class="tags"><span class="tag">${label[e.type]||esc(e.type)}</span>${e.campus?`<span class="tag">🎓 ${esc(e.campus)}</span>`:""}${ongoing?'<span class="tag">On now</span>':""}<span class="tag">via ${esc(e.source)}</span></div>
- <div class="acts"><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Details & tickets</a>${s?`<a href="${esc(gcal(e))}" target="_blank" rel="noopener">Add to calendar</a>`:""}</div></div></article>`;
+ <div class="acts"><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Details & tickets</a>${s?`<a href="${esc(gcal(e))}" target="_blank" rel="noopener">Add to calendar</a>`:""}</div>
+ ${orgLine(e)}</div>${trustBar(e)}</article>`;
 }
 
 function render(){
@@ -182,13 +204,13 @@ function render(){
  const evs=all.filter(e=>catOf(e)===tab);
  const dated=evs.filter(e=>e.start).sort((a,b)=>pd(a.start)-pd(b.start));
  const rec=evs.filter(e=>!e.start);
- document.getElementById("chips").innerHTML=T.kinds.filter(([k])=>["all","week","new"].includes(k)||(k==="campus"?evs.some(e=>e.campus):evs.some(e=>e.type===k))).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===(filter[tab]||"all")}">${l}</button>`).join("");
+ document.getElementById("chips").innerHTML=T.kinds.filter(([k])=>["all","week","new"].includes(k)||(k==="campus"?evs.some(e=>e.campus):k==="trusted"?evs.some(e=>e.trust==="high"):evs.some(e=>e.type===k))).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===(filter[tab]||"all")}">${l}</button>`).join("");
  // next up + stats
  const nx=dated.find(e=>pd(e.start)>=today&&e.type!=="promo");
  const wk=dated.filter(e=>pd(e.start)>=today&&pd(e.start)<=days(7)).length;
  let top="";
  if(nx){const s=pd(nx.start),d=Math.round((s-today)/864e5);
-  top=`<div class="hero">${pic(nx)}<div class="txt"><small>Next up · ${d===0?"today":d===1?"tomorrow":"in "+d+" days"}</small><h2>${esc(nx.title)}</h2><div class="meta">${fmt(s,{weekday:"long",day:"numeric",month:"long"})}${nx.time?" · "+esc(nx.time):""}<br>${esc(nx.venue)}</div><a class="btn" href="${esc(safeUrl(nx.url))}" target="_blank" rel="noopener">Details & tickets</a></div></div>`}
+  top=`<div class="hero">${pic(nx)}<div class="txt"><small>Next up · ${d===0?"today":d===1?"tomorrow":"in "+d+" days"}</small><h2>${esc(nx.title)}</h2><div class="meta">${fmt(s,{weekday:"long",day:"numeric",month:"long"})}${nx.time?" · "+esc(nx.time):""}<br>${esc(nx.venue)}</div>${orgLine(nx)}<a class="btn" href="${esc(safeUrl(nx.url))}" target="_blank" rel="noopener">Details & tickets</a>${trustBar(nx).replace('class="trust','style="border-radius:10px;border:0;margin-top:4px" class="trust')}</div></div>`}
  top+=`<div class="stats"><div><b>${wk}</b>this week</div><div><b>${evs.filter(isNew).length}</b>new</div><div><b>${evs.length}</b>upcoming</div></div>`;
  document.getElementById("top").innerHTML=top;
  // grid by month

@@ -9,6 +9,12 @@ Every day at 6:17 (Vietnam time) GitHub runs `scrape.py`, which:
   - **University events** (a 🎓 **University** filter on every page): every GDG on Campus chapter in HCMC (found automatically each run), the event pages of UEH, TDTU, RMIT, HCMUTE and UEL, and student news (job fairs, seminars, contests)
   - **General**: everything else in the next 3 months, such as concerts, festivals, exhibitions, food, sports and social meetups (allevents, festdiary, Luma, Meetup)
 - has four pages: `index.html` (start page), `tech.html`, `games.html` and `general.html`
+- puts a **trust level** at the bottom of every card, with the reasons:
+  - **High:** an official source (GDG, a university, VNGGames, the city government), or an event confirmed by two sites
+  - **Medium:** a listing on Meetup, Luma, Eventbrite, dev.events or festdiary
+  - **Low:** a copied listing (allevents), or scam-like wording or links (giveaways, airdrops, "việc nhẹ lương cao", bit.ly links)
+  - the scoring is the `rate()` function in `scrape.py`, and the **High trust** filter shows only the safest events
+- lists the **organizers and partners** on each card (from Meetup and Luma organizer data, GDG chapters, universities, and company names or "A x B" partners in the title; edit the `BRANDS` list to add companies)
 - shows every event as a picture card (events with no picture get artwork instead)
 - adds launch, deal, esports and cosplay headlines from Google News
 - updates `docs/events.json` and your website
