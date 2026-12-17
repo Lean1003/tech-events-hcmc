@@ -1,0 +1,137 @@
+import json, os, sys, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import scrape
+
+T = scrape.TODAY
+d = lambda n: (T + dt.timedelta(days=n)).isoformat()
+dd = lambda n: T + dt.timedelta(days=n)
+
+HTML = f"""<html><script type="application/ld+json">
+[{{"@type":"Event","name":"AI Builders Meetup","startDate":"{d(5)}T19:00:00+07:00",
+  "image":["https://images.lumacdn.com/cover.jpg"],
+  "location":{{"@type":"Place","name":"GEEK Hub","address":{{"addressLocality":"Ho Chi Minh City"}}}},"url":"/e/1"}},
+ {{"@type":"Event","name":"Hanoi Only Event AI","startDate":"{d(5)}T19:00:00+07:00",
+  "location":{{"name":"Hoan Kiem","address":{{"addressLocality":"Hanoi"}}}}}},
+ {{"@type":"Event","name":"Old Event","startDate":"{d(-3)}"}},
+ {{"@type":"Event","name":"Saigon Language Exchange","startDate":"{d(4)}","location":{{"name":"Tay Son Coffee"}},
+   "image":"/images/fallbacks/redesign/group-cover-3-square.webp"}},
+ {{"@type":"Event","name":"VALORANT Watch Party Saigon","startDate":"{d(6)}","location":{{"name":"Quận 1"}}}},
+ {{"@type":"Event","name":"Boardgame Night - D10","startDate":"{d(6)}","location":{{"name":"Quận 10"}}}},
+ {{"@graph":[{{"@type":["Event","BusinessEvent"],"name":"DevFest HCMC 2027 Summit","startDate":"{d(20)}T01:00:00Z",
+  "endDate":"{d(20)}T10:00:00Z","location":{{"name":"Quận 1"}}}}]}}]
+</script><script type="application/ld+json">{{broken</script></html>"""
+
+def by_title(ev):
+    return {e["title"]: e for e in ev}
+
+def test_parse_scoped():
+    ev = by_title(scrape.events_from_html(HTML, "https://www.meetup.com/x", True))
+    assert set(ev) == {"AI Builders Meetup", "VALORANT Watch Party Saigon", "DevFest HCMC 2027 Summit",
+                       "Saigon Language Exchange", "Boardgame Night - D10", "Old Event"}  # past ones are dropped in merge()
+    assert ev["Saigon Language Exchange"]["cat"] == "general" and ev["Boardgame Night - D10"]["type"] == "social"
+    m = ev["AI Builders Meetup"]
+    assert m["time"] == "19:00" and m["url"] == "https://www.meetup.com/e/1"
+    assert m["cat"] == "tech" and m["type"] == "meetup" and m["image"] == "https://images.lumacdn.com/cover.jpg"
+    assert ev["DevFest HCMC 2027 Summit"]["type"] == "conference" and ev["DevFest HCMC 2027 Summit"]["time"] == "08:00"
+    v = ev["VALORANT Watch Party Saigon"]
+    assert v["cat"] == "games" and v["type"] == "esports"
+
+def test_unscoped_needs_hcmc_venue():
+    ev = by_title(scrape.events_from_html(HTML, "https://x.com", False))
+    assert "Hanoi Only Event AI" not in ev and "AI Builders Meetup" in ev
+
+def test_force_and_fallback_image():
+    ev = by_title(scrape.events_from_html(HTML, "https://x.com", True, "tech"))
+    assert "Saigon Language Exchange" in ev and "image" not in ev["Saigon Language Exchange"]
+
+def test_classify():
+    c = scrape.classify
+    assert c("OTAKU YEAR END FESTIVAL 2026") == ("games", "cosplay")
+    assert c("Giải đấu Đại Chiến Chảo Vàng TFT") == ("games", "esports")
+    assert c("Japan Vietnam Style Expo 2027 anime") == ("games", "cosplay")
+    assert c("Codex Hackathon: Ho Chi Minh City") == ("tech", "competition")
+    assert c("Cuộc thi lập trình Code War 2027") == ("tech", "competition")
+    assert c("Olympic Tin học Sinh viên Việt Nam 2027") == ("tech", "competition")
+    assert c("ICPC Asia Ho Chi Minh City Regional") == ("tech", "competition")
+    assert c("Saigon CTF 2027 - Capture The Flag") == ("tech", "competition")
+    assert c("AI Coding Challenge for Students") == ("tech", "competition")
+    assert c("Python Workshop for Beginners") == ("tech", "workshop")
+    assert c("30-Day Fitness Challenge")[0] == "general"
+    assert c("Boardgame Night") == ("general", "social")
+    assert c("Mundo Lingo Saigon")[0] == "general"
+    assert c("Friday English Speaking Social Meetup", "fun games and chat") == ("general", "social")
+    assert c("Make It Happen Networking", allow_general=False) == (None, None)
+    assert c("Lễ hội Trái cây Nam Bộ", "ứng dụng công nghệ", strict=True) == ("general", "festival")
+    assert c("Coatings Expo Vietnam 2027 — Triển lãm công nghệ sơn", strict=True)[0] == "general"
+    assert c("Concert Jack – Tuấn Tour 2027") == ("general", "music")
+    assert c("Saigon Night Run 2027") == ("general", "sports")
+    assert c("Triển lãm Van Gogh & Claude Monet")[0] in ("general",)
+    assert c("Vietnam ICTComm 2027 — Triển lãm Viễn thông", strict=True)[0] == "tech"
+    assert c("Beyond Festival 2027 by Hobby Horizon", "Cosplay Hub, Artist Alley", strict=True)[0] == "games"
+
+ALLEV = f"""<ul><li class="event-card event-card-link" data-link="https://allevents.in/hcm/otaku/1" data-name="OTAKU YEAR END FESTIVAL 2026">
+<div class="banner-cont" style="background:url(https://cdn-ip.allevents.in/s/abc.avif);background-size:cover;"></div>
+<div class="date"> {dd(9).strftime('%a, %d %b, %Y')} - 08:00 AM </div>
+<div class="location">Trung tâm Triển lãm Quốc tế SKY EXPO VIỆT NAM</div></li>
+<li class="event-card" data-link="https://allevents.in/x/2" data-name="Ballet Nutcracker"><div class="date">{dd(3).strftime('%a, %d %b, %Y')}</div></li>
+<li class="event-card" data-link="https://allevents.in/x/4" data-name="Far Future Gala"><div class="date">{dd(150).strftime('%a, %d %b, %Y')}</div></li>
+<li class="event-card" data-link="https://allevents.in/x/3" data-name="AI Summit Hanoi"><div class="date">{dd(3).strftime('%a, %d %b, %Y')}</div><div class="location">Hà Nội</div></li></ul>"""
+
+def test_allevents():
+    ev = scrape.allevents(ALLEV, "https://allevents.in/ho-chi-minh-city/anime")
+    assert [x["title"] for x in ev] == ["OTAKU YEAR END FESTIVAL 2026", "Ballet Nutcracker", "Far Future Gala"]
+    assert ev[1]["cat"] == "general" and ev[1]["type"] == "arts"
+    _, new = scrape.merge([], ev)
+    assert "Far Future Gala" not in [x["title"] for x in new]  # general: next 90 days only
+    e = ev[0]
+    assert e["start"] == d(9) and e["time"] == "08:00" and e["cat"] == "games" and e["type"] == "cosplay"
+    assert e["image"] == "https://cdn-ip.allevents.in/s/abc.webp"
+
+VNG = f"""<a href="//community.vnggames.com/tournament/tft/27-12-2026-tp-ho-chi-minh-x.html">
+<img src="https://cdn.vng/x.jpg">15/12/2026 [{dd(10).strftime('%d/%m/%Y')} | TP. HỒ CHÍ MINH] SIX COFFEE - STAR GAMING CHÍNH THỨC MỞ ĐĂNG KÝ GIẢI ĐẤU</a>
+<a href="//community.vnggames.com/tournament/tft/19-12-2026-ha-noi-y.html">[{dd(2).strftime('%d/%m/%Y')} | HÀ NỘI] OEG GIẢI ĐẤU</a>"""
+
+def test_vnggames(monkeypatch):
+    monkeypatch.setattr(scrape, "get", lambda u: "")
+    ev = scrape.vnggames(VNG, "https://community.vnggames.com/")
+    assert len(ev) == 1
+    e = ev[0]
+    assert e["start"] == d(10) and e["title"].startswith("TFT: Six Coffee - Star Gaming Giải Đấu"), e["title"]
+    assert e["cat"] == "games"
+    assert e["image"] == "https://cdn.vng/x.jpg" and e["url"].startswith("https://community.vnggames.com/tournament/")
+
+def test_vng_full_title(monkeypatch):
+    page = '<meta property="og:title" content="Cộng đồng VNGGames:[20/12/2026 | TP. HỒ CHÍ MINH] SIX COFFEE - STAR GAMING CHÍNH THỨC MỞ ĐĂNG KÝ GIẢI ĐẤU ĐẠI CHIẾN CHẢO VÀNG"/>'
+    monkeypatch.setattr(scrape, "get", lambda u: page)
+    scrape._VNG_CACHE.clear()
+    h = '<a href="//community.vnggames.com/tournament/tft/20-12-2026-tp-ho-chi-minh-g.html">[20/12/2026 | TP. HỒ CHÍ MINH] GALAXY ESPORTS CENTER CHÍNH T</a>'
+    e = scrape.vnggames(h, "https://community.vnggames.com/")[0]
+    assert e["title"] == "TFT: Six Coffee - Star Gaming Giải Đấu Đại Chiến Chảo Vàng", e["title"]
+
+def test_dedupe():
+    a = {"id": "a", "title": "TFT: Sgaming chính thức m", "url": "https://community.vnggames.com/t/1"}
+    b = {"id": "b", "title": "TFT: Sgaming giải đấu đại chiến chảo vàng", "url": "https://community.vnggames.com/t/1"}
+    assert [e["title"] for e in scrape.dedupe([a, b])] == [b["title"]]
+
+def test_merge():
+    old = [{"title": "Keep me", "start": d(3), "type": "meetup", "added": "2020-01-01"},
+           {"title": "Gone", "start": d(-2), "type": "meetup"},
+           {"title": "Weekly run", "start": "", "type": "recurring"}]
+    fresh = scrape.events_from_html(HTML, "https://www.meetup.com/x", True)
+    fresh.append({"title": "Keep me", "start": d(3), "type": "meetup", "image": "https://x/i.jpg"})
+    ev, new = scrape.merge(old, fresh)
+    t = [e["title"] for e in ev]
+    assert "Gone" not in t and "Keep me" in t and "Weekly run" in t and "Old Event" not in t
+    assert t.count("Keep me") == 1
+    assert len(new) == 5 and all(e["added"] == T.isoformat() for e in new)
+    k = next(e for e in ev if e["title"] == "Keep me")
+    assert k["added"] == "2020-01-01" and k["image"] == "https://x/i.jpg" and k["cat"] == "tech"
+
+def test_seed_json_valid():
+    with open(scrape.DATA, encoding="utf-8") as f:
+        data = json.load(f)
+    assert data["events"] and all(e.get("cat") in ("tech", "games", "general") for e in data["events"])
+
+def test_tidy_venue():
+    assert scrape.tidy_venue("Ho Chi Minh City, , Ho Chi Minh City, Ho Chi Minh City") == "Ho Chi Minh City"
+    assert scrape.tidy_venue("The Joi Factory, The Joi Factory, Thành phố Hồ Chí Minh") == "The Joi Factory, Thành phố Hồ Chí Minh"

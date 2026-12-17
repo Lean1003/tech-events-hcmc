@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCMC tech events</title>
+<meta name="claude:search" content="A self-updating grid of upcoming events in Ho Chi Minh City with two tabs: tech events (meetups, conferences, hackathons, tech deals) and games and cosplay events (esports tournaments, anime and cosplay festivals). Picture cards, filters, and add-to-calendar links. Like an events radar or what's-on board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--acc:#00463c;--acc2:#e6f5c8;--hot:#ff6f59;--bg:light-dark(#fff,#0c1412);--ink:light-dark(#10201c,#e8f0ed);--mut:light-dark(#5a6b66,#9db0aa);--line:light-dark(#e2e8e5,#22322e);--card:light-dark(#fff,#121d1a);--soft:light-dark(#f2f6f4,#16221f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body.general{--acc:#0a2540;--acc2:#8fd3ff;--hot:#ff5c8a;--soft:light-dark(#eef5fb,#111d2b);--bg:light-dark(#fff,#08111c);--card:light-dark(#fff,#0f1a28);--line:light-dark(#dde7f0,#1e2d40)}
+body.games{--acc:#1b1035;--acc2:#ffd84d;--hot:#ff4f8b;--soft:light-dark(#f5f2fb,#1a1428);--bg:light-dark(#fff,#0e0b17);--card:light-dark(#fff,#161124);--line:light-dark(#e7e2f0,#2a2240)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="tech">
+<style>
+header{background:var(--acc);color:#fff;padding:22px 0 0}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+header h1{font-size:clamp(32px,6vw,50px);font-weight:800}
+#upd{margin:4px 0 0;color:var(--acc2);font-size:14px}
+.tabs{display:flex;gap:6px;margin-top:18px;overflow-x:auto;scrollbar-width:none}
+@media(max-width:600px){.tabs a{padding:10px 13px;font-size:15px}}
+.tabs a{flex:none;white-space:nowrap;padding:12px 18px;border-radius:12px 12px 0 0;display:inline-flex;align-items:center;text-decoration:none;font:600 16px "Inter Tight",sans-serif;color:#fff;background:rgba(255,255,255,.1);min-height:44px}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.tabs a:focus-visible{outline:3px solid var(--hot);outline-offset:-3px}
+.tabs small{opacity:.7;font-weight:500;margin-left:4px}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top"><div><h1 id="h1">HCMC tech events</h1><p id="upd">Loading…</p></div></div>
+  <nav class="tabs" aria-label="Pages">
+   <a href="index.html">← All</a>
+   <a href="tech.html" aria-current="page">Tech</a>
+   <a href="games.html">Games &amp; cosplay</a>
+   <a href="general.html">General</a>
+  </nav>
+ </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;margin:22px 0 6px;border-radius:18px;overflow:hidden;background:var(--soft);min-height:240px}
+.hero .pic{min-height:220px}
+.hero .txt{padding:22px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.hero small{color:var(--hot);font-weight:600;font-size:14px}
+.hero h2{font-size:clamp(22px,3.4vw,34px)}
+.hero .meta{color:var(--mut);font-size:15px}
+.hero .btn{align-self:flex-start;margin-top:6px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:10px}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 0;font-size:14px;color:var(--mut)}
+.stats b{display:block;color:var(--ink);font:800 28px "Inter Tight",sans-serif}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero .pic{min-height:190px}}
+</style>
+<section class="wrap" id="top"></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);margin-top:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+</style>
+<nav class="bar"><div class="wrap chips" id="chips"></div></nav>
+
+<style>
+main{padding:4px 0 36px}
+.month{font:700 20px "Inter Tight",sans-serif;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pic{position:relative;aspect-ratio:16/9;background:var(--acc);overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art{position:absolute;inset:0;display:grid;place-items:center;color:var(--acc2);font:800 54px "Inter Tight",sans-serif;letter-spacing:-.02em;
+ background:radial-gradient(circle at 18% 22%,color-mix(in srgb,var(--hot) 55%,transparent) 0 22%,transparent 23%),radial-gradient(circle at 85% 90%,color-mix(in srgb,var(--acc2) 30%,transparent) 0 30%,transparent 31%),var(--acc)}
+.art span{font-size:13px;font-weight:600;position:absolute;bottom:10px;left:12px;color:#fff;opacity:.85;letter-spacing:0}
+.dt{position:absolute;top:10px;left:10px;background:var(--bg);color:var(--ink);border-radius:10px;padding:4px 9px;text-align:center;line-height:1.1;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dt b{display:block;font:800 20px "Inter Tight",sans-serif}
+.dt i{font-style:normal;font-size:12px;color:var(--mut)}
+.badge{position:absolute;top:10px;right:10px;background:var(--hot);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:12px}
+.body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:17px;font-weight:600;line-height:1.25}
+.card .meta{color:var(--mut);font-size:14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:2px 9px;border-radius:12px;background:var(--soft)}
+.acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:6px;font-size:14px;font-weight:600}
+.acts a{color:var(--acc);min-height:32px;display:inline-flex;align-items:center}
+body.games .acts a{color:light-dark(#5b2bd6,#ffd84d)}
+body.general .acts a{color:light-dark(#0a5fb4,#8fd3ff)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.tech .acts a{color:var(--acc2)}}
+:root[data-theme=dark] body.tech .acts a{color:var(--acc2)}
+.empty{color:var(--mut);padding:30px 0}
+</style>
+<main class="wrap" id="list"></main>
+
+<style>
+.news{padding:4px 0 28px}
+.news h2,.watch h2{font-size:24px}
+.news p,.watch p{color:var(--mut);margin:6px 0 10px}
+.news a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.news span{display:block;font-size:13px;color:var(--mut)}
+.watch{background:var(--soft);padding:28px 0 36px;border-top:1px solid var(--line)}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.wl a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none}
+.wl b{display:block}
+.wl span{font-size:14px;color:var(--mut)}
+footer{font-size:13px;color:var(--mut);padding:18px 0 30px}
+</style>
+<section class="news wrap" id="newsbox" hidden>
+ <h2>In the news</h2>
+ <p>Headlines from the last two weeks: new events, launches, deals and coding competitions (nationwide).</p>
+ <div id="news"></div>
+</section>
+<section class="watch">
+ <div class="wrap">
+  <h2>Sources checked every week</h2>
+  <p id="watchnote"></p>
+  <div class="wl" id="watch"></div>
+ </div>
+</section>
+<footer class="wrap">Refreshed every morning by GitHub Actions. Always confirm dates and tickets on the organiser's page. Add your own events in docs/events.json.</footer>
+
+<script>
+{
+const TABS={
+ tech:{title:"HCMC tech events",note:"DevFest and other GDG events are posted here first, often only a few weeks ahead.",
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["meetup","Meetups"],["conference","Conferences"],["competition","Competitions & hackathons"],["workshop","Workshops"],["promo","Promos & deals"],["online","Online"],["recurring","Recurring"]]},
+ general:{title:"HCMC general events",note:"allevents, festdiary, Luma and Meetup cover concerts, festivals, exhibitions, food and sports. Showing the next 3 months.",
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["music","Music & concerts"],["festival","Festivals & markets"],["arts","Arts & shows"],["food","Food & drink"],["sports","Sports"],["social","Social"],["learning","Classes & talks"],["other","Other"]]},
+ games:{title:"HCMC games & cosplay",note:"VNGGames posts Valorant, League and TFT tournaments; festdiary and allevents carry the cosplay and anime festivals.",
+  kinds:[["all","All"],["week","Next 7 days"],["new","New"],["esports","Esports & tournaments"],["cosplay","Cosplay & anime"],["gaming","Other gaming"]]}};
+const label={competition:"Competition",meetup:"Meetup",conference:"Conference",workshop:"Workshop",promo:"Promo",online:"Online",recurring:"Recurring",esports:"Esports",cosplay:"Cosplay & anime",gaming:"Gaming",music:"Music",festival:"Festival",arts:"Arts & shows",food:"Food & drink",sports:"Sports",social:"Social",learning:"Class / talk",other:"Event"};
+const glyph={competition:"Code",meetup:"Meet",conference:"Conf",workshop:"Build",promo:"Deal",online:"Live",recurring:"Weekly",esports:"GG",cosplay:"Cos",gaming:"Play",music:"Live",festival:"Fest",arts:"Art",food:"Eat",sports:"Go",social:"Hi",learning:"Learn",other:"Event"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{if(!s)return null;const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const days=n=>new Date(today.getTime()+n*864e5);
+const fmt=(d,o)=>d.toLocaleDateString("en-GB",o);
+let data={events:[],watch:[],news:[]},tab="tech",filter={tech:"all",games:"all",general:"all"};
+try{Object.assign(filter,JSON.parse(localStorage.getItem("hcm-filters")||"{}"))}catch(e){}
+
+const catOf=e=>e.cat||"tech";
+const isNew=e=>{const a=pd(e.added);return a&&a>=days(-7)};
+const endOf=e=>pd(e.end)||pd(e.start);
+const live=e=>e.type==="recurring"||!e.start||endOf(e)>=today;
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
+const gcal=e=>{if(!e.start)return"";const s=e.start.replace(/-/g,"");const en=new Date(endOf(e).getTime()+864e5);const ee=`${en.getFullYear()}${String(en.getMonth()+1).padStart(2,"0")}${String(en.getDate()).padStart(2,"0")}`;return"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.title)+"&dates="+s+"/"+ee+"&location="+encodeURIComponent(e.venue||"")+"&details="+encodeURIComponent((e.time?"Time: "+e.time+"\n":"")+e.url)};
+
+function pass(e){
+ const f=filter[tab]||"all";
+ if(f==="all")return true;
+ if(f==="new")return isNew(e);
+ if(f==="week"){const s=pd(e.start);return s&&s<=days(7)&&endOf(e)>=today}
+ return e.type===f;
+}
+function pic(e,cls="pic"){
+ const s=pd(e.start),img=safeUrl(e.image);
+ const art=`<div class="art">${esc(glyph[e.type]||"Event")}<span>${esc(e.source||"")}</span></div>`;
+ return `<div class="${cls}">${art}${img?`<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}${s?`<div class="dt"><b>${s.getDate()}</b><i>${fmt(s,{month:"short"})}</i></div>`:""}${isNew(e)?'<span class="badge">New</span>':""}</div>`;
+}
+function card(e){
+ const s=pd(e.start),en=pd(e.end);
+ let when=e.recurring?esc(e.recurring):s?fmt(s,{weekday:"short",day:"numeric",month:"short"})+(en?" – "+fmt(en,{day:"numeric",month:"short"}):""):"";
+ if(e.time)when+=" · "+esc(e.time);
+ const ongoing=en&&s<=today;
+ return `<article class="card">${pic(e)}<div class="body"><h3>${esc(e.title)}</h3>
+ <div class="meta">${when}${e.venue?"<br>"+esc(e.venue):""}</div>
+ <div class="tags"><span class="tag">${label[e.type]||esc(e.type)}</span>${ongoing?'<span class="tag">On now</span>':""}<span class="tag">via ${esc(e.source)}</span></div>
+ <div class="acts"><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Details & tickets</a>${s?`<a href="${esc(gcal(e))}" target="_blank" rel="noopener">Add to calendar</a>`:""}</div></div></article>`;
+}
+
+function render(){
+ document.body.className=tab;
+ const T=TABS[tab];document.getElementById("h1").textContent=T.title;document.title=T.title;
+ const all=data.events.filter(live);
+ const evs=all.filter(e=>catOf(e)===tab);
+ const dated=evs.filter(e=>e.start).sort((a,b)=>pd(a.start)-pd(b.start));
+ const rec=evs.filter(e=>!e.start);
+ document.getElementById("chips").innerHTML=T.kinds.filter(([k])=>["all","week","new"].includes(k)||evs.some(e=>e.type===k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===(filter[tab]||"all")}">${l}</button>`).join("");
+ // next up + stats
+ const nx=dated.find(e=>pd(e.start)>=today&&e.type!=="promo");
+ const wk=dated.filter(e=>pd(e.start)>=today&&pd(e.start)<=days(7)).length;
+ let top="";
+ if(nx){const s=pd(nx.start),d=Math.round((s-today)/864e5);
+  top=`<div class="hero">${pic(nx)}<div class="txt"><small>Next up · ${d===0?"today":d===1?"tomorrow":"in "+d+" days"}</small><h2>${esc(nx.title)}</h2><div class="meta">${fmt(s,{weekday:"long",day:"numeric",month:"long"})}${nx.time?" · "+esc(nx.time):""}<br>${esc(nx.venue)}</div><a class="btn" href="${esc(safeUrl(nx.url))}" target="_blank" rel="noopener">Details & tickets</a></div></div>`}
+ top+=`<div class="stats"><div><b>${wk}</b>this week</div><div><b>${evs.filter(isNew).length}</b>new</div><div><b>${evs.length}</b>upcoming</div></div>`;
+ document.getElementById("top").innerHTML=top;
+ // grid by month
+ const shown=dated.filter(pass);const groups=[];
+ for(const e of shown){const s=pd(e.start);const m=s<today?"Happening now":fmt(s,{month:"long",year:"numeric"});if(!groups.length||groups.at(-1)[0]!==m)groups.push([m,[]]);groups.at(-1)[1].push(e)}
+ const r=rec.filter(pass);if(r.length)groups.push(["Recurring",r]);
+ document.getElementById("list").innerHTML=groups.map(([m,l])=>`<h2 class="month">${m}</h2><div class="grid">${l.map(card).join("")}</div>`).join("")||`<p class="empty">Nothing in this view yet. Check back after tomorrow morning's refresh.</p>`;
+ // news + sources
+ const nw=(data.news||[]).filter(n=>(n.cat||"tech")===tab);
+ document.getElementById("newsbox").hidden=!nw.length;
+ document.getElementById("news").innerHTML=nw.map(n=>`<a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener">${esc(n.title)}<span>${n.open?'<b style="color:var(--hot)">Registration open</b> · ':n.kind==="competition"?"Competition · ":""}${esc(n.date)}${n.source?" · "+esc(n.source):""}</span></a>`).join("");
+ document.getElementById("watchnote").textContent=T.note;
+ document.getElementById("watch").innerHTML=(data.watch||[]).filter(w=>(w.cat||"tech")===tab).map(w=>`<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener"><b>${esc(w.name)}</b><span>${esc(w.note)}</span></a>`).join("");
+ // broken pictures fall back to the artwork underneath
+ document.querySelectorAll(".pic img").forEach(i=>{i.onerror=()=>i.remove();if(i.complete&&!i.naturalWidth)i.remove()});
+}
+
+function route(){tab="tech";render()}
+document.getElementById("chips").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;filter[tab]=b.dataset.k;try{localStorage.setItem("hcm-filters",JSON.stringify(filter))}catch(e){}render()});
+
+fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{data=j;const u=pd(j.updated);document.getElementById("upd").textContent="Ho Chi Minh City · updated "+(u?fmt(u,{day:"numeric",month:"short",year:"numeric"}):"");route()}).catch(()=>{document.getElementById("upd").textContent="Couldn't load the event list. If you opened this file directly, run: python -m http.server 8000 --directory docs"});
+}
+</script>
+</body>
+</html>

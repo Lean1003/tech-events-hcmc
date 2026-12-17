@@ -1,0 +1,640 @@
+#!/usr/bin/env python3
+"""Weekly HCMC events updater: tech, games/esports/cosplay and general events.
+
+Collects upcoming events in Ho Chi Minh City from public event pages
+(Meetup, Luma, allevents, Eventbrite, dev.events, festdiary, GDG chapters,
+VNGGames tournaments), sorts them into three pages (Tech / Games & cosplay / General),
+grabs a picture for each, adds related news headlines from Google News,
+writes docs/events.json and optionally sends the new ones to Telegram.
+
+Runs on GitHub Actions or your own PC for free. No Claude or paid API needed.
+"""
+import json, os, re, sys, time, unicodedata, datetime as dt
+from email.utils import parsedate_to_datetime
+from urllib.parse import quote_plus, urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(ROOT, "docs", "events.json")
+TZ = dt.timezone(dt.timedelta(hours=7))  # Asia/Ho_Chi_Minh
+TODAY = dt.datetime.now(TZ).date()
+HORIZON = TODAY + dt.timedelta(days=200)
+GENERAL_HORIZON = TODAY + dt.timedelta(days=90)  # general events: next 3 months only
+# A normal browser identity: some sites (allevents) refuse plain scripts.
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "Accept-Language": "en-US,en;q=0.9,vi;q=0.8"}
+
+# ---------------------------------------------------------------- sources --
+# Add or remove lines freely. A source that fails is skipped; the rest run.
+
+# Pages that only list HCMC events (events naming another city are dropped).
+HCMC_PAGES = [
+    "https://www.meetup.com/find/vn--thanh-pho-ho-chi-minh/?categoryId=546",
+    "https://www.meetup.com/find/?location=vn--thanh-pho-ho-chi-minh&source=EVENTS&keywords=tech",
+    "https://www.meetup.com/find/?location=vn--thanh-pho-ho-chi-minh&source=EVENTS&keywords=AI",
+    "https://www.meetup.com/find/?location=vn--thanh-pho-ho-chi-minh&source=EVENTS&keywords=gaming",
+    "https://www.meetup.com/find/?location=vn--thanh-pho-ho-chi-minh&source=EVENTS&keywords=anime",
+    "https://www.meetup.com/find/vn--thanh-pho-ho-chi-minh/",
+    "https://luma.com/ho-chi-minh-city",
+    "https://www.eventbrite.com/d/vietnam--ho-chi-minh-city/technology--events/",
+    "https://www.eventbrite.com/d/vietnam--ho-chi-minh-city/gaming/",
+    "https://www.eventbrite.com/d/vietnam--ho-chi-minh-city/cosplay/",
+]
+# allevents.in category pages for HCMC (they use their own card layout).
+ALLEVENTS_PAGES = [
+    "https://allevents.in/ho-chi-minh-city/technology",
+    "https://allevents.in/ho-chi-minh-city/business",
+    "https://allevents.in/ho-chi-minh-city/gaming",
+    "https://allevents.in/ho-chi-minh-city/anime",
+    # general events
+    "https://allevents.in/ho-chi-minh-city/all",
+    "https://allevents.in/ho-chi-minh-city/music",
+    "https://allevents.in/ho-chi-minh-city/festivals",
+    "https://allevents.in/ho-chi-minh-city/art",
+    "https://allevents.in/ho-chi-minh-city/food-drinks",
+    "https://allevents.in/ho-chi-minh-city/workshops",
+    "https://allevents.in/ho-chi-minh-city/sports",
+    "https://allevents.in/ho-chi-minh-city/parties",
+]
+# Pages that mix in other cities or online events: only HCMC venues are kept.
+MIXED_PAGES = [
+    "https://dev.events/meetups/AS/VN/Ho_Chi_Minh_City/tech",
+    "https://dev.events/AS/VN/Ho_Chi_Minh_City/tech",
+    "https://festdiary.com/vi/vietnam/",
+]
+# Google Developer Groups chapters (DevFest, Build with AI, I/O Extended...).
+GDG_CHAPTERS = [
+    "https://gdg.community.dev/gdg-ho-chi-minh-city/",
+    "https://gdg.community.dev/gdg-cloud-hcmc/",
+    "https://gdg.community.dev/gdg-on-campus-fpt-university-ho-chi-minh-city-vietnam/",
+    "https://gdg.community.dev/gdg-on-campus-vnu-hcm-university-of-science-ho-chi-minh-city-vietnam/",
+    "https://gdg.community.dev/gdg-on-campus-ho-chi-minh-city-university-of-technology-vnuhcm-ho-chi-minh-city/",
+]
+# VNGGames community: Valorant, League, TFT, Tốc Chiến tournaments & offline events.
+VNG_PAGES = [
+    "https://community.vnggames.com/",
+    "https://community.vnggames.com/game/tournament/val.html",
+    "https://community.vnggames.com/game/tournament/lol.html",
+    "https://community.vnggames.com/game/tournament/tft.html",
+]
+# Google News searches: launches, tech fairs and deals, plus esports/cosplay news.
+# (search, page): page None = decide from the headline's words.
+NEWS_QUERIES = [
+    ("sự kiện công nghệ TP.HCM", None),
+    ("ra mắt sản phẩm công nghệ TP.HCM", None),
+    ("khuyến mãi điện thoại laptop TP.HCM", None),
+    ("giải đấu Valorant Liên Minh TP.HCM", None),
+    ("lễ hội cosplay anime TP.HCM", None),
+    ("lễ hội sự kiện cuối tuần TP.HCM", "general"),
+    ("cuộc thi lập trình 2027", "tech"),
+    ("hackathon Việt Nam", "tech"),
+    ("Olympic Tin học sinh viên ICPC", "tech"),
+]
+EVENT_WORDS_RE = re.compile(r"lễ hội|sự kiện|festival|concert|hòa nhạc|liveshow|triển lãm|hội chợ|"
+                            r"countdown|bắn pháo hoa|phố đi bộ|chợ phiên|giải chạy|marathon", re.I)
+
+# ------------------------------------------------------------ word lists --
+HCMC_RE = re.compile(r"h[oồ]\s*ch[ií]\s*minh|\bhcm|tp\.?\s*hcm|s[aà]i\s*g[oò]n|th[uủ]\s*đ[uứ]c|thu duc|"
+                     r"quận\s*\d|district\s*\d|sky expo|secc|phú thọ|bình thạnh|tân bình|gò vấp|phú nhuận", re.I)
+OTHER_CITY_RE = re.compile(r"h[aà]\s*n[oộ]i|\bhanoi|đ[aà]\s*n[aẵ]ng|da nang|h[aả]i ph[oò]ng|c[aầ]n th[oơ]|"
+                           r"nha trang|hu[eế]\b|đà lạt|da lat|vũng tàu|singapore|bangkok|kuala lumpur|"
+                           r"jakarta|manila|tokyo|seoul|london|berlin", re.I)
+TECH_RE = re.compile(
+    r"\b(ai|a\.i\.|tech|dev|devs|developers?|code|coding|coder|software|engineer\w*|data|cloud|aws|azure|"
+    r"gcp|google|startups?|founders?|product (manager|management|people)|hackathon|hack|web3|blockchain|crypto|defi|ux|ui|"
+    r"ux designers?|ui designers?|scrum|agile|python|javascript|js|react|java|golang|rust|devops|security|cyber|"
+    r"robot\w*|iot|saas|fintech|ecommerce|shopify|digital|llms?|gpt|claude (ai|code)|anthropic|openai|agents?|automation|"
+    r"no-code|nocode|maker|semiconductor|chip|innovation|machine learning|ml|vibe|devfest|gdg|gdgoc|"
+    r"wtm|io extended|electronics|smartphone|laptop|gadget|ict|edtech|edutech|fintech|proptech|e-?sports)\b|công nghệ|lập trình|khởi nghiệp|"
+    r"chuyển đổi số|dữ liệu|trí tuệ nhân tạo|phần mềm|kỹ thuật số|đổi mới sáng tạo|"
+    r"cuộc thi lập trình|thi lập trình|olympic tin học|tin học trẻ|icpc|capture the flag|\bctf\b|"
+    r"competitive programming|code ?war|coding (challenge|contest|battle|competition)", re.I)
+GAME_RE = re.compile(
+    r"valorant|\bvct\b|league of legends|liên minh|\blmht\b|\blol\b|\btft\b|đấu trường chân lý|"
+    r"tốc chiến|wild rift|liên quân|arena of valor|\baov\b|pubg|free fire|mobile legends|\bmlbb\b|"
+    r"dota|counter[- ]?strike|\bcs2\b|genshin|honkai|star rail|pokemon|pokémon|yu-?gi-?oh|\btcg\b|"
+    r"e-?sports?|thể thao điện tử|game thủ|gamers?|gaming|video ?games?|\bgame\b|playleague|"
+    r"watch party|cosplay|anime|manga|otaku|wibu|comic|vtuber|j-?pop|fandom|hobby|gundam|figure|"
+    r"japan.{0,20}(expo|festival|style)|lễ hội nhật|nhật bản.{0,15}lễ hội|playstation|nintendo|xbox|"
+    r"steam|arcade|retro game|fighting game|tekken|street fighter", re.I)
+# Words strong enough to trust even when they only appear in an event's description.
+STRONG_GAME_RE = re.compile(r"valorant|league of legends|liên minh huyền thoại|\blmht\b|đấu trường chân lý|"
+                            r"tốc chiến|liên quân|e-?sports|thể thao điện tử|cosplay|anime|manga|otaku|vtuber", re.I)
+STRONG_TECH_RE = re.compile(r"\b(developers?|software|programming|coding|hackathon|machine learning|"
+                            r"artificial intelligence|data science|cloud computing|blockchain|web3|startups?|"
+                            r"ai|ict|robotics?|smart (city|factory|tech)|semiconductor|telecom\w*|edu ?tech|"
+                            r"fintech|cyber ?security|devfest|gdg|icpc|ctf|olympiad)\b|lập trình|olympic tin học|trí tuệ nhân tạo|"
+                            r"chuyển đổi số|viễn thông|khởi nghiệp|bán dẫn", re.I)
+NOT_GAME_RE = re.compile(r"board ?games?|boardgame|mahjong|chess|cờ vua|bida|billiard|pickle ?ball|"
+                         r"badminton|cầu lông|bóng đá|football|golf", re.I)
+TECH_KINDS = [
+    ("competition", r"hackathon|challenge|contest|competition|olympiad|olympic|icpc|\bctf\b|"
+                    r"capture the flag|cuộc thi|thi lập trình|code ?war|coding battle|game jam|"
+                    r"datathon|ideathon|cup\b|championship|giải thưởng|tranh tài"),
+    ("promo", r"sale|khuyến mãi|khuyen mai|ưu đãi|deal|giảm giá|ra mắt|launch|mega|shopping"),
+    ("workshop", r"workshop|hands-on|codelab|bootcamp|thực hành|study jam|masterclass|"
+                 r"training|khóa học|khoá học|course"),
+    ("conference", r"summit|conference|devfest|expo|triển lãm|hội nghị|hội thảo|forum|festival|"
+                   r"day 20\d\d|extended|build with ai"),
+]
+GAME_KINDS = [
+    ("cosplay", r"cosplay|anime|manga|otaku|wibu|comic|vtuber|j-?pop|fandom|hobby|gundam|japan|nhật"),
+    ("esports", r"giải đấu|tournament|cup|league|championship|vô địch|chung kết|finals?|vct|vcs|"
+                r"showmatch|watch party|đại chiến|thi đấu|qualifier"),
+]
+GENERAL_KINDS = [
+    ("music", r"concert|live ?show|liveshow|live music|\blive\b|session|house night|techno|showcase|"
+              r"fan ?meeting|fanmeet|hip ?hop|r&b|rave|hòa nhạc|nhạc|music|dj\b|band|acoustic|jazz|"
+              r"rap|edm|tour|show diễn|orchestra|giao hưởng|recital|piano|opera"),
+    ("festival", r"festival|lễ hội|fest\b|countdown|tết|noel|christmas|giáng sinh|new year|năm mới|"
+                 r"carnival|hội chợ|fair|market|chợ|bazaar|expo|triển lãm quốc tế"),
+    ("arts", r"exhibition|triển lãm|art|nghệ thuật|gallery|theatre|theater|kịch|ballet|dance|múa|"
+             r"film|phim|cinema|museum|bảo tàng|photography|nhiếp ảnh|poetry|comedy|hài|stand-?up"),
+    ("food", r"food|ẩm thực|wine|rượu vang|beer|bia|cocktail|dinner|brunch|buffet|tasting|coffee|cà phê|"
+             r"bbq|cooking|nấu ăn|bakery"),
+    ("sports", r"adventure|trip\b|trekking|discover|road ?trip|outdoor|run\b|running|marathon|giải chạy|yoga|pickle ?ball|badminton|cầu lông|football|bóng đá|"
+               r"fitness|gym|cycling|đạp xe|swim|bơi|tennis|golf|hiking|trekking|camping|boxing|"
+               r"martial|võ|fencing|climbing|race"),
+    ("social", r"meetup|exchange|language|networking|club|speed dating|board ?games?|boardgame|"
+               r"mahjong|chess|book|social|friends|hangout|party|tiệc|mingle|community"),
+    ("learning", r"workshop|bootcamp|class|course|khóa học|khoá học|talk|seminar|hội thảo|lớp|học|training|"
+                 r"masterclass|webinar|tọa đàm"),
+]
+GENERIC_IMG = re.compile(r"/fallbacks?/|og-image\.jpg$|default|placeholder|logo", re.I)
+
+
+# --------------------------------------------------------------- helpers --
+def get(url):
+    try:
+        r = requests.get(url, headers=UA, timeout=25)
+        r.raise_for_status()
+        if "charset" not in r.headers.get("content-type", "").lower():
+            r.encoding = "utf-8"   # festdiary etc. send no charset
+        return r.text
+    except Exception as e:  # one bad source must never stop the run
+        print(f"  ! {url}: {str(e)[:120]}", file=sys.stderr)
+        return ""
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def to_date(v):
+    if not v:
+        return None
+    try:
+        d = dt.datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+        return (d.astimezone(TZ) if d.tzinfo else d).date()
+    except ValueError:
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})", str(v))
+        return dt.date(*map(int, m.groups())) if m else None
+
+
+def to_time(v):
+    try:
+        d = dt.datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+        if d.tzinfo:
+            d = d.astimezone(TZ)
+        return "" if (d.hour, d.minute) == (0, 0) else d.strftime("%H:%M")
+    except (ValueError, TypeError):
+        return ""
+
+
+def walk(node):
+    """Yield every dict inside a JSON-LD blob."""
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from walk(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from walk(v)
+
+
+def place_text(loc):
+    if isinstance(loc, list):
+        return " ".join(place_text(l) for l in loc)
+    if isinstance(loc, str):
+        return loc
+    if not isinstance(loc, dict):
+        return ""
+    parts = [loc.get("name", "")]
+    a = loc.get("address")
+    if isinstance(a, dict):
+        parts += [a.get("streetAddress", ""), a.get("addressLocality", ""), a.get("addressRegion", "")]
+    elif isinstance(a, str):
+        parts.append(a)
+    if loc.get("@type") == "VirtualLocation":
+        parts.append("Online")
+    return ", ".join(p for p in parts if p)
+
+
+def pick_image(img, base):
+    """First usable picture URL from a JSON-LD image field."""
+    if isinstance(img, list):
+        for i in img:
+            u = pick_image(i, base)
+            if u:
+                return u
+        return ""
+    if isinstance(img, dict):
+        img = img.get("url") or img.get("contentUrl") or ""
+    if not isinstance(img, str) or not img.strip():
+        return ""
+    u = urljoin(base, img.strip())
+    if not u.startswith("http") or GENERIC_IMG.search(u):
+        return ""
+    return u
+
+
+def classify(title, blurb="", online=False, force=None, strict=False, allow_general=True):
+    """Return (category, kind), or (None, None) if the event isn't tech or games.
+    Titles decide; a description only counts when it has a strong keyword.
+    strict=True (general festival calendars): tech needs a strong word in the title.
+    Anything that is neither tech nor games becomes 'general' (unless allow_general=False)."""
+    if force == "tech":
+        cat = "tech"
+    elif force == "games":
+        cat = "games"
+    elif NOT_GAME_RE.search(title) and not STRONG_GAME_RE.search(title):
+        cat = "tech" if STRONG_TECH_RE.search(title) else None
+    elif GAME_RE.search(title) or STRONG_GAME_RE.search(blurb):
+        cat = "games"
+    elif STRONG_TECH_RE.search(title) or (not strict and (TECH_RE.search(title) or STRONG_TECH_RE.search(blurb))):
+        cat = "tech"
+    else:
+        cat = None
+    if not cat:
+        if not allow_general:
+            return None, None
+        for k, pat in GENERAL_KINDS:
+            if re.search(pat, title, re.I):
+                return "general", k
+        return "general", "other"
+    if cat == "games":
+        for k, pat in GAME_KINDS:
+            if re.search(pat, title, re.I):
+                return cat, k
+        return cat, "gaming"
+    if online:
+        return cat, "online"
+    for k, pat in TECH_KINDS:
+        if re.search(pat, title, re.I):
+            return cat, k
+    return cat, "meetup"
+
+
+def source_name(url):
+    return re.sub(r"^(www|community)\.", "", urlparse(url).netloc)
+
+
+def city_ok(venue, assume_hcmc):
+    if HCMC_RE.search(venue):
+        return True
+    return assume_hcmc and not OTHER_CITY_RE.search(venue)
+
+
+def tidy_venue(v):
+    """'GEEK Hub, GEEK Hub, Ho Chi Minh City, , Ho Chi Minh City' -> 'GEEK Hub, Ho Chi Minh City'."""
+    out, seen = [], set()
+    for part in re.split(r"\s*,\s*", v or ""):
+        k = norm(part)
+        if k and k not in seen and not any(k in s_ for s_ in seen):
+            seen.add(k)
+            out.append(part.strip())
+    return ", ".join(out)
+
+
+def make(title, start, end, time_, venue, url, image, cat, kind, source):
+    venue = tidy_venue(venue)
+    e = {"id": norm(title)[:60] + "-" + start.isoformat(),
+         "title": re.sub(r"\s+", " ", title).strip()[:160],
+         "start": start.isoformat()}
+    if end and end > start:
+        e["end"] = end.isoformat()
+    e.update({"time": time_, "venue": venue[:120] or "Ho Chi Minh City", "cat": cat, "type": kind,
+              "url": url, "source": source})
+    if image:
+        e["image"] = image
+    return e
+
+
+# --------------------------------------------------------------- parsers --
+def events_from_html(html, page_url, assume_hcmc, force=None, strict=False):
+    """Events from schema.org JSON-LD (Meetup, Luma, Eventbrite, dev.events, festdiary, GDG)."""
+    out = []
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup.find_all("script", type="application/ld+json"):
+        try:
+            blob = json.loads(tag.string or tag.get_text() or "null")
+        except (json.JSONDecodeError, TypeError):
+            continue
+        for d in walk(blob):
+            t = d.get("@type")
+            types = t if isinstance(t, list) else [t]
+            if not any(isinstance(x, str) and x.endswith("Event") for x in types):
+                continue
+            title = (d.get("name") or "").strip()
+            start = to_date(d.get("startDate"))
+            if not title or not start:
+                continue
+            venue = place_text(d.get("location")).strip(", ")
+            mode = str(d.get("eventAttendanceMode", ""))
+            online = ("Online" in mode and "Mixed" not in mode) or venue == "Online"
+            if online:
+                if not assume_hcmc:
+                    continue
+                venue = "Online"
+            elif not city_ok(venue, assume_hcmc):
+                continue
+            cat, kind = classify(title, str(d.get("description") or "")[:600], online, force, strict)
+            if not cat or (cat == "general" and online):
+                continue
+            url = d.get("url") or page_url
+            if isinstance(url, list):
+                url = url[0]
+            out.append(make(title, start, to_date(d.get("endDate")), to_time(d.get("startDate")),
+                            venue, urljoin(page_url, str(url)), pick_image(d.get("image"), page_url),
+                            cat, kind, source_name(page_url)))
+    return out
+
+
+def allevents(html, page_url):
+    """allevents.in event cards."""
+    out = []
+    soup = BeautifulSoup(html, "html.parser")
+    for li in soup.select("li.event-card"):
+        # the heading keeps Vietnamese accents; data-name sometimes loses them
+        h = li.select_one(".title h3") or li.select_one(".title a") or li.select_one("h3")
+        title = (h.get_text(" ", strip=True) if h else "") or (li.get("data-name") or "")
+        title = re.sub(r"\s+", " ", title).strip()
+        url = li.get("data-link") or ""
+        dtxt = li.select_one(".date")
+        dtxt = re.sub(r"\s+", " ", dtxt.get_text(" ", strip=True)) if dtxt else ""
+        m = re.search(r"(\d{1,2}) (\w{3}),? (\d{4})(?: - (\d{1,2}:\d{2} [AP]M))?", dtxt)
+        if not (title and url and m):
+            continue
+        try:
+            start = dt.datetime.strptime(f"{m[1]} {m[2]} {m[3]}", "%d %b %Y").date()
+        except ValueError:
+            continue
+        tm = dt.datetime.strptime(m[4], "%I:%M %p").strftime("%H:%M") if m[4] else ""
+        loc = li.select_one(".location")
+        venue = loc.get_text(" ", strip=True) if loc else ""
+        if venue and not city_ok(venue, True):
+            continue
+        cat, kind = classify(title)
+        if not cat:
+            continue
+        img = ""
+        banner = li.select_one("[style*='url(']")
+        if banner:
+            mm = re.search(r"url\(([^)]+)\)", banner["style"])
+            if mm:
+                img = mm[1].strip("'\" ").replace(".avif", ".webp")
+        out.append(make(title, start, None, tm, venue, url, pick_image(img, page_url), cat, kind,
+                        "allevents.in"))
+    return out
+
+
+_VNG_CACHE = {}
+
+
+def _vng_title(url):
+    """Full post title from the tournament page (list pages cut titles short)."""
+    if url not in _VNG_CACHE:
+        h = get(url)
+        m = re.search(r'property=["\']og:title["\'][^>]*content=["\']([^"\']+)', h) or \
+            re.search(r"<title>([^<]+)</title>", h)
+        t = BeautifulSoup(m[1], "html.parser").get_text().strip() if m else ""
+        t = re.sub(r"^Cộng đồng VNGGames\s*:\s*", "", t)
+        _VNG_CACHE[url] = t[t.index("["):] if "[" in t else t
+    return _VNG_CACHE[url]
+
+
+def vnggames(html, page_url):
+    """VNGGames community: '[27/12/2026 | TP. HỒ CHÍ MINH] ... GIẢI ĐẤU ...' tournament posts."""
+    out = []
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=re.compile(r"/tournament/|/news/")):
+        href = urljoin("https://community.vnggames.com", a["href"])
+        text = a.get_text(" ", strip=True)
+        m = re.search(r"\[(\d{2})/(\d{2})/(\d{4})\s*\|\s*([^\]]+)\]\s*(.+)", text)
+        if not m or not HCMC_RE.search(m[4]):
+            continue
+        try:
+            start = dt.date(int(m[3]), int(m[2]), int(m[1]))
+        except ValueError:
+            continue
+        full = _vng_title(href)
+        if full:
+            mm = re.search(r"\]\s*(.+)", full)
+            m5 = mm[1] if mm else full
+        else:
+            m5 = m[5]
+        game = {"tft": "TFT", "val": "Valorant", "lol": "LMHT", "wr": "Tốc Chiến",
+                "pubgm": "PUBG Mobile"}.get((re.search(r"/(?:tournament|news)/(\w+)/", href) or [0, ""])[1], "")
+        title = re.sub(r"\s*(chính thức\s*)?(mở đăng ký\s*)", " ", m5, flags=re.I)
+        title = re.sub(r"\s+", " ", title).strip(" -–:").title()
+        if game and game.lower() not in title.lower():
+            title = f"{game}: {title}"
+        img = a.find("img")
+        img = (img.get("src") or img.get("data-src") or "") if img else ""
+        out.append(make(title, start, None, "", "TP. Hồ Chí Minh (see post)", href,
+                        pick_image(img, page_url), "games", "esports", "VNGGames"))
+    return out
+
+
+def dedupe(events):
+    """Same link listed twice (e.g. a cut-off title on one page): keep the longest title."""
+    best = {}
+    for e in events:
+        k = e["url"] if "vnggames" in e["url"] else e["id"]
+        if k not in best or len(e["title"]) > len(best[k]["title"]):
+            best[k] = e
+    return list(best.values())
+
+
+def gdg_events(chapter_url):
+    html = get(chapter_url)
+    if not html:
+        return []
+    found = events_from_html(html, chapter_url, True, "tech")
+    links = sorted(set(re.findall(r'href="(/events/details/[^"#?]+)"', html)))
+    for path in links[:12]:
+        url = urljoin("https://gdg.community.dev", path)
+        for e in events_from_html(get(url), url, True, "tech"):
+            e["url"], e["source"] = url, "GDG"
+            if re.search(r"devfest|build with ai|extended", e["title"], re.I):
+                e["type"] = "conference"
+            found.append(e)
+    return found
+
+
+def og_image(url):
+    html = get(url)
+    m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html)
+    return pick_image(m[1], url) if m else ""
+
+
+def news():
+    items, seen = [], set()
+    cutoff = TODAY - dt.timedelta(days=14)
+    for i, (q, page) in enumerate(NEWS_QUERIES):
+        if i:
+            time.sleep(8)  # Google News rate-limits quick bursts
+        rss = get(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=vi&gl=VN&ceid=VN:vi")
+        if not rss:
+            continue
+        for it in BeautifulSoup(rss, "xml").find_all("item")[:15]:
+            title = it.title.get_text(strip=True) if it.title else ""
+            link = it.link.get_text(strip=True) if it.link else ""
+            try:
+                day = parsedate_to_datetime(it.pubDate.get_text()).astimezone(TZ).date()
+            except Exception:
+                continue
+            key = norm(title)[:50]
+            if not title or day < cutoff or key in seen:
+                continue
+            if page == "general":
+                cat = "general" if EVENT_WORDS_RE.search(title) else None
+            elif page == "tech":  # competition searches: keep headlines about contests
+                cat = "tech" if re.search(TECH_KINDS[0][1], title, re.I) else None
+            else:
+                cat, _ = classify(title, allow_general=False)
+            if not cat:
+                continue
+            seen.add(key)
+            src = it.source.get_text(strip=True) if it.source else ""
+            item = {"title": title, "url": link, "date": day.isoformat(), "source": src, "cat": cat}
+            if cat == "tech" and re.search(TECH_KINDS[0][1], title, re.I):
+                item["kind"] = "competition"
+                if re.search(r"phát động|mở đăng ký|đăng ký|khởi động|ra mắt cuộc thi|registration|"
+                             r"apply now|call for|open for", title, re.I):
+                    item["open"] = True
+            items.append(item)
+    items.sort(key=lambda x: x["date"], reverse=True)
+    return items[:50]
+
+
+# ----------------------------------------------------------------- merge --
+def is_live(e):
+    if e.get("type") == "recurring" or not e.get("start"):
+        return True
+    return (to_date(e.get("end")) or to_date(e["start"])) >= TODAY
+
+
+def merge(old, fresh):
+    """Keep every still-running old event (incl. ones you added by hand),
+    add fresh ones not seen before, and fill in missing pictures.
+    Returns (events, new_events)."""
+    keep = [e for e in old if is_live(e)]
+    for e in keep:
+        e.setdefault("cat", "tech")
+    by_key = {(norm(e["title"])[:40], e.get("start", "")): e for e in keep}
+    new = []
+    for e in fresh:
+        s = to_date(e["start"])
+        limit = GENERAL_HORIZON if e.get("cat") == "general" else HORIZON
+        if not s or (to_date(e.get("end")) or s) < TODAY or s > limit:
+            continue
+        k = (norm(e["title"])[:40], e["start"])
+        if k in by_key:
+            old_e = by_key[k]
+            if e.get("image") and not old_e.get("image"):
+                old_e["image"] = e["image"]
+            continue
+        by_key[k] = e
+        e["added"] = TODAY.isoformat()
+        new.append(e)
+    allv = keep + new
+    allv.sort(key=lambda e: (e.get("start") or "9999", e["title"]))
+    return allv, new
+
+
+def telegram(new, total):
+    tok, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    if not (tok and chat):
+        return
+    # Runs daily: stay quiet on days with nothing new, except a Monday summary.
+    if not new and TODAY.weekday() != 0:
+        return
+    site = os.getenv("SITE_URL", "")
+    if new:
+        lines = [f"🗓 {len(new)} new HCMC event(s):"]
+        for cat, head in (("tech", "💻 Tech"), ("games", "🎮 Games & cosplay"), ("general", "🎉 General")):
+            part = sorted((e for e in new if e.get("cat") == cat),
+                          key=lambda e: e["type"] not in ("conference", "cosplay", "esports"))
+            if part:
+                lines.append(head)
+                cap = 8 if cat == "general" else 12
+                lines += [f"• {e['start'][5:]} — {e['title']}" for e in part[:cap]]
+                if len(part) > cap:
+                    lines.append(f"  …and {len(part) - cap} more")
+    else:
+        lines = [f"No new HCMC events this week ({total} upcoming)."]
+    soon = [e for e in new if to_date(e["start"]) <= TODAY + dt.timedelta(days=7)]
+    if soon:
+        lines.append("⚡ This week: " + "; ".join(e["title"] for e in soon[:5]))
+    if site:
+        lines.append(site)
+    try:
+        requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
+                      json={"chat_id": chat, "text": "\n".join(lines), "disable_web_page_preview": True},
+                      timeout=20).raise_for_status()
+    except Exception as e:
+        print(f"  ! telegram: {e}", file=sys.stderr)
+
+
+def main():
+    with open(DATA, encoding="utf-8") as f:
+        data = json.load(f)
+    fresh = []
+    for url in HCMC_PAGES:
+        print("·", url)
+        fresh += events_from_html(get(url), url, True)
+    for url in ALLEVENTS_PAGES:
+        print("·", url)
+        fresh += allevents(get(url), url)
+    for url in MIXED_PAGES:
+        print("·", url)
+        fresh += events_from_html(get(url), url, False, strict="festdiary" in url)
+    for url in VNG_PAGES:
+        print("·", url)
+        fresh += vnggames(get(url), url)
+    for url in GDG_CHAPTERS:
+        print("·", url)
+        fresh += gdg_events(url)
+    events, new = merge(data.get("events", []), dedupe(fresh))
+    # pictures for events that came without one (max 30 page loads per run)
+    missing = [e for e in events if not e.get("image") and e.get("url", "").startswith("http")
+               and not e.get("noimage")][:30]
+    for e in missing:
+        img = og_image(e["url"])
+        if img:
+            e["image"] = img
+        else:
+            e["noimage"] = True   # don't retry every week
+    data["events"] = events
+    n = news()
+    if n:
+        data["news"] = n
+    data["updated"] = TODAY.isoformat()
+    with open(DATA, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    c = lambda cat: sum(e.get("cat", "tech") == cat for e in events)
+    print(f"{len(fresh)} found, {len(new)} new, {c('tech')} tech + {c('games')} games/cosplay + "
+          f"{c('general')} general upcoming, "
+          f"{len(n)} headlines")
+    telegram(new, len(events))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCMC events</title>
+<meta name="claude:search" content="Start page for a self-updating Ho Chi Minh City events tracker. Three big cards lead to a tech events page, a games, esports and cosplay events page, and a general events page, each showing how many events are coming up and the next one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1110);--ink:light-dark(#10201c,#e8f0ed);--mut:light-dark(#5a6b66,#9db0aa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{max-width:1240px;margin:0 auto;padding:28px 18px 40px}
+h1{font:800 clamp(32px,6vw,50px)/1.05 "Inter Tight",sans-serif;margin:0}
+#upd{color:var(--mut);margin:6px 0 22px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.go{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(62vh,460px);border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;padding:24px}
+.go.tech{background:#00463c}.go.games{background:#1b1035}.go.general{background:#0a2540}
+.go img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.go::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.75))}
+.go>*{position:relative;z-index:1}
+.go h2{font:800 clamp(28px,4.5vw,42px)/1.05 "Inter Tight",sans-serif;margin:0}
+.go .n{font:800 64px/1 "Inter Tight",sans-serif}
+.tech .n{color:#e6f5c8}.games .n{color:#ffd84d}.general .n{color:#8fd3ff}
+.go p{margin:6px 0 0;color:#e3e9e7;font-size:15px}
+.go .cta{margin-top:14px;align-self:flex-start;background:#fff;color:#111;font-weight:600;padding:11px 18px;border-radius:10px}
+.go:focus-visible{outline:4px solid #ff6f59;outline-offset:3px}
+footer{color:var(--mut);font-size:13px;margin-top:22px}
+</style>
+<main>
+ <h1>HCMC events</h1>
+ <p id="upd">Loading…</p>
+ <div class="two">
+  <a class="go tech" href="tech.html" id="tech"><span class="n">–</span><h2>Tech events</h2><p class="nx">Meetups, conferences, hackathons, DevFest and tech deals</p><span class="cta">Open tech events →</span></a>
+  <a class="go games" href="games.html" id="games"><span class="n">–</span><h2>Games &amp; cosplay</h2><p class="nx">Valorant, League and TFT tournaments, anime and cosplay festivals</p><span class="cta">Open games &amp; cosplay →</span></a>
+  <a class="go general" href="general.html" id="general"><span class="n">–</span><h2>General events</h2><p class="nx">Concerts, festivals, exhibitions, food, sports and meetups</p><span class="cta">Open general events →</span></a>
+ </div>
+ <footer>Refreshed every morning. Always confirm dates and tickets on the organiser's page.</footer>
+</main>
+<script>
+{
+const pd=s=>{if(!s)return null;const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const n=new Date(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+const live=e=>!e.start||(pd(e.end)||pd(e.start))>=today;
+fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+ const u=pd(j.updated);document.getElementById("upd").textContent="Ho Chi Minh City · updated "+(u?u.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"");
+ for(const cat of ["tech","games","general"]){
+  const a=document.getElementById(cat);
+  const ev=j.events.filter(e=>(e.cat||"tech")===cat&&live(e));
+  a.querySelector(".n").textContent=ev.length;
+  const nx=ev.filter(e=>e.start&&pd(e.start)>=today&&e.type!=="promo").sort((x,y)=>pd(x.start)-pd(y.start))[0];
+  if(nx){const p=a.querySelector(".nx");p.textContent="Next: "+nx.title+" · "+pd(nx.start).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+   const img=(ev.find(e=>/^https?:\/\//.test(e.image||"")&&e===nx)||ev.find(e=>/^https?:\/\//.test(e.image||"")));
+   if(img){const i=document.createElement("img");i.src=img.image;i.alt="";i.referrerPolicy="no-referrer";i.onerror=()=>i.remove();a.prepend(i)}}
+ }
+}).catch(()=>{document.getElementById("upd").textContent="Couldn't load the event list. Run: python -m http.server 8000 --directory docs"});
+}
+</script>
+</body>
+</html>

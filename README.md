@@ -1,0 +1,50 @@
+# HCMC events: tech, games & cosplay, general (free, runs on GitHub)
+
+Every day at 6:17 (Vietnam time) GitHub runs `scrape.py`, which:
+
+- collects upcoming events in Ho Chi Minh City and sorts them into three pages:
+  - **Tech**: Meetup, Luma, allevents, Eventbrite, dev.events, festdiary and the GDG chapters (where **DevFest**, Build with AI and I/O Extended are posted)
+    - a **Competitions & hackathons** filter (hackathons, coding challenges, ICPC, Olympic Tin học, CTFs), plus nationwide news about coding competitions, with newly announced ones marked **Registration open**
+  - **Games & cosplay**: Valorant, League, TFT and Tốc Chiến tournaments from VNGGames, plus anime, cosplay and Japan festivals from festdiary, allevents, Meetup and Eventbrite
+  - **General**: everything else in the next 3 months, such as concerts, festivals, exhibitions, food, sports and social meetups (allevents, festdiary, Luma, Meetup)
+- has four pages: `index.html` (start page), `tech.html`, `games.html` and `general.html`
+- shows every event as a picture card (events with no picture get artwork instead)
+- adds launch, deal, esports and cosplay headlines from Google News
+- updates `docs/events.json` and your website
+- optionally messages you the new events on **Telegram**
+
+It costs nothing. Public GitHub repositories get Actions and Pages for free, and it doesn't use Claude.
+
+## Setup (about 10 minutes; easier on a computer)
+
+1. **Create a GitHub account** at github.com if you don't have one.
+2. **New repository:** click **+ → New repository**, name it `tech-events-hcmc`, choose **Public**, then **Create repository**.
+3. **Upload the files:** click **uploading an existing file** and drag in everything from this folder, *including the `.github` folder*. Then **Commit changes**.
+   - If `.github` won't upload (some browsers hide dot-folders), click **Add file → Create new file**, type `.github/workflows/update.yml` as the name, paste in the contents of that file and commit.
+4. **Turn on the website:** go to **Settings → Pages → Source: Deploy from a branch**, then choose branch `main` and folder `/docs` and **Save**. A minute later your site is at `https://YOUR-NAME.github.io/tech-events-hcmc/`.
+5. **Let the bot save updates:** go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions** and **Save**.
+6. **Test it now:** go to **Actions → Update HCMC tech events → Run workflow**. After about 2 minutes it should show a green tick.
+
+## Phone alerts on Telegram (optional)
+
+1. In Telegram, message **@BotFather**, send `/newbot` and follow the steps. It gives you a **token**.
+2. Send any message to your new bot, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` in a browser and copy the number after `"chat":{"id":`.
+3. In GitHub go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+   - `TELEGRAM_BOT_TOKEN` = the token
+   - `TELEGRAM_CHAT_ID` = the number
+
+You'll get a message whenever new events are found (and a short summary every Monday), like "🗓 3 new HCMC tech events: …".
+
+## Customising
+
+- **Add or remove sources:** edit the lists at the top of `scrape.py` (`HCMC_PAGES`, `ALLEVENTS_PAGES`, `MIXED_PAGES`, `GDG_CHAPTERS`, `VNG_PAGES`, `NEWS_QUERIES`).
+- **Add an event by hand:** edit `docs/events.json` and copy the shape of an existing entry. `"cat"` is `"tech"`, `"games"` or `"general"`, and `"image"` is an optional picture link. It stays until its date passes.
+- **Change the day or time:** edit the `cron` line in `.github/workflows/update.yml`. Times are in UTC (Vietnam is UTC+7): `17 23 * * *` is every day at 6:17 Vietnam time, `0 0 * * 1` is Mondays at 7:00.
+- **What goes on which page** is set by the word lists in `scrape.py`: `GAME_RE` (games & cosplay), `TECH_RE` (tech), and `NOT_GAME_RE` (board games, sports and similar, which go to General). Everything else in HCMC goes to General, sorted by `GENERAL_KINDS`. To show General events further ahead, change `GENERAL_HORIZON`.
+- **Run it on your PC:** `pip install requests beautifulsoup4 lxml`, then `python scrape.py`, then `python -m http.server 8000 --directory docs` and open http://localhost:8000.
+
+## Good to know
+
+- GitHub pauses scheduled workflows in repositories with no activity for 60 days. The bot commits every week (at least the "updated" date changes), so this shouldn't happen. If GitHub ever emails you about it, click the button in the email to turn the workflow back on.
+- Websites change their layouts. If a source stops returning events, the others keep working, and the run log under **Actions** shows which one failed.
+- For DevFest specifically, also click **Join** on the GDG Ho Chi Minh City and GDG Cloud HCMC pages at gdg.community.dev. Members get an email when a new event is posted.
