@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "id": "vibrant-hcmc-shopping-season",
@@ -151,280 +151,6 @@
    "trust_why": "listed on festdiary.com"
   },
   {
-   "id": "ballet-the-nutcracker-kep-hat-de-2026-12-22",
-   "title": "BALLET: THE NUTCRACKER - KẸP HẠT DẺ",
-   "start": "2026-12-22",
-   "time": "20:00",
-   "venue": "Nhà hát Hòa Bình",
-   "cat": "general",
-   "type": "arts",
-   "url": "https://allevents.in/ho-chi-minh-city/ballet-the-nutcracker-kẸp-hẠt-dẺ/200031157100138",
-   "source": "allevents.in",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jMmZkZDY1NTkxMjEyMTAzYTVhMTIwMzZkZmRmOTJlYjlkZDEyMzljMmQ2YjZlMjNiNDUwZGUwMWE5OGM3YWRmLXJpbWctdzEyMDAtaDYyOC1kYzA4MTgzOC1nbWlyP3Y9MTc5NTgzNjc1Nw.webp",
-   "added": "2026-12-17",
-   "seen_on": [
-    "allevents.in"
-   ],
-   "trust": "low",
-   "trust_why": "copied listing (allevents.in)"
-  },
-  {
-   "id": "d10-culture-and-language-exchange-2026-12-22",
-   "title": "D10 - Culture and Language Exchange",
-   "start": "2026-12-22",
-   "time": "18:30",
-   "venue": "Coffee Talk English - 367 CMT8, 367 Cách Mạng Tháng Tám, Phường 12, Quận 10, Hồ Chí Minh 700000, Ho Chi Minh City",
-   "cat": "general",
-   "type": "social",
-   "url": "https://www.meetup.com/ho-chi-minh-city-language-culture-meetup/events/317847789/",
-   "source": "meetup.com",
-   "orgs": [
-    "Saigon Language & Culture Meetup"
-   ],
-   "seen_on": [
-    "meetup.com"
-   ],
-   "added": "2026-12-21",
-   "image": "https://secure.meetupstatic.com/photos/event/5/5/1/1/600_532161777.jpeg",
-   "trust": "medium",
-   "trust_why": "listed on meetup.com, organizer named"
-  },
-  {
-   "id": "floral-soar-trien-lam-workshop-hoa-bon-mua-2026-12-22",
-   "title": "FLORAL SOAR — TRIỂN LÃM & WORKSHOP HOA BỐN MÙA 🌸",
-   "start": "2026-12-22",
-   "time": "00:00",
-   "venue": "Hoa Sen University",
-   "cat": "general",
-   "type": "arts",
-   "url": "https://allevents.in/ho-chi-minh-city/floral-soar-triỂn-lÃm-and-workshop-hoa-bỐn-mÙa/200031156169901",
-   "source": "allevents.in",
-   "seen_on": [
-    "allevents.in"
-   ],
-   "added": "2026-12-17",
-   "image": "https://cdn-az.allevents.in/events3/banners/a631fd6fbdd6ee509f919ffe70e3b087d08fd30b98d4fad078e6fba04d21db37-rimg-w960-h365-dce8c8a8-gmir?v=1795826821",
-   "trust": "low",
-   "trust_why": "copied listing (allevents.in)"
-  },
-  {
-   "id": "gala-tuoi-tre-uit-2026-ton-vinh-sinh-vien-can-bo-tre-tieu-bi-2026-12-22",
-   "title": "Gala Tuổi trẻ UIT 2026 tôn vinh sinh viên, cán bộ trẻ tiêu biểu",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "UIT",
-   "cat": "general",
-   "type": "ceremony",
-   "url": "https://www.uit.edu.vn/bai-viet/gala-tuoi-tre-uit-2026-ton-vinh-sinh-vien-can-bo-tre-tieu-bieu",
-   "source": "UIT",
-   "campus": "UIT",
-   "orgs": [
-    "UIT"
-   ],
-   "seen_on": [
-    "UIT"
-   ],
-   "added": "2026-12-19",
-   "image": "https://www.uit.edu.vn/media/20ee5595f205196a_00_3dc741ed_0fd9519d7e.jpg",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "kham-pha-co-hoi-nghe-nghiep-trong-he-sinh-thai-y-te-cung-hiu-2026-12-22",
-   "title": "Khám phá cơ hội nghề nghiệp trong hệ sinh thái Y tế cùng HIU",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "HIU (Hồng Bàng)",
-   "cat": "general",
-   "type": "other",
-   "url": "https://hiu.vn/tin-tuc/kham-pha-co-hoi-nghe-nghiep-trong-he-sinh-thai-y-te-cung-hiu/",
-   "source": "HIU (Hồng Bàng)",
-   "image": "https://hiu.vn/wp-content/uploads/2026/12/image-33.jpeg",
-   "campus": "HIU (Hồng Bàng)",
-   "orgs": [
-    "HIU (Hồng Bàng)"
-   ],
-   "seen_on": [
-    "HIU (Hồng Bàng)"
-   ],
-   "added": "2026-12-19",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "mo-rong-goc-nhin-ve-nganh-ban-dan-tu-mot-buoi-gap-go-hoc-thu-2026-12-22",
-   "title": "Mở rộng góc nhìn về ngành Bán dẫn từ một buổi gặp gỡ học thuật",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "UIT",
-   "cat": "tech",
-   "type": "meetup",
-   "url": "https://www.uit.edu.vn/bai-viet/mo-rong-goc-nhin-ve-nganh-ban-dan-tu-mot-buoi-gap-go-hoc-thuat",
-   "source": "UIT",
-   "campus": "UIT",
-   "orgs": [
-    "UIT"
-   ],
-   "seen_on": [
-    "UIT"
-   ],
-   "added": "2026-12-19",
-   "image": "https://www.uit.edu.vn/media/936889349_1142939335251222_3708382718279541711_n_5bd7817e98.jpg",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "saigon-lunch-meetup-with-long-phan-2026-12-22",
-   "title": "Saigon Lunch Meetup with Long Phan",
-   "start": "2026-12-22",
-   "time": "12:00",
-   "venue": "Quán Bụi Bistro, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "social",
-   "url": "https://luma.com/zyg56qr3",
-   "source": "luma.com",
-   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/sv/c14ea5cc-0118-46a0-aaba-7d405125c7b4",
-   "orgs": [
-    "Lam Tran"
-   ],
-   "seen_on": [
-    "luma.com"
-   ],
-   "added": "2026-12-22",
-   "trust": "medium",
-   "trust_why": "listed on luma.com, organizer named"
-  },
-  {
-   "id": "saigon-friends-badminton-community-2026-12-22",
-   "title": "Saigon friends badminton community",
-   "start": "2026-12-22",
-   "time": "03:00",
-   "venue": "Sân Cầu lông & Pickleball Thủ Thiêm BPC, 26 An Tư Công Chúa, Bình Khánh, An Khánh, Hồ Chí Minh, Ho Chi Minh City",
-   "cat": "general",
-   "type": "sports",
-   "url": "https://www.meetup.com/ho-chi-minh-city-badminton-meetup-group/events/317840326/",
-   "source": "meetup.com",
-   "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/a/7/9/5/600_537402901.jpeg",
-   "orgs": [
-    "Saigon Friends Badminton Community"
-   ],
-   "seen_on": [
-    "meetup.com"
-   ],
-   "trust": "medium",
-   "trust_why": "listed on meetup.com, organizer named"
-  },
-  {
-   "id": "thong-bao-thong-bao-thay-oi-gio-thi-lich-mon-tieng-anh-thuc--2026-12-22",
-   "title": "Thông báo Thông báo thay đổi giờ thi lịch môn Tiếng Anh thực hành nghe – nói 1 (1760013) sáng ngày 21 và 22/12/2026 – HK1 (2026-2027) 18/12/2026",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "HUFLIT",
-   "cat": "general",
-   "type": "other",
-   "url": "https://huflit.edu.vn/vi/tin-tuc/thong-bao-thay-doi-gio-thi-lich-mon-tieng-anh-thuc-hanh-nghe-noi-1-1760013-sang-ngay-21-va-22-12-2026-hk1-2026-2027/",
-   "source": "HUFLIT",
-   "campus": "HUFLIT",
-   "orgs": [
-    "HUFLIT"
-   ],
-   "seen_on": [
-    "HUFLIT"
-   ],
-   "added": "2026-12-19",
-   "noimage": true,
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "uit-trien-khai-ot-kham-suc-khoe-bo-sung-nam-2026-cho-sinh-vi-2026-12-22",
-   "title": "UIT triển khai đợt khám sức khỏe bổ sung năm 2026 cho sinh viên",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "UIT",
-   "cat": "general",
-   "type": "other",
-   "url": "https://www.uit.edu.vn/bai-viet/uit-trien-khai-dot-kham-suc-khoe-bo-sung-nam-2026-cho-sinh-vien",
-   "source": "UIT",
-   "campus": "UIT",
-   "orgs": [
-    "UIT"
-   ],
-   "seen_on": [
-    "UIT"
-   ],
-   "added": "2026-12-19",
-   "image": "https://www.uit.edu.vn/media/2fe145e6da4885b8_00_ffddfbbf_269bcb01d1.jpg",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "vietnamese-lesson-language-exchange-2026-12-22",
-   "title": "Vietnamese Lesson & Language Exchange",
-   "start": "2026-12-22",
-   "time": "19:00",
-   "venue": "55/4B Phan Đăng Lưu, Cầu Kiệu, Hồ Chí Minh 550000, Vietnam, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "social",
-   "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317848020/",
-   "source": "meetup.com",
-   "added": "2026-12-17",
-   "image": "https://secure.meetupstatic.com/photos/event/1/e/3/0/600_536767728.jpeg",
-   "trust": "medium",
-   "trust_why": "listed on meetup.com, organizer named",
-   "orgs": [
-    "UniVini Social Club"
-   ],
-   "seen_on": [
-    "meetup.com"
-   ]
-  },
-  {
-   "id": "wetalk-08-2026-tai-uit-con-nha-nguoi-ta-con-con-thi-sao-2026-12-22",
-   "title": "WeTalk 08/2026 tại UIT: Con nhà người ta, còn con thì sao?",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "UIT",
-   "cat": "general",
-   "type": "learning",
-   "url": "https://www.uit.edu.vn/bai-viet/wetalk-08-2026-tai-uit-con-nha-nguoi-ta-con-con-thi-sao",
-   "source": "UIT",
-   "campus": "UIT",
-   "orgs": [
-    "UIT"
-   ],
-   "seen_on": [
-    "UIT"
-   ],
-   "added": "2026-12-19",
-   "image": "https://www.uit.edu.vn/media/54ecf7b26e86ace8_00_b502d63b_74b0060897.jpg",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
-   "id": "em-nhac-thanh-am-viet-nam-cua-clb-lossless-uit-ngay-22-12-2026-12-22",
-   "title": "Đêm nhạc Thanh âm Việt Nam của CLB LOSSLESS UIT ngày 22/12",
-   "start": "2026-12-22",
-   "time": "",
-   "venue": "UIT",
-   "cat": "general",
-   "type": "music",
-   "url": "https://www.uit.edu.vn/bai-viet/dem-nhac-thanh-am-viet-nam-cua-clb-lossless-uit-ngay-22-12",
-   "source": "UIT",
-   "campus": "UIT",
-   "orgs": [
-    "UIT"
-   ],
-   "seen_on": [
-    "UIT"
-   ],
-   "added": "2026-12-21",
-   "image": "https://www.uit.edu.vn/media/3da7ca87830097c2_00_caef5190_fcbee9b7c8.jpg",
-   "trust": "high",
-   "trust_why": "official organizer page, organizer named"
-  },
-  {
    "id": "9-12-2026-19h00-hieu-nghe-thu-suc-vung-buoc-tuong-lai-2026-12-23",
    "title": "9/12/2026- 19h00 | HIỂU NGHỀ THỬ SỨC - VỮNG BƯỚC TƯƠNG LAI",
    "start": "2026-12-23",
@@ -441,6 +167,27 @@
    "image": "https://cdn-az.allevents.in/events7/banners/ca562d96bd432721b0f9d00128e2ef53e1dedb700c503da99cd863decce5928f-rimg-w1200-h629-dc085858-gmir?v=1797590739",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "binh-thanh-culture-and-language-exchange-2026-12-23",
+   "title": "Bình Thạnh - Culture and Language Exchange",
+   "start": "2026-12-23",
+   "time": "18:30",
+   "venue": "Coffee Talk English - 258 NTL, 258 Nơ Trang Long, Phường 12, Bình Thạnh, Hồ Chí Minh 72312, Ho Chi Minh City",
+   "cat": "general",
+   "type": "social",
+   "url": "https://www.meetup.com/ho-chi-minh-city-language-culture-meetup/events/317685943/",
+   "source": "meetup.com",
+   "orgs": [
+    "Saigon Language & Culture Meetup"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "added": "2026-12-23",
+   "image": "https://secure.meetupstatic.com/photos/event/a/3/f/9/600_532121977.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
   },
   {
    "id": "echoing-trip-sg09-sai-gon-by-night-23-12-2026-12-23",
@@ -629,6 +376,24 @@
    ],
    "added": "2026-12-22",
    "image": "https://cdn-az.allevents.in/events8/banners/609dfea750c84c45850ce460b022624cddb1b86a5c5d383eb6411e5eaa43bbe7-rimg-w1200-h1500-dc080808-gmir?v=1797887127",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "cuban-salsa-party-bachazouk-workshop-on-xmas-eve-2026-12-24",
+   "title": "CUBAN SALSA PARTY & BACHAZOUK WORKSHOP on Xmas Eve",
+   "start": "2026-12-24",
+   "time": "20:00",
+   "venue": "My house bar: 14 Tôn Thất Đạm, Phường Nguyễn Thái Bình, Quận 1, Hồ Chí Minh 700000, Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "arts",
+   "url": "https://allevents.in/ho-chi-minh-city/cuban-salsa-party-and-bachazouk-workshop-on-xmas-eve/200031346209944",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iMmUzNDkxNWVhNTExMmVlZDg0N2EyZDQ2YTEwMmViOTJlODQwNTQ3MzE4ODY4NjUwMTkwODkwNzUzMzA3MzdjLXJpbWctdzc2OC1oOTYwLWRjMTgxODA4LWdtaXI_dj0xNzk3ODg3MjAz.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
   },
@@ -923,6 +688,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "afro-takeover-2026-12-25",
+   "title": "Afro Takeover",
+   "start": "2026-12-25",
+   "time": "21:00",
+   "venue": "Pullman Saigon Centre",
+   "cat": "general",
+   "type": "other",
+   "url": "https://allevents.in/ho-chi-minh-city/afro-takeover/200031355690518",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events6/banners/41a3ee0f8c084a15f55d07aebc88c73df88ed65cf3f1359f56ff2050fa16f275-rimg-w720-h960-dc080808-gmir?v=1797956538",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "black-in-saigon-christmas-brunch-2026-12-25",
    "title": "Black in Saigon Christmas Brunch",
    "start": "2026-12-25",
@@ -1110,6 +893,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "ngay-hoi-sach-va-van-hoa-em-lan-12-chuyen-tau-nam-moi-2026-12-25",
+   "title": "Ngày Hội Sách và Văn Hóa Đêm Lần 12 - Chuyến Tàu Năm Mới",
+   "start": "2026-12-25",
+   "time": "18:00",
+   "venue": "Đường Sách TPHCM",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/ngày-hội-sách-và-văn-hóa-Đêm-lần-12-chuyến-tàu-năm-mới/200031356171957",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events2/banners/4a5fc4370d77d0f39d1359c89fc8ad28dbb45cb0003908085cd74b75f97635dd-rimg-w960-h506-dc387878-gmir?v=1797960177",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "tinh-hoa-lang-nghe-va-ac-san-vung-mien-2026-2026-12-25",
    "title": "Tinh hoa làng nghề và đặc sản vùng miền 2026",
    "start": "2026-12-25",
@@ -1146,6 +947,68 @@
    ],
    "trust": "medium",
    "trust_why": "listed on festdiary.com"
+  },
+  {
+   "id": "toa-am-chi-tieu-thong-minh-chu-ong-hanh-trinh-2026-12-25",
+   "title": "Tọa đàm “Chi tiêu thông minh – Chủ động hành trình”.",
+   "start": "2026-12-25",
+   "time": "08:30",
+   "venue": "Khu đô thị ĐHQG-HCM, Khu phố 9, Phường Linh Xuân, Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://allevents.in/ho-chi-minh-city/tọa-đàm-chi-tiêu-thông-minh-chủ-động-hành-trình/200031353463528",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events5/banners/6d01eff298f56452cb92a50ccd746ea2a34f30450e191d88a28d34f0e428a828-rimg-w960-h540-dcf8f8f8-gmir?v=1797942448",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "uit-moi-sinh-vien-tham-gia-ngay-hoi-tuoi-tre-noi-khong-voi-m-2026-12-25",
+   "title": "UIT mời sinh viên tham gia Ngày hội “Tuổi trẻ nói không với ma túy” tại ĐHQG-HCM",
+   "start": "2026-12-25",
+   "time": "",
+   "venue": "UIT",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://www.uit.edu.vn/bai-viet/uit-moi-sinh-vien-tham-gia-ngay-hoi-tuoi-tre-noi-khong-voi-ma-tuy-tai-dhqg-hcm",
+   "source": "UIT",
+   "campus": "UIT",
+   "orgs": [
+    "UIT"
+   ],
+   "seen_on": [
+    "UIT"
+   ],
+   "added": "2026-12-23",
+   "image": "https://www.uit.edu.vn/media/Poster_tuoi_tre_DHQG_HCM_0d7fb82636.png",
+   "trust": "high",
+   "trust_why": "official organizer page, organizer named"
+  },
+  {
+   "id": "cq-ang-ky-nguyen-vong-ho-tro-e-tai-tot-nghiep-ot-bao-ve-07-v-2026-12-25",
+   "title": "[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)",
+   "start": "2026-12-25",
+   "time": "",
+   "venue": "HCMUS (FIT)",
+   "cat": "general",
+   "type": "other",
+   "url": "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-dang-ky-nguyen-vong-ho-tro-de-tai-tot-nghiep-dot-bao-ve-07-va-08-2027",
+   "source": "HCMUS (FIT)",
+   "campus": "HCMUS (FIT)",
+   "orgs": [
+    "HCMUS (FIT)"
+   ],
+   "seen_on": [
+    "HCMUS (FIT)"
+   ],
+   "added": "2026-12-23",
+   "noimage": true,
+   "trust": "high",
+   "trust_why": "official organizer page, organizer named"
   },
   {
    "id": "em-nhac-ong-hung-music-night-2026-12-25",
@@ -1403,6 +1266,42 @@
    ],
    "trust": "high",
    "trust_why": "listed on meetup.com, on 2 sites, organizer named"
+  },
+  {
+   "id": "lop-hoc-tien-san-dinh-duong-thai-ky-khoa-hoc-me-khoe-con-pha-2026-12-26",
+   "title": "LỚP HỌC TIỀN SẢN: DINH DƯỠNG THAI KỲ KHOA HỌC – MẸ KHỎE, CON PHÁT TRIỂN TOÀN DIỆN",
+   "start": "2026-12-26",
+   "time": "08:30",
+   "venue": "Bệnh Viện Quốc Tế City",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://allevents.in/ho-chi-minh-city/lỚp-hỌc-tiỀn-sẢn-dinh-dƯỠng-thai-kỲ-khoa-hỌc-mẸ-khỎe-con-phÁt-triỂn-toÀn-diỆn/200031358276624",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events4/banners/39b62fe42c7b720bf703213bba43ba442e29203e9333fe643fb9d8f86b0411d7-rimg-w1200-h456-dcf8f8f8-gmir?v=1797974601",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "lop-tu-van-kien-thuc-thai-san-tam-anh-26-12-2026-2026-12-26",
+   "title": "Lớp Tư Vấn Kiến Thức Thai, Sản Tâm Anh | 26/12/2026",
+   "start": "2026-12-26",
+   "time": "09:00",
+   "venue": "Bệnh viện Đa khoa Tâm Anh TP.HCM",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://allevents.in/ho-chi-minh-city/lớp-tư-vấn-kiến-thức-thai-sản-tâm-anh-26-12-2026/200031352729255",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events6/banners/cdfff1d82b1a87a31fe5184156e5ce849a76dd85c9c0bb2e3fdd58973aa7a8db-rimg-w1200-h675-dcf8f8f8-gmir?v=1797938695",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "newbie-foreigner-friendly-pickle-ball-community-2026-12-26",
@@ -1668,6 +1567,24 @@
    ],
    "trust": "medium",
    "trust_why": "listed on festdiary.com"
+  },
+  {
+   "id": "help-your-dog-feel-safe-fireworks-noise-holiday-wellbeing-2026-12-27",
+   "title": "Help Your Dog Feel Safe | Fireworks, Noise & Holiday Wellbeing",
+   "start": "2026-12-27",
+   "time": "14:30",
+   "venue": "Wink Saigon Centre",
+   "cat": "general",
+   "type": "other",
+   "url": "https://allevents.in/ho-chi-minh-city/help-your-dog-feel-safe-fireworks-noise-and-holiday-wellbeing/200031344003643",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events6/banners/58f00d263445827993a348167223fe560d81827e2b53a6d14d5a8fac2408c63c-rimg-w1200-h628-dcf8f8f8-gmir?v=1797848502",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "japanese-language-exchange-2026-12-27",
@@ -2112,6 +2029,24 @@
    "trust_why": "listed on festdiary.com"
   },
   {
+   "id": "mundo-lingo-saigon-christmas-new-year-bash-2026-12-31",
+   "title": "Mundo Lingo Saigon: Christmas & New Year Bash",
+   "start": "2026-12-31",
+   "time": "20:00",
+   "venue": "Soma Events at Green Box",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/mundo-lingo-saigon-christmas-and-new-year-bash/200031355691323",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events1/banners/f7460435023f1907ae16d7f7d9bf979ce376061bcb0e70c340490c3c00edb48b-rimg-w1200-h673-dcd80848-gmir?v=1797956543",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "nye-dj-ouch-manny-maham-crokay-2026-12-31",
    "title": "NYE: DJ Ouch!, Manny, Maham, Crokay",
    "start": "2026-12-31",
@@ -2185,6 +2120,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "the-feast-new-year-s-eve-dinner-2026-12-31",
+   "title": "THE FEAST: NEW YEAR'S EVE DINNER 🥂✨",
+   "start": "2026-12-31",
+   "time": "18:00",
+   "venue": "Level 1, Sheraton Saigon Grand Opera Hotel, 88 Dong Khoi, Sai Gon Ward, Ho Chi Minh City, Vietnam 700000",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/the-feast-new-years-eve-dinner/200031356626512",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy85MGFmZWM3YTQwYmViZTlmOGJmZGY0Y2NkOTgzMDk3YTZmYjk2ZGE0ZDVkMmVlN2RmYTYxZGFkNGMwOWI2MzZiLXJpbWctdzEyMDAtaDYyOC1kYzI4MDgwOC1nbWlyP3Y9MTc5Nzk2MTc1Mg.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "the-golden-night-2027-new-year-s-eve-party-in-ho-chi-minh-ci-2026-12-31",
    "title": "The Golden Night 2027 | New Year's Eve Party in Ho Chi Minh City",
    "start": "2026-12-31",
@@ -2235,6 +2188,24 @@
     "allevents.in"
    ],
    "image": "https://cdn-az.allevents.in/events5/banners/66e7fac27ccac9841fa07b6376a4060e6694e75c43ff1e0d51247ab966ffe6b8-rimg-w1200-h1506-dc183888-gmir?v=1792175914",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "impact-connect-new-year-s-social-2027-01-01",
+   "title": "IMPACT CONNECT New Year's Social",
+   "start": "2027-01-01",
+   "time": "17:00",
+   "venue": "99 Nguyen Cuu Van, Binh Thanh, Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "business",
+   "url": "https://allevents.in/ho-chi-minh-city/impact-connect-new-years-social/200031353149521",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zYzRiZGVlMmZhN2ViZGM5YWE2ZDYzNmVlMmVkMTViNTFmNDFhOTc2NzdlYTkxYzFjNjA2Njg0ZWRlODZhODI4LXJpbWctdzk2MC1oNTQwLWRjMjhiODU4LWdtaXI_dj0xNzk3OTQxMTIx.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
   },
@@ -2667,6 +2638,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "hcmc-breakfast-talk-team-alignment-for-2027-turning-strategy-2027-01-07",
+   "title": "HCMC | BREAKFAST TALK | Team Alignment for 2027: Turning Strategy into Collective Action",
+   "start": "2027-01-07",
+   "time": "08:30",
+   "venue": "CCIFV",
+   "cat": "general",
+   "type": "learning",
+   "url": "https://allevents.in/ho-chi-minh-city/hcmc-breakfast-talk-team-alignment-for-2027-turning-strategy-into-collective-action/200031346201826",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85NWQ3YjZkNmE5Y2I1ZTA1MTgyNWEzOGI2NzlkMzU5N2ExOTcwZDZiYTc2ZmY5MzE0YzFhYTJhNWY5MWFlMzRjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5Nzg4NzEyNg.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "kong-konnect-2027-platform-roadmap-vision-2027-01-07",
    "title": "Kong Konnect 2027: Platform Roadmap & Vision",
    "start": "2027-01-07",
@@ -2895,6 +2884,24 @@
    "trust_why": "listed on meetup.com, organizer named"
   },
   {
+   "id": "pet-picnic-by-interpetfest-2027-2027-01-09",
+   "title": "PET PICNIC BY INTERPETFEST 2027",
+   "start": "2027-01-09",
+   "time": "09:00",
+   "venue": "Tò Mò Village",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/pet-picnic-by-interpetfest-2027/200031355689915",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events4/banners/14453229dc9e80e28c4009ff4e676d6a555eae441fab1265a4a12fb141ad47a6-rimg-w960-h503-dcd8f8f8-gmir?v=1797956530",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "perthsanta-sweet-encounter-fan-meeting-tai-tp-hcm-2027-2027-01-09",
    "title": "PerthSanta Sweet Encounter — Fan Meeting tại TP.HCM 2027",
    "start": "2027-01-09",
@@ -2985,6 +2992,24 @@
    ],
    "added": "2026-12-22",
    "image": "https://cdn-az.allevents.in/events2/banners/a112343d98eb6bd549e2a347d9f965b427140d46f1ebd414ec4eeb7b08505db2-rimg-w1200-h521-dc080808-gmir?v=1794159146",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "charity-dog-walk-at-pet-picnic-by-interpetfest-2027-01-10",
+   "title": "CHARITY DOG WALK - AT PET PICNIC BY INTERPETFEST",
+   "start": "2027-01-10",
+   "time": "15:45",
+   "venue": "Tò Mò Village",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/charity-dog-walk-at-pet-picnic-by-interpetfest/200031355691424",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events10/banners/d26aba696931fe071be3bcb650323f54b2e850e9ceba37a59d1648f2ad3eb762-rimg-w1200-h628-dcd8f8f8-gmir?v=1797956539",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
   },
@@ -3170,6 +3195,27 @@
    "trust_why": "listed on eventbrite.com"
   },
   {
+   "id": "make-friends-game-night-hcmc-2027-01-12",
+   "title": "Make Friends & Game Night HCMC",
+   "start": "2027-01-12",
+   "time": "19:30",
+   "venue": "The Shed Saigon, 178 Pasteur, Sài Gòn, Hồ Chí Minh 70000, Vietnam, Thành phố Hồ Chí Minh",
+   "cat": "games",
+   "type": "gaming",
+   "url": "https://www.meetup.com/ho-chi-minh-city-sociale-meetup-group/events/317918504/",
+   "source": "meetup.com",
+   "orgs": [
+    "Saigon play !"
+   ],
+   "seen_on": [
+    "meetup.com"
+   ],
+   "added": "2026-12-23",
+   "image": "https://secure.meetupstatic.com/photos/event/5/c/a/1/600_537683713.jpeg",
+   "trust": "medium",
+   "trust_why": "listed on meetup.com, organizer named"
+  },
+  {
    "id": "make-friends-in-saigon-hcmc-2027-01-12",
    "title": "Make Friends in Saigon HCMC",
    "start": "2027-01-12",
@@ -3208,6 +3254,24 @@
    "seen_on": [
     "eventbrite.com"
    ]
+  },
+  {
+   "id": "step-challenge-2-kizomba-monkeys-dance-by-chris-py-laly-2027-01-12",
+   "title": "Step challenge 2 Kizomba Monkeys Dance By Chris Py & Laly",
+   "start": "2027-01-12",
+   "time": "20:00",
+   "venue": "Monkeys",
+   "cat": "general",
+   "type": "arts",
+   "url": "https://allevents.in/ho-chi-minh-city/step-challenge-2-kizomba-monkeys-dance-by-chris-py-and-laly/200031353151428",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events5/banners/b5898cd1308304a72e968f4986d94510c8f62e4342da4f74959ec68595ae600a-rimg-w960-h540-dc081808-gmir?v=1797941127",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "britcham-pub-quiz-new-year-new-questions-same-friendly-rival-2027-01-13",
@@ -3430,6 +3494,24 @@
    "noimage": true
   },
   {
+   "id": "discover-our-french-international-environment-la-petite-ecol-2027-01-16",
+   "title": "Discover our French international environment - La Petite Ecole HCMC",
+   "start": "2027-01-16",
+   "time": "09:00",
+   "venue": "172-180 Nguyen Van Huong, Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "other",
+   "url": "https://allevents.in/ho-chi-minh-city/discover-our-french-international-environment-la-petite-ecole-hcmc/200031346192346",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events6/banners/6591ece75332e07024633b446968464f0af909568e66dbf92baeaa38744b7ede-rimg-w960-h503-dcf8f8f8-gmir?v=1797887025",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "khoa-hoc-professional-agile-leadership-pal-essentials-2027-01-16",
    "title": "Khoá Học Professional Agile Leadership (PAL) Essentials",
    "start": "2027-01-16",
@@ -3562,6 +3644,24 @@
    "trust": "high",
    "trust_why": "official organizer page",
    "image": "https://www.rmit.edu.au/assets/vn/en/assets-for-production/images/events/marketing/info-day/jan-2027/thumbnail-event-id-jan-2027-general-1200x800.jpg"
+  },
+  {
+   "id": "ngay-hoi-du-hoc-toan-cau-2027-2027-01-17",
+   "title": "NGÀY HỘI DU HỌC TOÀN CẦU 2027",
+   "start": "2027-01-17",
+   "time": "09:00",
+   "venue": "Liberty Central Saigon Citypoint Hotel",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/ngÀy-hỘi-du-hỌc-toÀn-cẦu-2027/200031353217753",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events5/banners/bc846cb7717cc193562ba54ff991bf30cd53d6c33ef869d315c7368ad2b58438-rimg-w1200-h628-dcf8f8f8-gmir?v=1797941513",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "spatial-ops-2v2-tournament-vrena-thao-ien-2027-01-17",
@@ -3893,6 +3993,24 @@
    ],
    "added": "2026-12-21",
    "image": "https://cdn-az.allevents.in/events2/banners/018703ead338e4c26c7fc50f1f3b3d04a3fb7d1fc31579b8f0daedf79f8acf9f-rimg-w1200-h628-dcb8e8f8-gmir?v=1797502363",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "hcm-lego-serious-play-train-the-trainer-2027-01-27",
+   "title": "[HCM] LEGO® SERIOUS PLAY® Train-the-Trainer",
+   "start": "2027-01-27",
+   "time": "09:00",
+   "venue": "Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "other",
+   "url": "https://allevents.in/ho-chi-minh-city/hcm-lego-serious-play-train-the-trainer/200031343998224",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-23",
+   "image": "https://cdn-az.allevents.in/events9/banners/877001969ccb259199859bc9846e25a29bfd51a97e2111da541b321d360d57fe-rimg-w960-h540-dcf8f8f8-gmir?v=1797848483",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
   },
@@ -5218,6 +5336,24 @@
  ],
  "news": [
   {
+   "title": "TPHCM - cửa ngõ của kinh tế sự kiện - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LTHJkQ3ZRWmdWS19KeTRvVkRYNk1SNGVSTlJEWGhhcXRzajUxd21tcXJ0QzVZSEppQVhJZnlxbDFGVUJTaEMzWmhBb0QxUzVFWDlDVE03a1dPTkQyYmMtOXlkWWtERm8?oc=5",
+   "date": "2026-12-23",
+   "source": "Vietnam.vn",
+   "cat": "general",
+   "link": "https://www.vietnam.vn/tphcm-cua-ngo-cua-kinh-te-su-kien",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/23/1797980936885_tphcm-5030-4509-jpg.webp"
+  },
+  {
+   "title": "Sở Khoa học và Công nghệ TP.HCM: Các trường đại học cần tham gia giải bài toán mới của thành phố - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0U4dlJEZVBSMC05SzZrdE9VM005RHBuelpWYWo4ak9yajZrT0FpVjdyajhicE1jaFdrNXA5Z19VcG9Hd2Fpd1JSX2Vhb25tcVdkbDdCT1hLTWVwZFB3U3lMa2pIWnZ6MHdHNzNTQ1RDWUNCN0tidDJ2WjhRNVlBU3RFODMwcWlFQ3dhTHVyMGN5S0RVOUxrTkgzVDFpQy1XWlFhZ1RZQmdPbVo3V2Y0T1BCb2psQWtXOFE?oc=5",
+   "date": "2026-12-22",
+   "source": "Vietnam.vn",
+   "cat": "tech",
+   "link": "https://www.vietnam.vn/so-khoa-hoc-va-cong-nghe-tp-hcm-cac-truong-dai-hoc-can-tham-gia-giai-bai-toan-moi-cua-thanh-pho",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/22/1797941502928_khtn-17979360510871387872195-314-0-1654-2560-crop-17979361758661949261130.jpeg"
+  },
+  {
    "title": "Ngày hội sinh viên 5 Tốt thành phố Hồ Chí Minh năm học 2026 - 2027 tổ chức tại Trường Đại học Nguyễn Tất thành - Trường Đại học Nguyễn Tất Thành",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTlhNENiSGh2bWRHV3ZWRTNGVHp5TGdPVlY1Z1VRLTVuZWRNeWRBbkVNNWRzTlBlTllSbzBaTVF4Ql9FWEZsX0lLaDdmWkVVNkFGZ2FIdzBVbUtJWlg3akR0SmEweEdvcVBxNXRjMlZhLXhOY2xTNTNDbUwwSWcxbXhLQlUta2FaSFVEMQ?oc=5",
    "date": "2026-12-21",
@@ -5245,6 +5381,16 @@
    "kind": "competition"
   },
   {
+   "title": "Lễ tổng kết và trao giải Cuộc thi ASEAN AI Hackathon 2026 - VTVgo",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE16OUlNeVgwTTBhNUotUXdFWlBjUDJNRkdoNG43WW0xVEFIVlhwVjlnZ2c0ckd0bkdlVE4xZnk3cnA?oc=5",
+   "date": "2026-12-20",
+   "source": "VTVgo",
+   "cat": "tech",
+   "kind": "competition",
+   "link": "https://vtvgo.vn/watch/52zA",
+   "image": "https://thumb.vtvdigital.org/transform?url=https://vtvgo-assets.vtvdigital.vn/assets/images/v2/metadata/20260820/2026082019/Yws8mfc535-AseanAIHackthon_VTVgo_Thumnail.webp"
+  },
+  {
    "title": "35 doanh nghiệp mang hơn 10.000 cơ hội việc làm đến sinh viên hàng hải - Báo Tuổi Trẻ",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3dUTGxoOThJMWYwUVhCNTltOHNjOERvbWZIWG80Tlo5b2l6cGQ0X281VzhvNkdaYS1NLUxVY2VRWkQtcDN6Tm1mUkRIa1FHQ2ZzOEctX0N0ejR3TXhrUEwtSUs0NkVuZlVDOTVBYUtFR195Sk1LZHE4V1ZRR0Y2S044blM3UXJ0X2RubnlOZUxyd0hmLTRySkllM3JmZkpNOG5tVlVmaDdMQW9xTlBzSw?oc=5",
    "date": "2026-12-19",
@@ -5255,14 +5401,6 @@
    "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/viec-lam-4-17976718382771822743911-58-0-1367-2500-crop-1797672154684439799544.jpg"
   },
   {
-   "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm - VnExpress",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTC0wWTF4ZXV1TVF2WkFobW5IcmdXNWZFcS11NTJVc0lETWk3OW9HbEZIdm1LLW9EQnRDUnhpdy1fUmF6VXVFVXBpeERKbUhDTVU3T29YRkZ1bVN6VTJjSG56Q1htWFV6clhtZ2txY1pCY2puU0xlLVFJcjdWU2ZseXR3T3ZaMllKbmZ6bDQtdEJSbDBGYThsSEJlWUt0aVdCNmwtMkZ3ajJzNkhaNTZJ?oc=5",
-   "date": "2026-12-19",
-   "source": "VnExpress",
-   "cat": "general",
-   "campus": true
-  },
-  {
    "title": "Sinh viên sư phạm “ôm nợ” vì địa phương đặt hàng nhưng không tuyển dụng? - Báo Dân trí",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDhmZ0NMZVBPb3dkdTlUU0NSQ3plYVFNN0NlQUZhSGhTTzZ6cV9jenJKcklwYndfZ2ZfMUFlZFUxanMzUG5IT09YYVA2blJJT05qUTRaTzNRZS1RNUhyejB0ZmFmZU80T0VGT2Z6alhIa1lLTDJreUNJUW5Kb0pGU0o3MDhvenVjNTV2dDY3UW50ZjZaTXktdW13NEl2YzFUbW5Ya090Z2ZlLWNFTlZvV213X0xHR2hfbmxsckhzOA?oc=5",
    "date": "2026-12-19",
@@ -5271,25 +5409,6 @@
    "campus": true,
    "link": "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm",
    "image": "https://cdnphoto.dantri.com.vn/nKF2vTwUtSuLYc95zrJgLEzsFvs=/zoom/1200_630/2026/12/18/sinh-vien-su-pham-1-cropped-1797611447994.jpg"
-  },
-  {
-   "title": "TPHCM mở rộng đối ngoại nhân dân, gắn kết với khoa học - công nghệ - BÁO SÀI GÒN GIẢI PHÓNG",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWMxRE9yRjNfRTJsSGYzSGVLaEFXQ0dLbmZyV2dlRHNwWVpuTlo1a18zb1dsOW5yaHFMOFgtNmc4NUN3R0trSGpaZFI3emJrQXc3VmFwZldzcEFkNVI2WEdibjc0eHcyQ1FkRFZzQ053WnpmeHRqUHZCV0R4WFk2TmstZUhtN2tQUW1mRWpTZHp2RkNCeFhFZFB4eGFoRVlkbzZjcllR?oc=5",
-   "date": "2026-12-18",
-   "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-   "cat": "tech",
-   "link": "https://www.sggp.org.vn/tphcm-mo-rong-doi-ngoai-nhan-dan-gan-ket-voi-khoa-hoc-cong-nghe-post887408.html",
-   "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/ohpohuo/2026_12_18/img-20261218-115604-3984-7205.jpg.webp"
-  },
-  {
-   "title": "Hơn 200 vận động viên sẵn sàng tranh tài tại Hội thao sinh viên Khoa Kiến trúc - Xây dựng - hutech.edu.vn",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYzNUai1TUmpLODlqcTNkSjJ3bFRpc1BiQWV3T0ptVWtaSDc0OG1iTzlQTWFKV3BSZkJFOFEzTk85YllHVzdEU0kxR1hKSnpNSDk0YTExOE9oRG9qLU10Y1kxa0lyNFlCVzVOS3ZxdF9VWHM5TXpNREEzUG5ST3hpc19UWG1IY3lJX0toN0Z0WE9odDBadk1nbkpITE9hOFlHRkRwT21LWU5hbk1nWXlESzM2UnhSdk5VeW4xTURzdTFHQXcwRFlmOXllQjV3VEZUQXFZc3VDNlEtNnEySExEZWVIWERYdw?oc=5",
-   "date": "2026-12-18",
-   "source": "hutech.edu.vn",
-   "cat": "general",
-   "campus": true,
-   "link": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14637291-hon-200-van-dong-vien-san-sang-tranh-tai-tai-hoi-thao-sinh-vien-khoa-kien-truc-xay-dung",
-   "image": "https://file1.hutech.edu.vn/file/news/1_1355341797561084.jpg"
   },
   {
    "title": "Hơn 80 dự án tham gia cuộc thi Khởi nghiệp - UDA Startup & Innovation năm 2027 - Vietnam.vn",
@@ -5329,16 +5448,6 @@
    "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/saizos/471584752817336320/2023/6/23/cover-2-1687517591491567152038.png.webp"
   },
   {
-   "title": "Học sinh Trung học phổ thông Chuyên Bắc Ninh ghi dấu ấn tại đấu trường Tin học quốc tế ICPC Asia Danang 2026 - Báo Bắc Ninh",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1c0b3pWWlpMMTk2c1dFLXMxR3pUckNqTXZNMlg3cHByNVFyT3phQklBUGY3YzEybUNPNHZzUXNSR2FwN3dEVEdrd252d0dFV2p5bTE2VWdVcV96eWxxNFNVS2VPOGQ1dFZiYlJGZVdWVUtSam1VZ0x5SDNnSXlCRzY5MmhHMk5wR1hNV1pST25OWXZMRXEyOUlIaGlKNjFYV1ZNY0R4OEZvb3lFZjVBTDFCZThkM1FrNWtONFNsMlBXUFhxaDh4WmFEdXhhZl9YMHduTFo0RFlXUFZ1ek5JWEdOQQ?oc=5",
-   "date": "2026-12-17",
-   "source": "Báo Bắc Ninh",
-   "cat": "tech",
-   "kind": "competition",
-   "link": "https://baobacninhtv.vn/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc-quoc-te-icpc-asia-danang-2026-postid460125.bbg",
-   "image": "https://img.baobacninhtv.vn/Medias/6282/2026/12/12/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc.jpg?w=800&amp;h=354&amp;quality=100"
-  },
-  {
    "title": "Học sinh Lâm Đồng giành Cúp Vàng tại Olympic Tin học Sinh viên Việt Nam lần thứ 35 - Báo Lâm Đồng",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0dLZUxvV2tJRUp4SFR2S08zVGx3eUFLM0Y0WU5lMnVQVF9hdk54WjkxS1pSdUVHQzhRaFpsX29JR090d2MtOEM3M09wVXZ1UHJXM28zX1BFcW43NnBuNmNScWRRcGxXRFpZWEY0d0UxejR5Zk1QOF9iTC04NWFNX1pMS3ZJT2VINzBySnN6YnpFTDdHM2oySUJpZEJ4TzhraHlPeG1aQWZpWTRFMXBhYkNkZTNCTG8?oc=5",
    "date": "2026-12-16",
@@ -5370,17 +5479,6 @@
    "image": "https://baothanhhoa.vn/thumbnail/news/phat-dong-cuoc--w720t0-di2650d177d2202232t1820l1-221d4164530t1206.webp"
   },
   {
-   "title": "Phát động hai cuộc thi toàn quốc về STEM, trí tuệ nhân tạo và Toán học bằng tiếng Anh cho học sinh - chinhsachcuocsong.vnanet.vn",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmppdE5vTllCZWcySzFWRU8xd1ZlcGRUeTVaOFo2MDRuRTdqeldnR2h3X2thd1RJMWpQRkIzR21LM01ZTlAyVHBtLTBuVGNOWVU1dFRYclpRTmRZUGtwQTRneXBxNUJYc2xQUjJVbW5idTRQNTlsU19IVm1oTlpwQ3ZEV0lacTM5QUZyQTlFeERtaVFFaktQTWhlNnJRV1JFem1aclNaM3d5cjExMm9KU3NJeHVJQzJFM0VINFlZTElsaFhnOThTUFgtMWFLSG9iMFlZbXUtb0ZlOFUwanc?oc=5",
-   "date": "2026-12-15",
-   "source": "chinhsachcuocsong.vnanet.vn",
-   "cat": "tech",
-   "kind": "competition",
-   "open": true,
-   "link": "https://chinhsachcuocsong.vnanet.vn/phat-dong-hai-cuoc-thi-toan-quoc-ve-stem-tri-tue-nhan-tao-va-toan-hoc-bang-tieng-anh-cho-hoc-sinh/104730.html",
-   "image": "https://imgchinhsachcuocsong.vnanet.vn/MediaUpload/Medium/2026/12/15/172920-1797330357206_5688138920655529523_5688138920655529523_094e8811670c383de3ab94ea78353e38.jpg"
-  },
-  {
    "title": "Mở rộng cơ hội tham gia cho học sinh cả nước với hai cuộc thi Toán học và STEM, AI, Robotics - Báo Điện tử An ninh Thủ đô",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb3MzMVBNRm5oRy01dkkxc3pZbXRpSElPVUZSeVRnNFJ1NTRZWEhoakhObVF3bGhfZkV6OWRsYjRRQ1pJS3AwVDRxdGRPSmVmNjFwc0pDRkFuU0pwMVFPSmdxSTkyR2JhdjlNMjM1U3Y0NWVFWUVKWUFHeWoyWmZfZ1k5YnNYZ2NSaHRDT0poOWVac2YyU2pwd1J6MzV4cXg2RlppWUpPNlplVWhNSjlxMnFqTm5QR1AxNk5rY0NSVzlLRHI5bkJ0Tg?oc=5",
    "date": "2026-12-15",
@@ -5401,6 +5499,16 @@
    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797323037237_la-nc-jpg.webp"
   },
   {
+   "title": "Sinh viên Trường Đại học Công nghệ đạt Cúp Vàng Kỳ thi Olympic Tin học Sinh viên Việt Nam lần thứ 35 và huy chương Bạc Lập trình sinh viên quốc tế ICPC Asia Danang - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkZiazB6VXJOZHpBM29rbzdUWWtCNkFaRVYzcVNLNXJqM3dYTzR1LUdwZFI1ck52a0VlbFo3X3d3OWhvbzlKWnU2cXdzTmhYZTdpdE1qZDdlLWhKLW0xQXI1V093SnZDT0Q3OTlmQ09ITEp3UUVmQU5Kd241YVVXY0o2aUoyWjRQb2lfVjhfUmhYbzhUT0sxMGF6X0tiazI0c212Ui1FMHNlOHBaM1BfejlWeW1sLVdtcGZBZUlzbGtJeFExazFYMGQ4ODRhSjdWRDhFNG1rb1pWcy0zM1RVbkVrczdzd285dk8xOS1jQ3RUOVh4Uk9rMUdnSG9YSmVvMFBpYUZoS0RVTlVHa0t5SWU4bno?oc=5",
+   "date": "2026-12-14",
+   "source": "Vietnam.vn",
+   "cat": "tech",
+   "kind": "competition",
+   "link": "https://www.vietnam.vn/sinh-vien-truong-dai-hoc-cong-nghe-dat-cup-vang-ky-thi-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35-va-huy-chuong-bac-lap-trinh-sinh-vien-quoc-te-icpc-asia-danang",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/14/1797226602038_939670780_4195002657458765_1736651018330702796_n.jpeg"
+  },
+  {
    "title": "Sinh viên Học viện CSND giành 14 giải thưởng tại các đấu trường tin học và trí tuệ nhân tạo năm 2026 - Học viện Cảnh sát nhân dân",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndxRnhmUEJKMUNzRkxqc2duQUdES1lnemJmXzIzZzlRVUZmMklnVE93Mkk4bnNTM2tRQm1jUmtPZFZyWXRGeFJPVG9QY2VQS1dHSVY5bnVrQWttUlBKTTdRc1NfN3JCdl9xZ1Bia1pTMFcwT0VTTDhVQjlKcDBLaWVCcmtsenB1dnVpcUJJMlpydVg3NEJMTm5IVkp4NVJzeHBVNkptR2R1R3p3X2JWWlpWRE9uT1hhSzItc3k0bXg0WVJYUWdN?oc=5",
    "date": "2026-12-14",
@@ -5411,14 +5519,14 @@
    "image": "https://cdn.hvcsnd.edu.vn/uploads/2026/12/14/9/1-1797231308.jpg?w=1200&amp;h=630&amp;q=75&amp;f=6&amp;s=3i1vcd0zwdk"
   },
   {
-   "title": "Kết nối hơn 2.500 cơ hội việc làm và thực tập cho sinh viên dịp Tết 2027 - Báo Văn Hóa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnJfLUR2Ynh3Zy1aLTVDR2pramRiaUZscGh4bDZBT0NaLXNKQnk5SERoaHF6dGppQ2xLcElDdWk4ODVnRUYtYUFMcDczVzV2TUEzUjJBR0I1NTlORlhaMDltUEZkdk01dnhvRzN4eWR2TnFMR3hNNWNQX1FYTG1tNkVfdVpUbjlSY1JmZ3M5aFJrZTVyQUN5WVJidTFwVjA?oc=5",
+   "title": "Sinh viên Luật tìm việc: Nhà tuyển dụng trực tiếp góp ý CV, phỏng vấn tại trường - Báo Văn Hóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaEZyRldQczZZR21VX2FZNmcyOTQ3OXJpT2lTU3lnd0RTMTB0MDhvNmZrSnpFa1R4LTNjOW5xMmJ2RGpVTlhCdkFnek5DZDhpdjR5OGVVV3JyOWtDR0tMYUdwTnpkNEQ4cThGWkh5U09ZWFNPemZpNm9VS0NtNENBY3lFd1lsWmlCSWRGdFlMOUcxdmFMN0dkY2N0endmU0g4aF92OUpOYw?oc=5",
    "date": "2026-12-13",
    "source": "Báo Văn Hóa",
    "cat": "general",
    "campus": true,
-   "link": "https://baovanhoa.vn/ket-noi-hon-2-500-co-hoi-viec-lam-va-thuc-tap-cho-sinh-vien-dip-tet-2027.html",
-   "image": "https://cdn.baovanhoa.vn/1200x630/uploaded/images/2026/12/13/01a26dad-29a9-7b23-9bda-f8e65804a705.jpg"
+   "link": "https://baovanhoa.vn/sinh-vien-luat-tim-viec-nha-tuyen-dung-truc-tiep-gop-y-cv-phong-van-tai-truong.html",
+   "image": "https://cdn.baovanhoa.vn/1200x630/uploaded/images/2026/12/13/01a26e9e-f4d4-74ea-8b0f-04ed0e838241.jpg"
   },
   {
    "title": "Hơn 2.500 cơ hội việc làm, thực tập cho sinh viên dịp Tết 2027 - Báo Giáo dục và Thời đại Online",
@@ -5429,16 +5537,6 @@
    "campus": true,
    "link": "https://giaoducthoidai.vn/hon-2500-co-hoi-viec-lam-thuc-tap-cho-sinh-vien-dip-tet-2027-post802796.html",
    "image": "https://cdn.giaoducthoidai.vn/images/5ovQrn4KTS6E5FHG22jy1EylJISbl4phCM9ibfbLYkNHytC7fDiZQS-9i8Yp3Nnc/bbb9349.jpg.webp"
-  },
-  {
-   "title": "Sinh viên Luật tìm việc: Nhà tuyển dụng trực tiếp góp ý CV, phỏng vấn tại trường - Báo Văn Hóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaEZyRldQczZZR21VX2FZNmcyOTQ3OXJpT2lTU3lnd0RTMTB0MDhvNmZrSnpFa1R4LTNjOW5xMmJ2RGpVTlhCdkFnek5DZDhpdjR5OGVVV3JyOWtDR0tMYUdwTnpkNEQ4cThGWkh5U09ZWFNPemZpNm9VS0NtNENBY3lFd1lsWmlCSWRGdFlMOUcxdmFMN0dkY2N0endmU0g4aF92OUpOYw?oc=5",
-   "date": "2026-12-13",
-   "source": "Báo Văn Hóa",
-   "cat": "general",
-   "campus": true,
-   "link": "https://baovanhoa.vn/sinh-vien-luat-tim-viec-nha-tuyen-dung-truc-tiep-gop-y-cv-phong-van-tai-truong.html",
-   "image": "https://cdn.baovanhoa.vn/1200x630/uploaded/images/2026/12/13/01a26e9e-f4d4-74ea-8b0f-04ed0e838241.jpg"
   },
   {
    "title": "Tổng kết, trao giải Olympic Tin học, PROCON Vietnam và ICPC Asia Danang 2026 tại VKU-ĐHĐN: Thành tích, dấu ấn nổi bật của sinh viên ĐHĐN - Đại học Đà Nẵng",
@@ -5460,16 +5558,6 @@
    "image": "https://bqn.1cdn.vn/thumbs/1200x630/2026/12/12/dsc_7254.jpg"
   },
   {
-   "title": "VKU vô địch nội dung phần mềm mã nguồn mở tại Olympic Tin học sinh viên toàn quốc - Báo Công Lý",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZExLS19MeFdWbUhid0pUMURZZ0JWY29Wc1ZaejItTUx6S0I4dV9aWXZ1dTA1QnU2dUtYUzN3ZmVabjBRS296QUFaTGdnOVA0dThiMlhJOFpDZGtTS3diTnpxM1ljYjJLc1pTVXB5YkxHbTVNYVNqM2tCcXpRWjU1dEtIdFR2dWhrQk9jV2V1WV9YVktkWlFJaFExZEZBR3I3SEoySnlSWEtISURQYUE5VQ?oc=5",
-   "date": "2026-12-12",
-   "source": "Báo Công Lý",
-   "cat": "tech",
-   "kind": "competition",
-   "link": "https://congly.vn/vku-vo-dich-noi-dung-phan-mem-ma-nguon-mo-tai-olympic-tin-hoc-sinh-vien-toan-quoc-551613.html",
-   "image": "https://cly.1cdn.vn/thumbs/1200x630/2026/12/11/bia(1).jpg"
-  },
-  {
    "title": "Học sinh TTHPT Chuyên Bắc Ninh ghi dấu ấn tại đấu trường Tin học quốc tế ICPC Asia Danang 2026 - thuonghieucongluan.com.vn",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb254dC16a3VUTWZUUTAzSlBtRmVkb3Y0ejBzNURFZ1ZfREo5VmVGeDNSaU1LZXc5TTljOWpuVm0yckRtXzU4bHN5aGF1cWlJY0xnSWk0LTB3R19XMGZ3N2RPTlJDc0l6VExiRHA5UzBRQnBSNnd2UnJha285RmZXNnRrS1czZWE1cnM3SklvMW5PUHByLWpBSVlLWmUtZE55Y2hKUU1SMTBTTmZ5Q0o5c1A2ZVRCMXBibkVMRTY5ejJaVzcxNHpwSVhVOU13QkFtQXdhdkhMajM?oc=5",
    "date": "2026-12-12",
@@ -5480,10 +5568,20 @@
    "image": "https://media.thuonghieucongluan.vn/resize_1200x630/uploads/2026/12/12/dam-thuan-phong-1797069656.jpg"
   },
   {
-   "title": "Bế mạc chuỗi sự kiện tranh tài học thuật và công nghệ thông tin lớn nhất năm tại Đà Nẵng – Việt Nam - Thời báo Đông Nam Á",
+   "title": "VKU vô địch nội dung phần mềm mã nguồn mở tại Olympic Tin học sinh viên toàn quốc - Báo Công Lý",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZExLS19MeFdWbUhid0pUMURZZ0JWY29Wc1ZaejItTUx6S0I4dV9aWXZ1dTA1QnU2dUtYUzN3ZmVabjBRS296QUFaTGdnOVA0dThiMlhJOFpDZGtTS3diTnpxM1ljYjJLc1pTVXB5YkxHbTVNYVNqM2tCcXpRWjU1dEtIdFR2dWhrQk9jV2V1WV9YVktkWlFJaFExZEZBR3I3SEoySnlSWEtISURQYUE5VQ?oc=5",
+   "date": "2026-12-12",
+   "source": "Báo Công Lý",
+   "cat": "tech",
+   "kind": "competition",
+   "link": "https://congly.vn/vku-vo-dich-noi-dung-phan-mem-ma-nguon-mo-tai-olympic-tin-hoc-sinh-vien-toan-quoc-551613.html",
+   "image": "https://cly.1cdn.vn/thumbs/1200x630/2026/12/11/bia(1).jpg"
+  },
+  {
+   "title": "Bế mạc chuỗi sự kiện tranh tài học thuật và công nghệ thông tin lớn nhất năm tại Đà Nẵng – Việt Nam - Tạp Chí Đông Nam Á",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDJmWnhIT1B3YmdyVXdsQUJYWjVMa29YVzdLdGNlS1lkUHh4RElGLXFMSVg3LUprR3lWUXNwZEhxbF9FemI1bTRraGVqS0l3UVFiWVFqLVgyNkFNUHRYMTIxeTZhbWh1ZE9NSENxTzY5OG1hdmdIT0NFV0o5a0VHQTFYTXF6dXZzZFRUT3lQSzB1RTcyTFJQUVo0WWRDaXdwbXMxRkRPZUd3LXpBbjMxLXBIUTRiWURWRjRJenR5WnJ4dw?oc=5",
    "date": "2026-12-12",
-   "source": "Thời báo Đông Nam Á",
+   "source": "Tạp Chí Đông Nam Á",
    "cat": "tech",
    "kind": "competition",
    "link": "https://tapchidongnama.vn/be-mac-chuoi-su-kien-tranh-tai-hoc-thuat-va-cong-nghe-thong-tin-lon-nhat-nam-tai-da-nang-viet-nam/",
@@ -5518,25 +5616,6 @@
    "cat": "tech",
    "kind": "competition",
    "link": "https://www.udn.vn/tin-tuc/chi-tiet/truong-dai-hoc-cong-nghe-thong-tin-va-truyen-thong-viet-han-dhdn-dang-cai-olympic-tin-hoc-procon-olympic-tri-tue-nhan-tao-sinh-vien-viet-nam-va-ky-thi-lap-trinh-quoc-te-icpc-asia-da-nang-2026"
-  },
-  {
-   "title": "Trường Đại học Kiểm sát tổ chức Hội thảo khoa học quốc tế “Công ước Liên hợp quốc chống tội phạm mạng: Nghiên cứu so sánh và kinh nghiệm cho Việt Nam” - Kiểm sát điện tử",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSElWWVZjSTE4empJbHlvRmdZZjlab1hfRi1URTgwN3VGaXZfaUNoZjhfMXBVcEF2elA0OF9lbDZ2RGhJandOdEhfYXlNaHJsdU91cy03ZnlKd2tZM2g0aWd4eExiMjhCbU1wMEdMQ0I0RExBY3AtY0FKMUlTMkFEZnJVUGJzcFNVa2FNTlduU3ZIUWtVLXJtY3pnNjRPUld5R3F0azdwQzlTa1ljUEZDSUJDRkhGVWdQUnFiXzljLTdLZy10Y2FxNXBmWUlDU3EyTl9mMFVjWEFlWEIydTk2RS1ZUXVkNnhtR2xRaUcxdkdRVXk4ZS1DVXdUSHF5Y096WFMxTTB4U1Q?oc=5",
-   "date": "2026-12-08",
-   "source": "Kiểm sát điện tử",
-   "cat": "general",
-   "campus": true
-  },
-  {
-   "title": "Đà Nẵng khai mạc chuỗi Olympic Tin học, AI sinh viên và ICPC Asia 2026 - Sở hữu Trí tuệ và Sáng tạo",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObklNOVgwSnQ3LUtrUkVnM1A3bG1GWklFemlSc2dSOUlyU0RmN3kxOS15Sy1CQnB6b1RCZW1FR2NEalVDZGJzNG9wVXkzLXg1cVBKMjJ2MXEwN0RXLS15YmlnZjBGQk5tX0FWb2s2RE9FTmJKajRvQ3JBN2JTTUNfUVpsTlQ5N0Y4MWsxMzV3VUJzSzdjSlJyV2JybmNhcjY0eUY2SW5ob3BpMHhyY2c?oc=5",
-   "date": "2026-12-08",
-   "source": "Sở hữu Trí tuệ và Sáng tạo",
-   "cat": "tech",
-   "campus": true,
-   "kind": "competition",
-   "link": "https://sohuutritue.net.vn/da-nang-khai-mac-chuoi-olympic-tin-hoc-ai-sinh-vien-va-icpc-asia-2026-d441222.html",
-   "image": "https://media.sohuutritue.net.vn/resize/560x315/files/news/2026/12/08/da-nang-khai-mac-chuoi-olympic-tin-hoc-ai-sinh-vien-va-icpc-asia-2026-112336.jpg"
   }
  ],
  "checked_articles": [
@@ -5596,6 +5675,7 @@
   "https://eiu.edu.vn/tin-tuc/eiu-ket-noi-chuyen-gia-nham-chia-se-goc-nhin-ve-esg-va-phat-trien-ben-vung/",
   "https://eiu.edu.vn/tin-tuc/eiu-smu-ssp-winter-programme-2026-khep-lai-hanh-trinh-hoc-tap-kham-pha-va-ket-noi-tai-viet-nam/",
   "https://eiu.edu.vn/tin-tuc/eiu-trien-khai-chuong-trinh-dao-tao-ai-gan-voi-hoat-dong-quan-tri-doanh-nghiep/",
+  "https://eiu.edu.vn/tin-tuc/eiu-trien-khai-thu-gom-pin-da-qua-su-dung-nham-lan-toa-y-thuc-song-xanh/",
   "https://eiu.edu.vn/tin-tuc/eiu-va-dai-hoc-khon-kaen-thai-lan-tang-cuong-ket-noi-thong-qua-cac-hoat-dong-hoc-tap-va-trai-nghiem-thuc-tien/",
   "https://eiu.edu.vn/tin-tuc/huong-den-learning-express-2027-eiu-tang-cuong-trao-doi-chuyen-mon-cung-singapore-polytechnic/",
   "https://eiu.edu.vn/tin-tuc/sinh-vien-eiu-dat-3-giai-thuong-tai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35/",
@@ -5621,6 +5701,7 @@
   "https://hiu.vn/tin-tuc/hiu-to-chuc-hoi-thao-quoc-te-cap-nhat-nhung-tien-bo-trong-noi-soi-va-chan-doan-hinh-anh/",
   "https://hiu.vn/tin-tuc/hiu-to-chuc-hoi-thao-quoc-te-ve-noi-soi-va-chan-doan-hinh-anh/",
   "https://hiu.vn/tin-tuc/hoc-duoc-nhung-huong-di-ngoai-quay-thuoc/",
+  "https://hiu.vn/tin-tuc/huong-di-moi-cua-hiu-truoc-su-chuyen-dich-cua-thi-truong-lao-dong/",
   "https://hiu.vn/tin-tuc/kham-pha-co-hoi-nghe-nghiep-trong-he-sinh-thai-y-te-cung-hiu/",
   "https://hiu.vn/tin-tuc/lich-tuyen-sinh-dai-hoc-2027-moi-nhat-cac-moc-can-nho/",
   "https://huflit.edu.vn/vi/tin-tuc/cham-de-hieu-khi-hoc-sinh-thpt-buoc-vao-the-gioi-dai-hoc-tai-huflit/",
@@ -5657,6 +5738,7 @@
   "https://iuh.edu.vn/vi/tin-tuc/iuh-tiep-nhan-xe-thuc-hanh-tu-doanh-nghiep-an-suong-2314.html",
   "https://iuh.edu.vn/vi/tin-tuc/iuh-to-chuc-khoa-dao-tao-ve-thi-nghiem-ro-le-bao-ve-cho-nha-may-dam-ca-mau-2335.html",
   "https://iuh.edu.vn/vi/tin-tuc/nam-sinh-tot-nghiep-som-mot-hoc-ky-tro-thanh-thu-khoa-va-gianh-hoc-bong-tien-si-tai-han-quoc-2317.html",
+  "https://iuh.edu.vn/vi/tin-tuc/r-d-tech-va-tap-doan-dai-dung-ket-noi-nghien-cuu-thuc-day-chuyen-doi-so-san-xuat-2341.html",
   "https://iuh.edu.vn/vi/tin-tuc/sau-15-nam-sinh-vien-iuh-lan-dau-gianh-giai-sieu-cup-olympic-tin-hoc-2336.html",
   "https://iuh.edu.vn/vi/tin-tuc/sinh-vien-iuh-dua-cong-nghe-tiet-kiem-dien-vao-mo-hinh-nuoi-tom-thong-minh-2330.html",
   "https://iuh.edu.vn/vi/tin-tuc/tot-nghiep-iuh-sau-tam-bang-la-nhung-nam-thang-khong-bo-cuoc-2318.html",
@@ -5674,12 +5756,14 @@
   "https://tdmu.edu.vn/tin-tuc/cong-doan-doan-tn/dang-vien-tre-truong-dai-hoc-thu-dau-mot-chia-se-giai-phap-nang-cao-nang-luc-ngoai-ngu-gan-voi-quang-ba-van-hoa-viet-nam",
   "https://tdmu.edu.vn/tin-tuc/cong-doan-doan-tn/truong-dai-hoc-thu-dau-mot-co-04-ca-nhan-duoc-tuyen-duong-tai-lien-hoan-guong-mat-thu-linh-tre-va-giai-thuong-bo-cau-trang-nam-2026",
   "https://tdmu.edu.vn/tin-tuc/hop-tac-doi-ngoai-1/ky-niem-100-nam-ngay-sinh-chu-tich-fidel-castro-tiep-noi-tinh-doan-ket-dac-biet-viet-nam-cuba",
+  "https://tdmu.edu.vn/tin-tuc/hop-tac-doi-ngoai-1/thuc-day-hop-tac-dao-tao-trao-doi-sinh-vien-va-giang-vien-giua-truong-dai-hoc-thu-dau-mot-va-truong-dai-hoc-quoc-lap-dong-hoa",
   "https://tdmu.edu.vn/tin-tuc/hop-tac-doi-ngoai-1/truong-dai-hoc-thu-dau-mot-lam-viec-voi-to-chuc-assist-ve-hop-tac-dao-tao-ky-thuat-lap-dat-noi-that",
   "https://tdmu.edu.vn/tin-tuc/nghien-cuu-khoa-hoc/chia-se-kinh-nghiem-ung-dung-ai-trong-giang-day-khao-thi-va-nghien-cuu-khoa-hoc",
   "https://tdmu.edu.vn/tin-tuc/nghien-cuu-khoa-hoc/chuyen-gia-stanford-chia-se-kinh-nghiem-phat-trien-nang-luc-doi-moi-sang-tao-va-ung-dung-ai-trong-giao-duc-dai-hoc",
   "https://tdmu.edu.vn/tin-tuc/nghien-cuu-khoa-hoc/toa-dam-quoc-te-nhan-luc-doi-moi-sang-tao-thoi-ai-bai-hoc-tu-chuyen-gia-stanford",
   "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/hoi-nghi-trao-quyet-dinh-cong-tac-can-bo",
   "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/ky-niem-80-nam-ngay-toan-quoc-khang-chien-19-12-1946-19-12-2026-phat-huy-tinh-than-yeu-nuoc-y-chi-doc-lap-va-suc-manh-dai-doan-ket-toan-dan-toc",
+  "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/sinh-vien-le-nguyen-minh-quan-hai-nam-lien-tiep-nhan-hoc-bong-thuoc-chuong-trinh-trong-diem-quoc-gia-phat-trien-toan-hoc",
   "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/truong-dai-hoc-thu-dau-mot-dat-05-giai-tai-hoi-thi-giang-vien-day-gioi-mon-hoc-giao-duc-quoc-phong-va-an-ninh-nam-2026",
   "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/truong-dai-hoc-thu-dau-mot-gap-mat-quan-nhan-cuu-quan-nhan-nhan-ky-niem-82-nam-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam",
   "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/truong-dai-hoc-thu-dau-mot-tham-chuc-mung-cac-don-vi-quan-doi-nhan-ky-niem-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam",
@@ -5700,9 +5784,11 @@
   "https://ufm.edu.vn/thong-bao-v-v-to-chuc-hoi-dong-danh-gia-luan-an-tien-si-cap-truong-ncs-nguyen-xuan-bao-chau-2271.html",
   "https://ufm.edu.vn/tu-nang-luc-san-xuat-den-nang-luc-khai-thac-thi-truong-halal-ufm-dua-tri-thuc-khoa-hoc-vao-thuc-tien-doanh-nghiep-2310.html",
   "https://ufm.edu.vn/ufm-tham-gia-dien-dan-logistics-thanh-pho-dong-nai-nam-2026-2318.html",
+  "https://ufm.edu.vn/ufm-tien-phong-xay-dung-he-thong-ban-tin-dai-hoc-chuyen-nghiep-hien-dai-2323.html",
   "https://www.fit.hcmus.edu.vn/tin-tuc/c/thong-bao-he-chinh-quy",
   "https://www.fit.hcmus.edu.vn/tin-tuc/c/tot-nghiep-qui-trinh-thuc-hien",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/12-nam-dong-hanh-cung-vietnam-education-fund-tiep-suc-uoc-mo-sinh-vien-khoa-cong-nghe-thong-tin",
+  "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-dang-ky-nguyen-vong-ho-tro-de-tai-tot-nghiep-dot-bao-ve-07-va-08-2027",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-thong-bao-nop-bao-cao-tien-do-thuc-hien-de-tai-tot-nghiep-khoa-2023-dot-1-bao-ve-thang-3-2027",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-2023-dot-2-bao-ve-thang-7-2027",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-tham-du-hoi-thao-tu-giang-duong-den-doanh-nghiep-goc-nhin-thuc-te-qua-cac-du-an-cong-nghe-thong-tin",
@@ -5722,6 +5808,7 @@
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/v-v-nop-bao-cao-luan-van-do-an-tai-thu-vien-va-nop-ho-so-xet-tot-nghiep-doi-voi-cac-hvch-da-bao-ve-dot-thang-12-2026",
   "https://www.hoasen.edu.vn/32-bo-thiet-ke-tai-saigon-urban-street-fest-2026/",
   "https://www.hoasen.edu.vn/chuong-trinh-hoc-bong-dai-hoc-hoa-sen-nam-2027/",
+  "https://www.hoasen.edu.vn/cuoc-thi-nha-quan-tri-tai-ba-2026-hsu/",
   "https://www.hoasen.edu.vn/global-week-2026-hsu-hop-tac-nile-ve-day-bang-tieng-anh/",
   "https://www.hoasen.edu.vn/hoa-sen-mentoring-2026-viet-tiep-hanh-trinh-nghe-nghiep/",
   "https://www.hoasen.edu.vn/hoi-thao-nong-san-dong-bang-song-cuu-long/",
@@ -5730,6 +5817,7 @@
   "https://www.hoasen.edu.vn/hsu-global-week-2026-workshop-seminar-quoc-te/",
   "https://www.hoasen.edu.vn/hsu-tai-hoi-thao-quoc-te-icmrci-2026/",
   "https://www.hoasen.edu.vn/le-khai-giang-thac-si-dai-hoc-hoa-sen/",
+  "https://www.hoasen.edu.vn/phat-trien-nen-kinh-te-bac-tai-viet-nam/",
   "https://www.hoasen.edu.vn/phuong-thuc-xet-tuyen-dai-hoc-hoa-sen-nam-2027/",
   "https://www.hoasen.edu.vn/podcast-giai-ma-break-the-trap-mua-2/",
   "https://www.hoasen.edu.vn/sinh-vien-thiet-ke-do-hoa-hsu-tai-van-xuan-awards-2026/",
@@ -5756,10 +5844,6 @@
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0dLZUxvV2tJRUp4SFR2S08zVGx3eUFLM0Y0WU5lMnVQVF9hdk54WjkxS1pSdUVHQzhRaFpsX29JR090d2MtOEM3M09wVXZ1UHJXM28zX1BFcW43NnBuNmNScWRRcGxXRFpZWEY0d0UxejR5Zk1QOF9iTC04NWFNX1pMS3ZJT2VINzBySnN6YnpFTDdHM2oySUJpZEJ4TzhraHlPeG1aQWZpWTRFMXBhYkNkZTNCTG8?oc=5": {
    "real": "https://baolamdong.vn/hoc-sinh-lam-dong-gianh-cup-vang-tai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35-479002.html",
    "image": "https://daknong.1cdn.vn/thumbs/1200x630/2026/12/16/vna-potal-lam-dong-cau-hoc-tro-ngheo-gianh-huy-chuong-bac-cuoc-thi-olympic-tin-hoc-quoc-te-81886378-14-6-25(1).jpg"
-  },
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmppdE5vTllCZWcySzFWRU8xd1ZlcGRUeTVaOFo2MDRuRTdqeldnR2h3X2thd1RJMWpQRkIzR21LM01ZTlAyVHBtLTBuVGNOWVU1dFRYclpRTmRZUGtwQTRneXBxNUJYc2xQUjJVbW5idTRQNTlsU19IVm1oTlpwQ3ZEV0lacTM5QUZyQTlFeERtaVFFaktQTWhlNnJRV1JFem1aclNaM3d5cjExMm9KU3NJeHVJQzJFM0VINFlZTElsaFhnOThTUFgtMWFLSG9iMFlZbXUtb0ZlOFUwanc?oc=5": {
-   "real": "https://chinhsachcuocsong.vnanet.vn/phat-dong-hai-cuoc-thi-toan-quoc-ve-stem-tri-tue-nhan-tao-va-toan-hoc-bang-tieng-anh-cho-hoc-sinh/104730.html",
-   "image": "https://imgchinhsachcuocsong.vnanet.vn/MediaUpload/Medium/2026/12/15/172920-1797330357206_5688138920655529523_5688138920655529523_094e8811670c383de3ab94ea78353e38.jpg"
   },
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb3MzMVBNRm5oRy01dkkxc3pZbXRpSElPVUZSeVRnNFJ1NTRZWEhoakhObVF3bGhfZkV6OWRsYjRRQ1pJS3AwVDRxdGRPSmVmNjFwc0pDRkFuU0pwMVFPSmdxSTkyR2JhdjlNMjM1U3Y0NWVFWUVKWUFHeWoyWmZfZ1k5YnNYZ2NSaHRDT0poOWVac2YyU2pwd1J6MzV4cXg2RlppWUpPNlplVWhNSjlxMnFqTm5QR1AxNk5rY0NSVzlLRHI5bkJ0Tg?oc=5": {
    "real": "https://anninhthudo.vn/mo-rong-co-hoi-tham-gia-cho-hoc-sinh-ca-nuoc-voi-hai-cuoc-thi-toan-hoc-va-stem-ai-robotics-post679467.antd",
@@ -5789,10 +5873,6 @@
    "real": "https://congly.vn/vku-vo-dich-noi-dung-phan-mem-ma-nguon-mo-tai-olympic-tin-hoc-sinh-vien-toan-quoc-551613.html",
    "image": "https://cly.1cdn.vn/thumbs/1200x630/2026/12/11/bia(1).jpg"
   },
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1c0b3pWWlpMMTk2c1dFLXMxR3pUckNqTXZNMlg3cHByNVFyT3phQklBUGY3YzEybUNPNHZzUXNSR2FwN3dEVEdrd252d0dFV2p5bTE2VWdVcV96eWxxNFNVS2VPOGQ1dFZiYlJGZVdWVUtSam1VZ0x5SDNnSXlCRzY5MmhHMk5wR1hNV1pST25OWXZMRXEyOUlIaGlKNjFYV1ZNY0R4OEZvb3lFZjVBTDFCZThkM1FrNWtONFNsMlBXUFhxaDh4WmFEdXhhZl9YMHduTFo0RFlXUFZ1ek5JWEdOQQ?oc=5": {
-   "real": "https://baobacninhtv.vn/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc-quoc-te-icpc-asia-danang-2026-postid460125.bbg",
-   "image": "https://img.baobacninhtv.vn/Medias/6282/2026/12/12/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc.jpg?w=800&amp;h=354&amp;quality=100"
-  },
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHlfcXpIVFU1bEFCZDJOQ1h3MUpOQ3ExQTVfMldwZ1l2VmJlSG1kS0R6Z0JlTnduZzV5ZVlRODRIT21TM1kyblNydUlFVHRJVW54N2xObHhoLWdWc2I0TXZYR0FtMTZ3Z0tVcWpqRGxzQkhOQzNoSVRNX0o2Q3J6SGh6RFNtMHRqTVM4ekphZllTTFVEZExtQk5SM0VMWThpdU5oamRCLS1ZbWNzN3Z1TS1ER1Y?oc=5": {
    "real": "https://thanhnien.vn/bo-gd-dt-dat-giai-olympic-tin-hoc-sinh-vien-co-them-loi-the-tuyen-dung-185261211210423212.htm",
    "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/11/tnw-15144-1796995864819651295760-159-205-1279-2000-crop-1796997594616568478343.jpg"
@@ -5804,14 +5884,6 @@
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMTdkZ0hmZlh1LURhNjgydnBFd1JubnZzR1lsVHNrWjBYTUVWWVNwMlhFUnRVSjA5RG43Y0xLSC1yZkg3YmM3THFGQWYtdE1CTnF2WjlOemlXMERRMXNVSUlwVnpZcXFWSHVkX3BBUXJLX0xkQy1YVmZGMTFjZC1ZX2VwV2Z4c0FEOVAtNm1QR0Z6OHBSQko5V2hCbWVjUXRpUlZSaUNDTkg3NWhkYnpxa24weEtHakFoaEdCZ1FQSFhiQ3dheV9SVmZsRGZaVUsyaWlhMFMwbmZIY0dOS0hPZ1poZ2lMam9nNENxSi00cUhTOEN4MEVhLThtSnM?oc=5": {
    "real": "https://www.udn.vn/tin-tuc/chi-tiet/tong-ket-trao-giai-olympic-tin-hoc-procon-vietnam-va-icpc-asia-danang-2026-tai-vku-dhdn-thanh-tich-dau-an-noi-bat-cua-sinh-vien-dhdn",
    "image": ""
-  },
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxObklNOVgwSnQ3LUtrUkVnM1A3bG1GWklFemlSc2dSOUlyU0RmN3kxOS15Sy1CQnB6b1RCZW1FR2NEalVDZGJzNG9wVXkzLXg1cVBKMjJ2MXEwN0RXLS15YmlnZjBGQk5tX0FWb2s2RE9FTmJKajRvQ3JBN2JTTUNfUVpsTlQ5N0Y4MWsxMzV3VUJzSzdjSlJyV2JybmNhcjY0eUY2SW5ob3BpMHhyY2c?oc=5": {
-   "real": "https://sohuutritue.net.vn/da-nang-khai-mac-chuoi-olympic-tin-hoc-ai-sinh-vien-va-icpc-asia-2026-d441222.html",
-   "image": "https://media.sohuutritue.net.vn/resize/560x315/files/news/2026/12/08/da-nang-khai-mac-chuoi-olympic-tin-hoc-ai-sinh-vien-va-icpc-asia-2026-112336.jpg"
-  },
-  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYzNUai1TUmpLODlqcTNkSjJ3bFRpc1BiQWV3T0ptVWtaSDc0OG1iTzlQTWFKV3BSZkJFOFEzTk85YllHVzdEU0kxR1hKSnpNSDk0YTExOE9oRG9qLU10Y1kxa0lyNFlCVzVOS3ZxdF9VWHM5TXpNREEzUG5ST3hpc19UWG1IY3lJX0toN0Z0WE9odDBadk1nbkpITE9hOFlHRkRwT21LWU5hbk1nWXlESzM2UnhSdk5VeW4xTURzdTFHQXcwRFlmOXllQjV3VEZUQXFZc3VDNlEtNnEySExEZWVIWERYdw?oc=5": {
-   "real": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14637291-hon-200-van-dong-vien-san-sang-tranh-tai-tai-hoi-thao-sinh-vien-khoa-kien-truc-xay-dung",
-   "image": "https://file1.hutech.edu.vn/file/news/1_1355341797561084.jpg"
   },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTkxYbVBpc2ZTWGpUeFFfNldJRVhmOVA3TkhiaDNVUHcwcW5XRWZ4NzFPVFNCWEJsUmw0d3Z5RGo4OTMwbFN6dTN6RjNoaFpwMDZaTWZJMEdYMHVKdjNPTTNhTFloX1lscHhBYU1zR1B5dkhnQlhSeGxkbUFWRTJYTkVETHN0NWZwRjBQWWprcXR6TWg0V2Zuc0ZB?oc=5": {
    "real": "https://cafef.vn/co-hoi-cho-tai-xe-cong-nghe-o-tphcm-chuyen-doi-xe-dien-188261218094042402.chn",
@@ -5841,21 +5913,9 @@
    "real": "https://tuoitre.vn/35-doanh-nghiep-mang-hon-10000-co-hoi-viec-lam-den-sinh-vien-hang-hai-100261219162545724.htm",
    "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/19/viec-lam-4-17976718382771822743911-58-0-1367-2500-crop-1797672154684439799544.jpg"
   },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTC0wWTF4ZXV1TVF2WkFobW5IcmdXNWZFcS11NTJVc0lETWk3OW9HbEZIdm1LLW9EQnRDUnhpdy1fUmF6VXVFVXBpeERKbUhDTVU3T29YRkZ1bVN6VTJjSG56Q1htWFV6clhtZ2txY1pCY2puU0xlLVFJcjdWU2ZseXR3T3ZaMllKbmZ6bDQtdEJSbDBGYThsSEJlWUt0aVdCNmwtMkZ3ajJzNkhaNTZJ?oc=5": {
-   "real": "",
-   "image": ""
-  },
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDhmZ0NMZVBPb3dkdTlUU0NSQ3plYVFNN0NlQUZhSGhTTzZ6cV9jenJKcklwYndfZ2ZfMUFlZFUxanMzUG5IT09YYVA2blJJT05qUTRaTzNRZS1RNUhyejB0ZmFmZU80T0VGT2Z6alhIa1lLTDJreUNJUW5Kb0pGU0o3MDhvenVjNTV2dDY3UW50ZjZaTXktdW13NEl2YzFUbW5Ya090Z2ZlLWNFTlZvV213X0xHR2hfbmxsckhzOA?oc=5": {
    "real": "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm",
    "image": "https://cdnphoto.dantri.com.vn/nKF2vTwUtSuLYc95zrJgLEzsFvs=/zoom/1200_630/2026/12/18/sinh-vien-su-pham-1-cropped-1797611447994.jpg"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnJfLUR2Ynh3Zy1aLTVDR2pramRiaUZscGh4bDZBT0NaLXNKQnk5SERoaHF6dGppQ2xLcElDdWk4ODVnRUYtYUFMcDczVzV2TUEzUjJBR0I1NTlORlhaMDltUEZkdk01dnhvRzN4eWR2TnFMR3hNNWNQX1FYTG1tNkVfdVpUbjlSY1JmZ3M5aFJrZTVyQUN5WVJidTFwVjA?oc=5": {
-   "real": "https://baovanhoa.vn/ket-noi-hon-2-500-co-hoi-viec-lam-va-thuc-tap-cho-sinh-vien-dip-tet-2027.html",
-   "image": "https://cdn.baovanhoa.vn/1200x630/uploaded/images/2026/12/13/01a26dad-29a9-7b23-9bda-f8e65804a705.jpg"
-  },
-  "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSElWWVZjSTE4empJbHlvRmdZZjlab1hfRi1URTgwN3VGaXZfaUNoZjhfMXBVcEF2elA0OF9lbDZ2RGhJandOdEhfYXlNaHJsdU91cy03ZnlKd2tZM2g0aWd4eExiMjhCbU1wMEdMQ0I0RExBY3AtY0FKMUlTMkFEZnJVUGJzcFNVa2FNTlduU3ZIUWtVLXJtY3pnNjRPUld5R3F0azdwQzlTa1ljUEZDSUJDRkhGVWdQUnFiXzljLTdLZy10Y2FxNXBmWUlDU3EyTl9mMFVjWEFlWEIydTk2RS1ZUXVkNnhtR2xRaUcxdkdRVXk4ZS1DVXdUSHF5Y096WFMxTTB4U1Q?oc=5": {
-   "real": "",
-   "image": ""
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzhjSFJXQkV0VWdKU1ZvZjZFVFpXR2F0Z1RvLVgyRUNxZVNEVlBkX0VITk5lbGdlTVdEWk90QTB6ZmpGeWF6WXR6azNmdEpRSzl5d1VHY0FBQ2dzYks5RS1DZkJ4RFBtVWM2YmVBbGVjR0I1bVdtWHRXYlRiMVRqVFhwM2x3QW5Pb1Fvdml2VTcyZTNBZ1BUOUtpMmh2UQ?oc=5": {
    "real": "https://www.vietnam.vn/hon-80-du-an-tham-gia-cuoc-thi-khoi-nghiep-uda-startup-innovation-nam-2027",
@@ -5873,13 +5933,25 @@
    "real": "",
    "image": ""
   },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWMxRE9yRjNfRTJsSGYzSGVLaEFXQ0dLbmZyV2dlRHNwWVpuTlo1a18zb1dsOW5yaHFMOFgtNmc4NUN3R0trSGpaZFI3emJrQXc3VmFwZldzcEFkNVI2WEdibjc0eHcyQ1FkRFZzQ053WnpmeHRqUHZCV0R4WFk2TmstZUhtN2tQUW1mRWpTZHp2RkNCeFhFZFB4eGFoRVlkbzZjcllR?oc=5": {
-   "real": "https://www.sggp.org.vn/tphcm-mo-rong-doi-ngoai-nhan-dan-gan-ket-voi-khoa-hoc-cong-nghe-post887408.html",
-   "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/ohpohuo/2026_12_18/img-20261218-115604-3984-7205.jpg.webp"
-  },
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDJmWnhIT1B3YmdyVXdsQUJYWjVMa29YVzdLdGNlS1lkUHh4RElGLXFMSVg3LUprR3lWUXNwZEhxbF9FemI1bTRraGVqS0l3UVFiWVFqLVgyNkFNUHRYMTIxeTZhbWh1ZE9NSENxTzY5OG1hdmdIT0NFV0o5a0VHQTFYTXF6dXZzZFRUT3lQSzB1RTcyTFJQUVo0WWRDaXdwbXMxRkRPZUd3LXpBbjMxLXBIUTRiWURWRjRJenR5WnJ4dw?oc=5": {
    "real": "https://tapchidongnama.vn/be-mac-chuoi-su-kien-tranh-tai-hoc-thuat-va-cong-nghe-thong-tin-lon-nhat-nam-tai-da-nang-viet-nam/",
    "image": "https://tapchidongnama.vn/wp-content/uploads/2026/12/Doi-Vo-dich-DH-Tokyo_7530.webp"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LTHJkQ3ZRWmdWS19KeTRvVkRYNk1SNGVSTlJEWGhhcXRzajUxd21tcXJ0QzVZSEppQVhJZnlxbDFGVUJTaEMzWmhBb0QxUzVFWDlDVE03a1dPTkQyYmMtOXlkWWtERm8?oc=5": {
+   "real": "https://www.vietnam.vn/tphcm-cua-ngo-cua-kinh-te-su-kien",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/23/1797980936885_tphcm-5030-4509-jpg.webp"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0U4dlJEZVBSMC05SzZrdE9VM005RHBuelpWYWo4ak9yajZrT0FpVjdyajhicE1jaFdrNXA5Z19VcG9Hd2Fpd1JSX2Vhb25tcVdkbDdCT1hLTWVwZFB3U3lMa2pIWnZ6MHdHNzNTQ1RDWUNCN0tidDJ2WjhRNVlBU3RFODMwcWlFQ3dhTHVyMGN5S0RVOUxrTkgzVDFpQy1XWlFhZ1RZQmdPbVo3V2Y0T1BCb2psQWtXOFE?oc=5": {
+   "real": "https://www.vietnam.vn/so-khoa-hoc-va-cong-nghe-tp-hcm-cac-truong-dai-hoc-can-tham-gia-giai-bai-toan-moi-cua-thanh-pho",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/22/1797941502928_khtn-17979360510871387872195-314-0-1654-2560-crop-17979361758661949261130.jpeg"
+  },
+  "https://news.google.com/rss/articles/CBMiQEFVX3lxTE16OUlNeVgwTTBhNUotUXdFWlBjUDJNRkdoNG43WW0xVEFIVlhwVjlnZ2c0ckd0bkdlVE4xZnk3cnA?oc=5": {
+   "real": "https://vtvgo.vn/watch/52zA",
+   "image": "https://thumb.vtvdigital.org/transform?url=https://vtvgo-assets.vtvdigital.vn/assets/images/v2/metadata/20260820/2026082019/Yws8mfc535-AseanAIHackthon_VTVgo_Thumnail.webp"
+  },
+  "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkZiazB6VXJOZHpBM29rbzdUWWtCNkFaRVYzcVNLNXJqM3dYTzR1LUdwZFI1ck52a0VlbFo3X3d3OWhvbzlKWnU2cXdzTmhYZTdpdE1qZDdlLWhKLW0xQXI1V093SnZDT0Q3OTlmQ09ITEp3UUVmQU5Kd241YVVXY0o2aUoyWjRQb2lfVjhfUmhYbzhUT0sxMGF6X0tiazI0c212Ui1FMHNlOHBaM1BfejlWeW1sLVdtcGZBZUlzbGtJeFExazFYMGQ4ODRhSjdWRDhFNG1rb1pWcy0zM1RVbkVrczdzd285dk8xOS1jQ3RUOVh4Uk9rMUdnSG9YSmVvMFBpYUZoS0RVTlVHa0t5SWU4bno?oc=5": {
+   "real": "https://www.vietnam.vn/sinh-vien-truong-dai-hoc-cong-nghe-dat-cup-vang-ky-thi-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35-va-huy-chuong-bac-lap-trinh-sinh-vien-quoc-te-icpc-asia-danang",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/14/1797226602038_939670780_4195002657458765_1736651018330702796_n.jpeg"
   }
  }
 }
