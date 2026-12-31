@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "events": [
   {
    "id": "vibrant-hcmc-shopping-season",
@@ -170,141 +170,26 @@
    "trust_why": "listed on festdiary.com"
   },
   {
-   "id": "binh-thanh-culture-and-language-exchange-2026-12-30",
-   "title": "Bình Thạnh - Culture and Language Exchange",
-   "start": "2026-12-30",
-   "time": "18:30",
-   "venue": "Coffee Talk English - 258 NTL, 258 Nơ Trang Long, Phường 12, Bình Thạnh, Hồ Chí Minh 72312, Ho Chi Minh City",
-   "cat": "general",
-   "type": "social",
-   "url": "https://www.meetup.com/ho-chi-minh-city-language-culture-meetup/events/317773865/",
+   "id": "aws-re-invent-2026-recap-aws-sbg-uit-2026-12-31",
+   "title": "AWS re:Invent 2026 Recap | AWS SBG UIT",
+   "start": "2026-12-31",
+   "time": "15:00",
+   "venue": "Online",
+   "cat": "tech",
+   "type": "online",
+   "url": "https://www.meetup.com/aws-sbg-at-hcmc-university-of-information-technology/events/318027057/",
    "source": "meetup.com",
    "orgs": [
-    "Saigon Language & Culture Meetup"
+    "AWS SBG at HCMC - University of Information Technology",
+    "UIT"
    ],
    "seen_on": [
     "meetup.com"
    ],
-   "added": "2026-12-28",
-   "image": "https://secure.meetupstatic.com/photos/event/a/3/f/9/600_532121977.jpeg",
+   "added": "2026-12-31",
+   "image": "https://secure.meetupstatic.com/photos/event/d/d/a/d/600_537776749.jpeg",
    "trust": "medium",
    "trust_why": "listed on meetup.com, organizer named"
-  },
-  {
-   "id": "food-lovers-meetup-hcmc-buoi-gap-go-nhung-nguoi-yeu-am-thuc--2026-12-30",
-   "title": "Food Lovers Meetup HCMC / Buổi gặp gỡ Những người yêu ẩm thực tại Thành phố Hồ Chí Minh",
-   "start": "2026-12-30",
-   "time": "19:30",
-   "venue": "Terraviva Pizza & Italian Cuisine",
-   "cat": "general",
-   "type": "food",
-   "url": "https://allevents.in/ho-chi-minh-city/food-lovers-meetup-hcmc-buổi-gặp-gỡ-những-người-yêu-ẩm-thực-tại-thành-phố-hồ-chí-minh/200030848699918",
-   "source": "allevents.in",
-   "added": "2026-12-17",
-   "seen_on": [
-    "allevents.in"
-   ],
-   "image": "https://cdn-az.allevents.in/events9/banners/7ad90207f80163ac296f5bee2aeb343d1905bdf9cbead790b9b97ac2ea7c3545-rimg-w1200-h900-dc080808-gmir?v=1792282158",
-   "trust": "low",
-   "trust_why": "copied listing (allevents.in)"
-  },
-  {
-   "id": "live-music-wednesdays-at-cur8-free-entry-2026-12-30",
-   "title": "Live Music Wednesdays at CUR8 — Free Entry",
-   "start": "2026-12-30",
-   "time": "",
-   "venue": "CUR8 Saigon, 49 Phó Đức Chính, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "music",
-   "url": "https://www.eventbrite.co.uk/e/live-music-wednesdays-at-cur8-free-entry-tickets-2003547060191",
-   "source": "eventbrite.com",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196084432%2F3008819201118%2F1%2Foriginal.20261019-111406?crop=focalpoint&fit=crop&w=156&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ddadb67099aa37fd83c5f4249e0b98f5",
-   "seen_on": [
-    "eventbrite.com"
-   ],
-   "added": "2026-12-27",
-   "trust": "medium",
-   "trust_why": "listed on eventbrite.com"
-  },
-  {
-   "id": "open-cue-open-decks-wednesdays-2026-12-30",
-   "title": "Open CUE - Open Decks Wednesdays",
-   "start": "2026-12-30",
-   "time": "",
-   "venue": "Luu Bar, 108 Phạm Viết Chánh, Ho Chi Minh City, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "music",
-   "url": "https://www.eventbrite.sg/e/open-cue-open-decks-wednesdays-tickets-2002500987359",
-   "source": "eventbrite.com",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198511553%2F2985818851856%2F1%2Foriginal.20261123-045429?crop=focalpoint&fit=crop&w=156&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=04a8a1d52a64c91c8e0109ca9398ef18",
-   "seen_on": [
-    "eventbrite.com"
-   ],
-   "added": "2026-12-27",
-   "trust": "medium",
-   "trust_why": "listed on eventbrite.com"
-  },
-  {
-   "id": "runclub-outrun-the-comfort-zone-2026-12-30",
-   "title": "RUNCLUB - Outrun the Comfort Zone",
-   "start": "2026-12-30",
-   "time": "19:00",
-   "venue": "Circle-K (Next to Katinat)  - D7",
-   "cat": "general",
-   "type": "sports",
-   "url": "https://allevents.in/ho-chi-minh-city/runclub-outrun-the-comfort-zone/200031263141749",
-   "source": "allevents.in",
-   "added": "2026-12-17",
-   "seen_on": [
-    "allevents.in"
-   ],
-   "image": "https://cdn-az.allevents.in/events1/banners/482d40b11d53036b08f768053b169db5aa43cdd9ee91f4d446cffab2b3795c25-rimg-w1200-h900-dc181818-gmir?v=1796906089",
-   "trust": "low",
-   "trust_why": "copied listing (allevents.in)"
-  },
-  {
-   "id": "storytelling-event-2026-12-30",
-   "title": "Storytelling Event",
-   "start": "2026-12-30",
-   "time": "19:00",
-   "venue": "55/4B Phan Đăng Lưu, Cầu Kiệu, Hồ Chí Minh 550000, Vietnam, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "other",
-   "url": "https://www.meetup.com/vietnam-hikers-univini-social-club/events/317945142/",
-   "source": "meetup.com",
-   "orgs": [
-    "UniVini Social Club"
-   ],
-   "seen_on": [
-    "meetup.com"
-   ],
-   "added": "2026-12-27",
-   "image": "https://secure.meetupstatic.com/photos/event/1/e/a/e/600_536767854.jpeg",
-   "trust": "medium",
-   "trust_why": "listed on meetup.com, organizer named"
-  },
-  {
-   "id": "traction-hours-2026-12-30",
-   "title": "Traction Hours",
-   "start": "2026-12-30",
-   "time": "14:00",
-   "venue": "WORK X Coworking Space & Coffee, Thành phố Hồ Chí Minh",
-   "cat": "general",
-   "type": "other",
-   "url": "https://luma.com/hf75gkgg",
-   "source": "luma.com",
-   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/q7/d6b10d5c-bcfe-40cd-8cf0-eb52a08ef8a7.png",
-   "orgs": [
-    "CrowdPitch",
-    "Quynh Huong DUONG",
-    "Felix"
-   ],
-   "seen_on": [
-    "luma.com"
-   ],
-   "added": "2026-12-30",
-   "trust": "medium",
-   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "boardgame-night-d10-2026-12-31",
@@ -458,6 +343,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "new-year-eve-party-new-boosh-venue-2026-12-31",
+   "title": "NEW YEAR EVE PARTY - NEW BOOSH VENUE",
+   "start": "2026-12-31",
+   "time": "20:00",
+   "venue": "85 Cach Mang Thang 8, Ben Thanh",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/new-year-eve-party-new-boosh-venue/200031410617830",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
+   "image": "https://cdn-az.allevents.in/events4/banners/8f554a757f11d66db80a90cb2a17348e59dd120d419ed3d9acef97f4e3745aa0-rimg-w768-h960-dc080808-gmir?v=1798685490",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "nye-dj-ouch-manny-maham-crokay-2026-12-31",
    "title": "NYE: DJ Ouch!, Manny, Maham, Crokay",
    "start": "2026-12-31",
@@ -475,6 +378,24 @@
    "seen_on": [
     "eventbrite.com"
    ]
+  },
+  {
+   "id": "new-year-rooftop-party-boosh-2-2026-12-31",
+   "title": "New Year Rooftop Party - Boosh 2",
+   "start": "2026-12-31",
+   "time": "20:00",
+   "venue": "Boosh 2",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/new-year-rooftop-party-boosh-2/200031410617424",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9mN2YzOTFlNGYyOWU0NWExNTRmYmIzNmUxYzQ0MTI3NDhlZDg3YTZhM2RkOWQ3NzhiZjAyZTFkMzc5YTU0M2M0LXJpbWctdzEyMDAtaDE1MDAtZGNmOGQ4MjgtZ21pcj92PTE3OTg2ODU0ODQ.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "new-year-s-eve-party-at-sip-n-play-2026-12-31",
@@ -792,6 +713,24 @@
    ],
    "added": "2026-12-29",
    "image": "https://cdn-az.allevents.in/events5/banners/a80f1769a0552d4dd8065d6ed1df9cf60f568971b1631bb2d96e94a47a92ff90-rimg-w1200-h628-dc283828-gmir?v=1796716055",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "impact-connect-new-year-social-2027-01-01",
+   "title": "IMPACT CONNECT New Year' Social",
+   "start": "2027-01-01",
+   "time": "17:00",
+   "venue": "99 Nguyen Cuu Van, Binh Thanh, Ho Chi Minh City, Vietnam",
+   "cat": "general",
+   "type": "business",
+   "url": "https://allevents.in/ho-chi-minh-city/impact-connect-new-year-social/200031353149521",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zYzRiZGVlMmZhN2ViZGM5YWE2ZDYzNmVlMmVkMTViNTFmNDFhOTc2NzdlYTkxYzFjNjA2Njg0ZWRlODZhODI4LXJpbWctdzk2MC1oNTQwLWRjMjhiODU4LWdtaXI_dj0xNzk4NjIwODU4.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
   },
@@ -1372,6 +1311,29 @@
    "image": "https://secure.meetupstatic.com/photos/event/c/6/b/600_536883179.jpeg",
    "trust": "medium",
    "trust_why": "listed on meetup.com, organizer named"
+  },
+  {
+   "id": "g-o-a-t-gatherings-cny-x-tet-founders-networking-2027-01-04",
+   "title": "G.O.A.T. Gatherings: CNY x Tet Founders Networking 🐐🧧",
+   "start": "2027-01-04",
+   "time": "18:30",
+   "venue": "The Sentry C, Thành phố Hồ Chí Minh",
+   "cat": "tech",
+   "type": "meetup",
+   "url": "https://luma.com/0ymbd07r",
+   "source": "luma.com",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/7x/4e6a5acf-562c-4c0b-81a4-a4c5133cd920.png",
+   "orgs": [
+    "Reactor School",
+    "Tessa Neo",
+    "Khairul Rusydi"
+   ],
+   "seen_on": [
+    "luma.com"
+   ],
+   "added": "2026-12-31",
+   "trust": "medium",
+   "trust_why": "listed on luma.com, organizer named"
   },
   {
    "id": "monday-language-exchange-saigon-buddies-club-2027-01-04",
@@ -1977,6 +1939,28 @@
    "noimage": true
   },
   {
+   "id": "local-market-at-green-box-soma-x-weekend-hub-09-10-01-2027-01-09",
+   "title": "Local Market at Green Box/Soma x Weekend.Hub 09-10/01",
+   "start": "2027-01-09",
+   "time": "09:00",
+   "venue": "6 Đường Lê Văn Miến, Phường Thảo Điền, Thủ Đức, Hồ Chí Minh, Việt Nam",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://allevents.in/ho-chi-minh-city/local-market-at-green-box-soma-x-weekendhub-09-10-01/200031408098825",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
+   "image": "https://cdn-az.allevents.in/events8/banners/6c4c293b938c4b92ef24c6d8f7916cdbbf0a5d2557dd1fb95af243ff8b752f06-rimg-w960-h540-dc287858-gmir?v=1798655845",
+   "orgs": [
+    "Market Green Box/Soma",
+    "Weekend.Hub 09-10/01"
+   ],
+   "trust": "medium",
+   "trust_why": "copied listing (allevents.in), organizer named"
+  },
+  {
    "id": "newbie-foreigner-friendly-pickle-ball-community-2027-01-09",
    "title": "Newbie &foreigner friendly pickle ball community",
    "start": "2027-01-09",
@@ -2402,6 +2386,28 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "chuong-trinh-tap-huan-one-ueh-leadership-training-tu-duy-va--2027-01-11",
+   "title": "Chương trình tập huấn “One UEH Leadership Training: Tư duy và công cụ quản trị đại học”",
+   "start": "2027-01-11",
+   "time": "",
+   "venue": "UEH",
+   "cat": "general",
+   "type": "business",
+   "url": "https://www.ueh.edu.vn/su-kien/chuong-trinh-tap-huan-“one-ueh-leadership-training-tu-duy-va-cong-cu-quan-tri-dai-hoc”-79705",
+   "source": "UEH",
+   "image": "https://www.ueh.edu.vn/images/sdg/vi/sdg-4.png",
+   "campus": "UEH",
+   "orgs": [
+    "UEH"
+   ],
+   "seen_on": [
+    "UEH"
+   ],
+   "added": "2026-12-31",
+   "trust": "high",
+   "trust_why": "official organizer page"
+  },
+  {
    "id": "networking-night-connect-share-grow-in-hcmc-2027-01-11",
    "title": "Networking Night – Connect, Share & Grow in HCMC",
    "start": "2027-01-11",
@@ -2476,6 +2482,28 @@
    "added": "2026-12-21",
    "trust": "medium",
    "trust_why": "listed on eventbrite.com"
+  },
+  {
+   "id": "hoi-nghi-ai-bieu-vien-chuc-nguoi-lao-ong-ueh-nam-2027-2027-01-12",
+   "title": "Hội nghị Đại biểu viên chức, người lao động UEH năm 2027",
+   "start": "2027-01-12",
+   "time": "",
+   "venue": "UEH",
+   "cat": "general",
+   "type": "other",
+   "url": "https://www.ueh.edu.vn/su-kien/hoi-nghi-dai-bieu-vien-chuc-nguoi-lao-dong-ueh-nam-2027-79706",
+   "source": "UEH",
+   "image": "https://www.ueh.edu.vn/images/sdg/vi/sdg-16.png",
+   "campus": "UEH",
+   "orgs": [
+    "UEH"
+   ],
+   "seen_on": [
+    "UEH"
+   ],
+   "added": "2026-12-31",
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "mentorplus-ong-hanh-cung-vietnam-america-education-trade-mis-2027-01-12",
@@ -2573,6 +2601,28 @@
    "image": "https://cdn-az.allevents.in/events5/banners/b5898cd1308304a72e968f4986d94510c8f62e4342da4f74959ec68595ae600a-rimg-w960-h540-dc081808-gmir?v=1797941127",
    "trust": "low",
    "trust_why": "copied listing (allevents.in)"
+  },
+  {
+   "id": "ueh-awards-the-community-of-change-makers-2027-01-12",
+   "title": "UEH Awards: The Community of Change Makers",
+   "start": "2027-01-12",
+   "time": "",
+   "venue": "UEH",
+   "cat": "general",
+   "type": "ceremony",
+   "url": "https://www.ueh.edu.vn/su-kien/ueh-awards-the-community-of-change-makers-79707",
+   "source": "UEH",
+   "image": "https://www.ueh.edu.vn/images/sdg/vi/sdg-4.png",
+   "campus": "UEH",
+   "orgs": [
+    "UEH"
+   ],
+   "seen_on": [
+    "UEH"
+   ],
+   "added": "2026-12-31",
+   "trust": "high",
+   "trust_why": "official organizer page"
   },
   {
    "id": "std-nerd-snipe-introduction-to-rust-2027-01-12",
@@ -2765,6 +2815,24 @@
    "image": "https://secure.meetupstatic.com/photos/event/d/6/e/4/600_537595012.jpeg",
    "trust": "medium",
    "trust_why": "listed on meetup.com, organizer named"
+  },
+  {
+   "id": "thursday-street-art-club-graffiti-workshops-for-adults-2027-01-14",
+   "title": "Thursday Street Art Club - Graffiti workshops for adults",
+   "start": "2027-01-14",
+   "time": "19:30",
+   "venue": "Saigon Outcast",
+   "cat": "general",
+   "type": "arts",
+   "url": "https://allevents.in/ho-chi-minh-city/thursday-street-art-club-graffiti-workshops-for-adults/200031292008017",
+   "source": "allevents.in",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
+   "image": "https://cdn-az.allevents.in/events10/banners/41b0da391e3e4af1987a046ac5a198cf15763bbd6d03e919fb550faa08c13387-rimg-w1200-h628-dc080808-gmir?v=1797932476",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
   },
   {
    "id": "vico-circle-reimagining-plastic-2027-01-14",
@@ -3754,6 +3822,28 @@
    "trust": "medium",
    "trust_why": "listed on festdiary.com",
    "noimage": true
+  },
+  {
+   "id": "chien-dich-tet-tuyen-sinh-uit-2027-chinh-thuc-mo-ang-ky-cho--2027-01-31",
+   "title": "Chiến dịch Tết tuyển sinh UIT 2027 chính thức mở đăng ký cho sinh viên",
+   "start": "2027-01-31",
+   "time": "",
+   "venue": "UIT",
+   "cat": "general",
+   "type": "festival",
+   "url": "https://www.uit.edu.vn/bai-viet/chien-dich-tet-tuyen-sinh-uit-2027-chinh-thuc-mo-dang-ky-cho-sinh-vien",
+   "source": "UIT",
+   "campus": "UIT",
+   "orgs": [
+    "UIT"
+   ],
+   "seen_on": [
+    "UIT"
+   ],
+   "added": "2026-12-31",
+   "image": "https://www.uit.edu.vn/media/5a7c85fb63e20924_00_4d731a92_6c88f1d789.jpg",
+   "trust": "high",
+   "trust_why": "official organizer page, organizer named"
   },
   {
    "id": "echoing-trip-nt01-lai-thieu-by-night-31-01-2027-2027-01-31",
@@ -4912,6 +5002,24 @@
    "trust_why": "copied listing (allevents.in)"
   },
   {
+   "id": "analytica-vietnam-2027-2027-03-31",
+   "title": "analytica Vietnam 2027",
+   "start": "2027-03-31",
+   "time": "08:30",
+   "venue": "799 Nguyễn Văn Linh, Ho Chi Minh City, Vietnam 70000",
+   "cat": "general",
+   "type": "other",
+   "url": "https://allevents.in/ho-chi-minh-city/analytica-vietnam-2027/200031387147621",
+   "source": "allevents.in",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82MDFjOTFlNmNmNzUwMjE5NTViZmMwMzg3ODM5NDM2OWUzNjA4YjQ0OTE3YmM5ZDcxZTQ4NTJjMTg5ODg5NjMyLXJpbWctdzk2MC1oNDYxLWRjMDg5ODA4LWdtaXI_dj0xNzk4NDE0NTIx.webp",
+   "seen_on": [
+    "allevents.in"
+   ],
+   "added": "2026-12-31",
+   "trust": "low",
+   "trust_why": "copied listing (allevents.in)"
+  },
+  {
    "id": "ensci-ho-chi-minh-2027-int-conference-on-engineering-science-2027-05-05",
    "title": "EnSci Ho Chi Minh 2027 Int Conference on Engineering & Sciences, 05-06 May",
    "start": "2027-05-05",
@@ -5155,14 +5263,24 @@
  ],
  "news": [
   {
-   "title": "VietinBank AI Hackathon 2026: Gần 7.000 cán bộ tự tay xây dựng công cụ AI cho công việc của mình - Báo Điện tử An ninh Thủ đô",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFdVcGJDOElSN0pvTjh4aVpzOFNPT3RGcUZLS2lJMENEWkI0eENhbWJDTFRfSmJ2S0RnbG1oRjFBWE9VdVRnQXdLaG9sZzc2Z0x5eV9ubXlveXhWZ2Y3aFlfZEhGeENjZHNlZF90Rm92NVBKSmhURFBqZ3Z2SXJjZWdsN0tmTW15N2s1UGJMa05uOWpDYVE3SGdMWWZqbk9IenI2dFdPUWN1U1VJVU40T2RzdzZiTmNjdnJMS292d2JiOGExQ3FvZEdMSFlLZw?oc=5",
+   "title": "VietinBank AI Hackathon 2026: Gần 7.000 cán bộ làm chủ công nghệ AI cho công việc của mình - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTVRpZXAzQURwVGowR2VjRUpRYXljN2F3SXB4MFB6UjBDdTdIOGRXYVdDWkdOdDNiZ0J2TmF5MGNJWU8yVVV6R2pxLTQ5Nm42TWtJeDBDN0dMYl9obTV1cjRZTkhMWFhrcDQyaHl2N1QwcGRqTEJNbVdYeF9TTnpMXzhqREtYWE0xWHlRUjJ6ODNPdmZma3JfYVNRZHR1eDFsWjJIZHQtSHhnMkkySFY3RjVB?oc=5",
    "date": "2026-12-30",
-   "source": "Báo Điện tử An ninh Thủ đô",
+   "source": "Vietnam.vn",
    "cat": "tech",
    "kind": "competition",
-   "link": "https://anninhthudo.vn/vietinbank-ai-hackathon-2026-gan-7000-can-bo-tu-tay-xay-dung-cong-cu-ai-cho-cong-viec-cua-minh-post682052.antd",
-   "image": "https://cdn.anninhthudo.vn/images/TxdZwsk1Wx4jEL3aSnqVztY0m7Dezne23FkgOyUSslm4WeGsqt4Wkq8wdsaJLXA9pwCzU1X_Ssfa7HsFLF-OxQ/vtb-2667.png.webp"
+   "link": "https://www.vietnam.vn/vietinbank-ai-hackathon-2026-gan-7-000-can-bo-lam-chu-cong-nghe-ai-cho-cong-viec-cua-minh",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798602567711_picture1-09322296.jpg"
+  },
+  {
+   "title": "VietinBank AI Hackathon 2026: Gần 7.000 cán bộ tự tay xây dựng công cụ AI cho công việc của mình - SkyDoor News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekJ1b19HVW53UG1RR04yWk1RNVRpc2dENmlqa1pYd3pKRGRqMDZNTlBLcTVBOU5JRDB5UlpNX05XSjR2UU1BTzJNS1B4NGJRM2xyOGEyR2JsYTgzV3A2RHR5NmVQYjdtT3hqeVZLSFNPSEpsaVhMQ3JubUVtREhxVEpLVGxSc0w0dW1yaUVxekxqSTlKT29mVy05MjVMN3hTRTJJRWwwR1o?oc=5",
+   "date": "2026-12-30",
+   "source": "SkyDoor News",
+   "cat": "tech",
+   "kind": "competition",
+   "link": "https://tin.skydoor.net/news/da-nang/vietinbank-ai-hackathon-2026-gan-7000-can-bo-tu-tay-xay-dung-8507527",
+   "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/ctg3-179853580761183913581-1798536097679-17985360980651403180023-20-0-350-528-crop-17985361098202085411860.png"
   },
   {
    "title": "8 sự kiện tiêu biểu về khoa học, công nghệ năm 2026 - Tạp chí Diễn đàn Doanh nghiệp",
@@ -5174,13 +5292,13 @@
    "image": "https://dddn.1cdn.vn/thumbs/1200x630/2026/12/29/2aobormovtzhlithvzelne1gk0cahptb9kyxrass.jpg"
   },
   {
-   "title": "Otaku Festival 2026 kết nối cộng đồng yêu văn hóa Nhật Bản tại TP. Hồ Chí Minh - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHh6cUY3NlZHUkhlaGZvcFFhSmlSU05vOGRsakVMS1NYRGU2OEVpQTl1SzE4X1hkRTI0S05qUWRWZWFhMl9nS3dlNF9MWURmV2NUUC00RzlTd1JDQ1JKUkszYTFXZkYzZk5sMTI4OE91Qm5oZ21seTBtcnp3d19FUHNIY0cyTGN4RFB0bUZsX2o1eHJzRkRIaFhCX2tuc1owamc?oc=5",
+   "title": "Otaku Festival 2026 kết nối cộng đồng yêu văn hóa Nhật Bản tại TP. Hồ Chí Minh - HTV",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZE92dnVLbUVZWEtBTHJCbWxLekdjNVJpdURMYVBsLVhuSll5LWkzQ1h4QjBnYjhHdV9hNGdtalBjUHo4NVotZ0Z5ZDZpT0x1RnRrYndtcWw0Ynk5R0tKOFd1RjlEVDBNVnZfazMtRlhIRUE4S3dxUE5tMHVGRGhYSnd4QjJzeXZzcXpNZG1QbklnYXotclJHNmtYQ212T2V2QVZ4c0EzNGowMFdlTi1ZQmc1VEVudw?oc=5",
    "date": "2026-12-29",
-   "source": "Vietnam.vn",
+   "source": "HTV",
    "cat": "games",
-   "link": "https://www.vietnam.vn/otaku-festival-2026-ket-noi-cong-dong-yeu-van-hoa-nhat-ban-tai-tp-ho-chi-minh",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798532930715_11h30-le-hoi-otaku-sac-mau-nhat-ban-ok-transfer25-jpg-1798529187239295227557-63-0-1068-1920-crop-17985292097961327086141.jpeg"
+   "link": "https://htv.vn/otaku-festival-2026-ket-noi-cong-dong-yeu-van-hoa-nhat-ban-tai-tp-ho-chi-minh-222261229143103366.htm",
+   "image": "https://htv.mediacdn.vn/zoom/1200_630/155334506109014016/2026/12/29/11h30-le-hoi-otaku-sac-mau-nhat-ban-ok-transfer25-jpg-1798529187239295227557-63-0-1068-1920-crop-17985292097961327086141.jpg"
   },
   {
    "title": "5 ý tưởng nổi bật tại cuộc thi online ‘Sinh viên Thế hệ mới 2026’ - https://thuonghieusanpham.vn/",
@@ -5191,16 +5309,6 @@
    "campus": true,
    "link": "https://thuonghieusanpham.vn/5-y-tuong-noi-bat-tai-cuoc-thi-online-sinh-vien-the-he-moi-2026",
    "image": "https://img.thuonghieusanpham.vn/img/TAPCHI_THSP/20261229/file_manager/28-12-2026/pic-3_1798536210.jpg"
-  },
-  {
-   "title": "Nam sinh Xây dựng giành Giải thưởng CSC Award 2026 trị giá 150 triệu đồng - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTZHaDJwMXVlTEpZVnc3NVc3TU42SDY3OTN0NmpTaUs5Y3FZVEk4SEF3SUxNU2dRY3A2NENjMG9WNjVqWVB3c3d5UWo0S2hVLUpJR25sSkFWOWx0UWJtWFI3RlV1YzgxZW40M3NzcVBlTU1hdjRVZVQ5bXdHWWZCekQtaWMzOUFBRllOWWl2cUk1R0RNSzhzRDBSQkI?oc=5",
-   "date": "2026-12-29",
-   "source": "Vietnam.vn",
-   "cat": "tech",
-   "kind": "competition",
-   "link": "https://www.vietnam.vn/nam-sinh-xay-dung-gianh-giai-thuong-csc-award-2026-tri-gia-150-trieu-dong",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798554005647_img-5869-jpg.webp"
   },
   {
    "title": "Giảng viên Đại học Bách khoa Hà Nội gây tranh cãi vì cách dùng từ ngữ đối với sinh viên vắng mặt tại sự kiện - Tin tức 24h",
@@ -5309,16 +5417,6 @@
    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/8/12/a71daf9a59194503bb08c69090a78c3d"
   },
   {
-   "title": "5 đội ghi dấu ấn tại Chung kết Hackathon ERP trên nền tảng 1C - Báo VietNamNet",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVI1RFZZRHR4dXFhMHNnbWZqbF9lSi1KQkpxdG1aN3JFbzB1YVkxMWlBN0d5ZURtcnlBOVpuNk9pdndIMmpwTXJRcnZ6dzhuOEJyYkV0VGd4LWxUWTFEWFhYRkpLLUxRRHBvSU5NYWpXay1GOWNLZUlEalpIcDltN1RVd0NQdzVDOG15N09qcTRaRGtEU0xJbVlRcDc?oc=5",
-   "date": "2026-12-25",
-   "source": "Báo VietNamNet",
-   "cat": "tech",
-   "kind": "competition",
-   "link": "https://vietnamnet.vn/5-doi-ghi-dau-an-tai-chung-ket-hackathon-erp-tren-nen-tang-1c-2588569.html",
-   "image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/25/5-doi-ghi-dau-an-tai-chung-ket-hackathon-erp-tren-nen-tang-1c-1728.jpeg?width=0&s=6ENg0I5D3TNOgo9WfVVUxQ"
-  },
-  {
    "title": "Dấu ấn kép của Hà Nội trong 10 sự kiện khoa học và công nghệ nổi bật năm 2026 - Baodautu.vn",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjE2Y2s1Vi1HWWE5R0NzMWFaa0lqRTRrZUZkek1wdXg2Z1ZaQmpiN1cyVXkwU04yRzVHNVVFekY2cTZKcHFadjdnaUlwNkxmcWFXMVE0alQ2MnkzRmFLZHRBQkxRSkMtNkpYcy00UUFuWjNjV3ZBN2Z1ZzZiVlZOeXZtUUlRR29IWVh1RjlVenVXQ3NzemdrdHVFS3k5N2UwNkZTdVFPbFdEMGhTUjVj?oc=5",
    "date": "2026-12-24",
@@ -5328,13 +5426,22 @@
    "image": "https://media.baodautu.vn/thumb_x470x250/Images/honghanh/2026/12/23/dau-an-kep-cua-ha-noi-trong-10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-20261798040356.jpg"
   },
   {
-   "title": "10 sự kiện Khoa học và Công nghệ nổi bật năm 2026 - Tạp chí Diễn đàn Doanh nghiệp",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckRxTWJRaHVZa1BKbWpXSkEzanN0enE1bGZqbXlGUkVfbGFDUTFzUWp5eXktMUpFOWphLXFneVRTSzBWaHAtY25QTU5jMEFQcGg5dnN1OTdmTnRXSGpILU9LUWVFcXEyOERLQXV1RVdxVXpMeHBDVjlfZlVPWHQ2MVZVSUw5Tm52blRCYW5CcVl3NGYwaUlNLQ?oc=5",
-   "date": "2026-12-24",
-   "source": "Tạp chí Diễn đàn Doanh nghiệp",
+   "title": "10 sự kiện khoa học và công nghệ nổi bật năm 2026 của Việt Nam - Báo Dân trí",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0E5X0JCWFNHckJqdjlibFF1Q0tnUXZIQ1djdFhINmJEWE92TDVlWUtEaS14MWpYMDgxSjJIU0hxMWkxSDZSUjJtUmpwRGJPLTdZNnp1cFFKazI1NElKcVVnLVJxYndVcjJBX1N3bC1lVElMeF9LWWU5SzRyMEtqUGtFY0tLNnVzM1dQZHV5LWYxd2RvdVdGTUI5cURFdFdfd1JsalNjY0EwMktSTXI4Tk5iWXFkZw?oc=5",
+   "date": "2026-12-23",
+   "source": "Báo Dân trí",
    "cat": "tech",
-   "link": "https://diendandoanhnghiep.vn/10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-10189439.html",
-   "image": "https://dddn.1cdn.vn/thumbs/1200x630/2026/12/23/nha_bao_ha_hong_chu_nhiem_cau_lac_bo_nha_bao_khcn_da_cong_bo_10_su_kien_khcn_noi_bat_nam_2026.jpg"
+   "link": "https://dantri.com.vn/khoa-hoc/10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-cua-viet-nam-20261223175938704.htm",
+   "image": "https://cdnphoto.dantri.com.vn/GBVFVZhFzqJyC8oKOdKF9F2BLXc=/zoom/1200_630/2026/12/23/cong-bo-10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-edited-cropped-1798023455198.jpg"
+  },
+  {
+   "title": "Công bố 10 sự kiện khoa học, công nghệ nổi bật năm 2026 - BÁO SÀI GÒN GIẢI PHÓNG",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1BHQ0p1NUN1MGNhYndVaVIzcmZhdkRxNGNDZGtSSWxYVDA3OTFmRmgwMjMtUl95SVZCVXBvbWtESVZHSUJUNU9hMEhsd250eldyY2c0enlqSFpUQk5vNTdGQ19zQlpBaDIxbUZlbTJXVk9yU0I4VzdUSld3WThfNFVwRFVULVhDZFgwNGZnSEJGZzQxdEVpZWZB?oc=5",
+   "date": "2026-12-23",
+   "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+   "cat": "tech",
+   "link": "https://www.sggp.org.vn/cong-bo-10-su-kien-khoa-hoc-cong-nghe-noi-bat-nam-2026-post888253.html",
+   "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/bcgmbliv/2026_12_23/2-1637-7527.jpeg.webp"
   },
   {
    "title": "Sở Khoa học và Công nghệ TP.HCM: Các trường đại học cần tham gia giải bài toán mới của thành phố - Báo Tuổi Trẻ",
@@ -5383,16 +5490,6 @@
    "kind": "competition",
    "link": "https://baodanang.vn/hon-80-du-an-tham-gia-cuoc-thi-khoi-nghiep-uda-startup-innovation-nam-2027-3362011.html",
    "image": "https://bqn.1cdn.vn/thumbs/1200x630/2026/12/18/donhg-a(1).jpg"
-  },
-  {
-   "title": "Học sinh Lâm Đồng giành Cúp Vàng tại Olympic Tin học Sinh viên Việt Nam lần thứ 35 - Báo Lâm Đồng",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0dLZUxvV2tJRUp4SFR2S08zVGx3eUFLM0Y0WU5lMnVQVF9hdk54WjkxS1pSdUVHQzhRaFpsX29JR090d2MtOEM3M09wVXZ1UHJXM28zX1BFcW43NnBuNmNScWRRcGxXRFpZWEY0d0UxejR5Zk1QOF9iTC04NWFNX1pMS3ZJT2VINzBySnN6YnpFTDdHM2oySUJpZEJ4TzhraHlPeG1aQWZpWTRFMXBhYkNkZTNCTG8?oc=5",
-   "date": "2026-12-16",
-   "source": "Báo Lâm Đồng",
-   "cat": "tech",
-   "kind": "competition",
-   "link": "https://baolamdong.vn/hoc-sinh-lam-dong-gianh-cup-vang-tai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35-479002.html",
-   "image": "https://daknong.1cdn.vn/thumbs/1200x630/2026/12/16/vna-potal-lam-dong-cau-hoc-tro-ngheo-gianh-huy-chuong-bac-cuoc-thi-olympic-tin-hoc-quoc-te-81886378-14-6-25(1).jpg"
   }
  ],
  "checked_articles": [
@@ -5453,6 +5550,7 @@
   "https://eiu.edu.vn/tin-tuc/eiu-gioi-thieu-he-sinh-thai-giao-duc-va-doi-moi-sang-tao-tai-hoi-nghi-thanh-pho-hoc-tap-asean-2026/",
   "https://eiu.edu.vn/tin-tuc/eiu-ket-noi-chuyen-gia-nham-chia-se-goc-nhin-ve-esg-va-phat-trien-ben-vung/",
   "https://eiu.edu.vn/tin-tuc/eiu-smu-ssp-winter-programme-2026-khep-lai-hanh-trinh-hoc-tap-kham-pha-va-ket-noi-tai-viet-nam/",
+  "https://eiu.edu.vn/tin-tuc/eiu-to-chuc-workshop-dinh-huong-cho-thi-sinh-eiu-data-challenge-2027/",
   "https://eiu.edu.vn/tin-tuc/eiu-trien-khai-chuong-trinh-dao-tao-ai-gan-voi-hoat-dong-quan-tri-doanh-nghiep/",
   "https://eiu.edu.vn/tin-tuc/eiu-trien-khai-thu-gom-pin-da-qua-su-dung-nham-lan-toa-y-thuc-song-xanh/",
   "https://eiu.edu.vn/tin-tuc/eiu-va-dai-hoc-khon-kaen-thai-lan-tang-cuong-ket-noi-thong-qua-cac-hoat-dong-hoc-tap-va-trai-nghiem-thuc-tien/",
@@ -5608,6 +5706,7 @@
   "https://www.fit.hcmus.edu.vn/tin-tuc/c/thong-bao-he-chinh-quy",
   "https://www.fit.hcmus.edu.vn/tin-tuc/c/tot-nghiep-qui-trinh-thuc-hien",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/12-nam-dong-hanh-cung-vietnam-education-fund-tiep-suc-uoc-mo-sinh-vien-khoa-cong-nghe-thong-tin",
+  "https://www.fit.hcmus.edu.vn/tin-tuc/d/apcs-ky-niem-20-nam-tien-phong-doi-moi-vuon-toi-tam-cao-moi",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-dang-ky-nguyen-vong-ho-tro-de-tai-tot-nghiep-dot-bao-ve-07-va-08-2027",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-thong-bao-nop-bao-cao-tien-do-thuc-hien-de-tai-tot-nghiep-khoa-2023-dot-1-bao-ve-thang-3-2027",
   "https://www.fit.hcmus.edu.vn/tin-tuc/d/cq-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-2023-dot-2-bao-ve-thang-7-2027",
@@ -5637,6 +5736,7 @@
   "https://www.hoasen.edu.vn/hsu-ctump-xuc-tien-nghien-cuu-xuyen-nganh-sao-chep/",
   "https://www.hoasen.edu.vn/hsu-global-week-2026-quoc-te-hoa-giao-duc/",
   "https://www.hoasen.edu.vn/hsu-global-week-2026-workshop-seminar-quoc-te/",
+  "https://www.hoasen.edu.vn/hsu-ra-mat-vien-giao-duc-tien-tien-va-cong-nghiep-van-hoa/",
   "https://www.hoasen.edu.vn/hsu-tai-hoi-thao-quoc-te-icmrci-2026/",
   "https://www.hoasen.edu.vn/le-khai-giang-thac-si-dai-hoc-hoa-sen/",
   "https://www.hoasen.edu.vn/phat-trien-nen-kinh-te-bac-tai-viet-nam/",
@@ -5662,10 +5762,6 @@
   "https://www.sgu.edu.vn/truong-dai-hoc-sai-gon-to-chuc-le-khai-giang-khoa-dau-tien-chuong-trinh-cu-nhan-lien-ket-quoc-te-sgu-tiis/"
  ],
  "news_cache": {
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0dLZUxvV2tJRUp4SFR2S08zVGx3eUFLM0Y0WU5lMnVQVF9hdk54WjkxS1pSdUVHQzhRaFpsX29JR090d2MtOEM3M09wVXZ1UHJXM28zX1BFcW43NnBuNmNScWRRcGxXRFpZWEY0d0UxejR5Zk1QOF9iTC04NWFNX1pMS3ZJT2VINzBySnN6YnpFTDdHM2oySUJpZEJ4TzhraHlPeG1aQWZpWTRFMXBhYkNkZTNCTG8?oc=5": {
-   "real": "https://baolamdong.vn/hoc-sinh-lam-dong-gianh-cup-vang-tai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35-479002.html",
-   "image": "https://daknong.1cdn.vn/thumbs/1200x630/2026/12/16/vna-potal-lam-dong-cau-hoc-tro-ngheo-gianh-huy-chuong-bac-cuoc-thi-olympic-tin-hoc-quoc-te-81886378-14-6-25(1).jpg"
-  },
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUszRVpmcWJTbnREUGYtWUUxT3ZSLWxHQUZaQmEtNmNEazR3aTk3NU12SWdmbzAyYjk1b2VUNlJIdUJadlhnMFlWWkhzd0t1U1F3X3pPLU9yLVdLcEF0cl9jYVgwbFZuR3E2aTZtSVJUYmNHcDdLV2lkMzR1YmpPY1RB?oc=5": {
    "real": "https://www.sggp.org.vn/muctim/mua-he-teen-ru-nhau-di-cosplay-post21328.html",
    "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/saizos/471584752817336320/2023/6/23/cover-2-1687517591491567152038.png.webp"
@@ -5678,10 +5774,6 @@
    "real": "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm",
    "image": "https://cdnphoto.dantri.com.vn/nKF2vTwUtSuLYc95zrJgLEzsFvs=/zoom/1200_630/2026/12/18/sinh-vien-su-pham-1-cropped-1797611447994.jpg"
   },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckRxTWJRaHVZa1BKbWpXSkEzanN0enE1bGZqbXlGUkVfbGFDUTFzUWp5eXktMUpFOWphLXFneVRTSzBWaHAtY25QTU5jMEFQcGg5dnN1OTdmTnRXSGpILU9LUWVFcXEyOERLQXV1RVdxVXpMeHBDVjlfZlVPWHQ2MVZVSUw5Tm52blRCYW5CcVl3NGYwaUlNLQ?oc=5": {
-   "real": "https://diendandoanhnghiep.vn/10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-10189439.html",
-   "image": "https://dddn.1cdn.vn/thumbs/1200x630/2026/12/23/nha_bao_ha_hong_chu_nhiem_cau_lac_bo_nha_bao_khcn_da_cong_bo_10_su_kien_khcn_noi_bat_nam_2026.jpg"
-  },
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYWVMRHNLTGhKR0xxaVhmeV8tS1c1cnRBcmdwVjEtUjBMY0VJWG5JaUNKTS1wMnh3Q2Y1UkZyajRBZXNxUGE3VkRCMk5EYWRZcXB6S2pOaF9ZNUo4RUhoOWRVZE5MSmZwZWtKSmczdkdFNldXUzZpaTk4TklOdXhjZXQ1QlZWTGUycVI4VndWLXZaOFhHNGFWelRoRkhGUk1NTThzWmN6QS0tRWVNaUJhVEJ6b04tWnNQOVVzbXZGVFBHRjhTVGtYQ09JeXdtb1ZFRlE?oc=5": {
    "real": "https://tuoitre.vn/so-khoa-hoc-va-cong-nghe-tphcm-cac-truong-dai-hoc-can-tham-gia-giai-bai-toan-moi-cua-thanh-pho-100261222174548497.htm",
    "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/khtn-17979360510871387872195-314-0-1654-2560-crop-17979361758661949261130.jpg"
@@ -5689,10 +5781,6 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ1Y1aGV0aTFnQ1VpY3NnZHNmUmlTU19oVkxhR1dtSThqOWFmUVEwTXp3VW9nZDgwOHU3ZHJ2LUFDTWVXQlc5QVhpd3V1RUJMS3lVNXZwT3ZXLS1COEJZdXNDeE80TndKTGhyZ1U3dEVZVzNTbWhlbjBMc3p4SGpOZGluYkNMbmZSVm5QY2lUVG9UdlNaVHc5NmxKOU9lMzBSV0N5QVlGZTR2NHBq?oc=5": {
    "real": "https://baodanang.vn/hon-80-du-an-tham-gia-cuoc-thi-khoi-nghiep-uda-startup-innovation-nam-2027-3362011.html",
    "image": "https://bqn.1cdn.vn/thumbs/1200x630/2026/12/18/donhg-a(1).jpg"
-  },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVI1RFZZRHR4dXFhMHNnbWZqbF9lSi1KQkpxdG1aN3JFbzB1YVkxMWlBN0d5ZURtcnlBOVpuNk9pdndIMmpwTXJRcnZ6dzhuOEJyYkV0VGd4LWxUWTFEWFhYRkpLLUxRRHBvSU5NYWpXay1GOWNLZUlEalpIcDltN1RVd0NQdzVDOG15N09qcTRaRGtEU0xJbVlRcDc?oc=5": {
-   "real": "https://vietnamnet.vn/5-doi-ghi-dau-an-tai-chung-ket-hackathon-erp-tren-nen-tang-1c-2588569.html",
-   "image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/25/5-doi-ghi-dau-an-tai-chung-ket-hackathon-erp-tren-nen-tang-1c-1728.jpeg?width=0&s=6ENg0I5D3TNOgo9WfVVUxQ"
   },
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0RuODFUNWl4czZLT3M3U2k5MURzUzFXcnpUSm10YXZQZGxXZmVOZjROTnlEWDFVdUw2ZDYyRWZ3MkkyNnJuczVSdVQ3bmJRZ2N4bGMyNWYxTVExbzhPalR0bHZjdWl2b1JVOWJZOHE3eWE0RElldUk2WXotM1QwbTlwUjh3REM5TzN2OEl2SGt4YW0xYXZPTzRDNk8?oc=5": {
    "real": "https://www.vietnam.vn/gam-esports-lam-moi-doi-hinh-huong-toi-chinh-phuc-dau-truong-quoc-te-2027",
@@ -5746,25 +5834,33 @@
    "real": "https://www.24h.com.vn/giao-duc/giang-vien-dai-hoc-bach-khoa-ha-noi-gay-tranh-cai-vi-cach-dung-tu-ngu-doi-voi-sinh-vien-vang-mat-tai-su-kien-c216a1822956.html",
    "image": "https://cdn.24h.com.vn/upload/4-2026/images/2026-12-28/1798449218-936-thumbnail-width740height495_anh_cat_3_2-auto-crop-watermark.jpg"
   },
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFdVcGJDOElSN0pvTjh4aVpzOFNPT3RGcUZLS2lJMENEWkI0eENhbWJDTFRfSmJ2S0RnbG1oRjFBWE9VdVRnQXdLaG9sZzc2Z0x5eV9ubXlveXhWZ2Y3aFlfZEhGeENjZHNlZF90Rm92NVBKSmhURFBqZ3Z2SXJjZWdsN0tmTW15N2s1UGJMa05uOWpDYVE3SGdMWWZqbk9IenI2dFdPUWN1U1VJVU40T2RzdzZiTmNjdnJMS292d2JiOGExQ3FvZEdMSFlLZw?oc=5": {
-   "real": "https://anninhthudo.vn/vietinbank-ai-hackathon-2026-gan-7000-can-bo-tu-tay-xay-dung-cong-cu-ai-cho-cong-viec-cua-minh-post682052.antd",
-   "image": "https://cdn.anninhthudo.vn/images/TxdZwsk1Wx4jEL3aSnqVztY0m7Dezne23FkgOyUSslm4WeGsqt4Wkq8wdsaJLXA9pwCzU1X_Ssfa7HsFLF-OxQ/vtb-2667.png.webp"
-  },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjF0RHF0QVFmcERSdzNkN0xTcG5mVFBVNzFLUlY1ck0zZlJOc2pnSkY2QkJUSkVOUUUxa0RScDRrUGJDSndSS0laTXNPR0lkQktuclZDejlLbFhaLUwwcDU5TWZhVDZzbDhXdGdVaF8zckVSYUtBRjdwNDdmcUZES2hTSjhkR0tHUnFjYUZyTC0zWS1tblNoVEln?oc=5": {
    "real": "https://diendandoanhnghiep.vn/8-su-kien-tieu-bieu-ve-khoa-hoc-cong-nghe-nam-2026-10189664.html",
    "image": "https://dddn.1cdn.vn/thumbs/1200x630/2026/12/29/2aobormovtzhlithvzelne1gk0cahptb9kyxrass.jpg"
-  },
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHh6cUY3NlZHUkhlaGZvcFFhSmlSU05vOGRsakVMS1NYRGU2OEVpQTl1SzE4X1hkRTI0S05qUWRWZWFhMl9nS3dlNF9MWURmV2NUUC00RzlTd1JDQ1JKUkszYTFXZkYzZk5sMTI4OE91Qm5oZ21seTBtcnp3d19FUHNIY0cyTGN4RFB0bUZsX2o1eHJzRkRIaFhCX2tuc1owamc?oc=5": {
-   "real": "https://www.vietnam.vn/otaku-festival-2026-ket-noi-cong-dong-yeu-van-hoa-nhat-ban-tai-tp-ho-chi-minh",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798532930715_11h30-le-hoi-otaku-sac-mau-nhat-ban-ok-transfer25-jpg-1798529187239295227557-63-0-1068-1920-crop-17985292097961327086141.jpeg"
   },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHBKUDRRZm9ZYkxJU1FJN2hxcUZxOW03bk9vekV1b1VDX052bFBkVjdJYlJZc1ctQnIzSU1aX3ZiOVg4RlR1a3JVVXVHMS0zOEwtQlFINXBfY2RxRTJfRnFDeTlHcG82V3RlazQ3cUtjWnIxYjVyZ3NrZ1ZXSGlRdDRYcy1ENmY1UElaUkFfT0psMVMySFBV?oc=5": {
    "real": "https://thuonghieusanpham.vn/5-y-tuong-noi-bat-tai-cuoc-thi-online-sinh-vien-the-he-moi-2026",
    "image": "https://img.thuonghieusanpham.vn/img/TAPCHI_THSP/20261229/file_manager/28-12-2026/pic-3_1798536210.jpg"
   },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTZHaDJwMXVlTEpZVnc3NVc3TU42SDY3OTN0NmpTaUs5Y3FZVEk4SEF3SUxNU2dRY3A2NENjMG9WNjVqWVB3c3d5UWo0S2hVLUpJR25sSkFWOWx0UWJtWFI3RlV1YzgxZW40M3NzcVBlTU1hdjRVZVQ5bXdHWWZCekQtaWMzOUFBRllOWWl2cUk1R0RNSzhzRDBSQkI?oc=5": {
-   "real": "https://www.vietnam.vn/nam-sinh-xay-dung-gianh-giai-thuong-csc-award-2026-tri-gia-150-trieu-dong",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798554005647_img-5869-jpg.webp"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTVRpZXAzQURwVGowR2VjRUpRYXljN2F3SXB4MFB6UjBDdTdIOGRXYVdDWkdOdDNiZ0J2TmF5MGNJWU8yVVV6R2pxLTQ5Nm42TWtJeDBDN0dMYl9obTV1cjRZTkhMWFhrcDQyaHl2N1QwcGRqTEJNbVdYeF9TTnpMXzhqREtYWE0xWHlRUjJ6ODNPdmZma3JfYVNRZHR1eDFsWjJIZHQtSHhnMkkySFY3RjVB?oc=5": {
+   "real": "https://www.vietnam.vn/vietinbank-ai-hackathon-2026-gan-7-000-can-bo-lam-chu-cong-nghe-ai-cho-cong-viec-cua-minh",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798602567711_picture1-09322296.jpg"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekJ1b19HVW53UG1RR04yWk1RNVRpc2dENmlqa1pYd3pKRGRqMDZNTlBLcTVBOU5JRDB5UlpNX05XSjR2UU1BTzJNS1B4NGJRM2xyOGEyR2JsYTgzV3A2RHR5NmVQYjdtT3hqeVZLSFNPSEpsaVhMQ3JubUVtREhxVEpLVGxSc0w0dW1yaUVxekxqSTlKT29mVy05MjVMN3hTRTJJRWwwR1o?oc=5": {
+   "real": "https://tin.skydoor.net/news/da-nang/vietinbank-ai-hackathon-2026-gan-7000-can-bo-tu-tay-xay-dung-8507527",
+   "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/ctg3-179853580761183913581-1798536097679-17985360980651403180023-20-0-350-528-crop-17985361098202085411860.png"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZE92dnVLbUVZWEtBTHJCbWxLekdjNVJpdURMYVBsLVhuSll5LWkzQ1h4QjBnYjhHdV9hNGdtalBjUHo4NVotZ0Z5ZDZpT0x1RnRrYndtcWw0Ynk5R0tKOFd1RjlEVDBNVnZfazMtRlhIRUE4S3dxUE5tMHVGRGhYSnd4QjJzeXZzcXpNZG1QbklnYXotclJHNmtYQ212T2V2QVZ4c0EzNGowMFdlTi1ZQmc1VEVudw?oc=5": {
+   "real": "https://htv.vn/otaku-festival-2026-ket-noi-cong-dong-yeu-van-hoa-nhat-ban-tai-tp-ho-chi-minh-222261229143103366.htm",
+   "image": "https://htv.mediacdn.vn/zoom/1200_630/155334506109014016/2026/12/29/11h30-le-hoi-otaku-sac-mau-nhat-ban-ok-transfer25-jpg-1798529187239295227557-63-0-1068-1920-crop-17985292097961327086141.jpg"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0E5X0JCWFNHckJqdjlibFF1Q0tnUXZIQ1djdFhINmJEWE92TDVlWUtEaS14MWpYMDgxSjJIU0hxMWkxSDZSUjJtUmpwRGJPLTdZNnp1cFFKazI1NElKcVVnLVJxYndVcjJBX1N3bC1lVElMeF9LWWU5SzRyMEtqUGtFY0tLNnVzM1dQZHV5LWYxd2RvdVdGTUI5cURFdFdfd1JsalNjY0EwMktSTXI4Tk5iWXFkZw?oc=5": {
+   "real": "https://dantri.com.vn/khoa-hoc/10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-cua-viet-nam-20261223175938704.htm",
+   "image": "https://cdnphoto.dantri.com.vn/GBVFVZhFzqJyC8oKOdKF9F2BLXc=/zoom/1200_630/2026/12/23/cong-bo-10-su-kien-khoa-hoc-va-cong-nghe-noi-bat-nam-2026-edited-cropped-1798023455198.jpg"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1BHQ0p1NUN1MGNhYndVaVIzcmZhdkRxNGNDZGtSSWxYVDA3OTFmRmgwMjMtUl95SVZCVXBvbWtESVZHSUJUNU9hMEhsd250eldyY2c0enlqSFpUQk5vNTdGQ19zQlpBaDIxbUZlbTJXVk9yU0I4VzdUSld3WThfNFVwRFVULVhDZFgwNGZnSEJGZzQxdEVpZWZB?oc=5": {
+   "real": "https://www.sggp.org.vn/cong-bo-10-su-kien-khoa-hoc-cong-nghe-noi-bat-nam-2026-post888253.html",
+   "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/bcgmbliv/2026_12_23/2-1637-7527.jpeg.webp"
   }
  }
 }
